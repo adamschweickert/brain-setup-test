@@ -1,0 +1,1 @@
+At the start of every task, read CLAUDE.md in the folder I picked, then follow it. It points to my identity files and Brain/README.md. If I haven't picked my AI Brain folder, help me anyway, and mention once that picking it lets you use my Brain.

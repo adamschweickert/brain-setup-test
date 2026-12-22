@@ -1,0 +1,6 @@
+{
+  "folder": "Brain/Daily",
+  "format": "YYYY-MM-DD",
+  "template": "Brain/_Templates/Daily",
+  "autorun": true
+}

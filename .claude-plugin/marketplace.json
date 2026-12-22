@@ -1,0 +1,15 @@
+{
+  "name": "brain-setup-test",
+  "description": "Test channel for AI Brain Setup. Not for clients.",
+  "owner": {
+    "name": "BuildTheProcess, LLC"
+  },
+  "plugins": [
+    {
+      "name": "brain",
+      "source": "./plugins/brain",
+      "description": "Sets up your AI Brain in Claude: the folder of notes Claude reads before it helps you.",
+      "version": "0.3.0"
+    }
+  ]
+}

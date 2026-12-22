@@ -1,0 +1,10 @@
+{
+  "name": "brain",
+  "version": "0.3.0",
+  "description": "Sets up your AI Brain in Claude Cowork: the folder of notes Claude reads before it helps you. Walks you through the setup one step at a time, runs the Context Interview and the People Interview, sets up your evening sweep, morning brief, and weekly checkup, and adds apps you start using later.",
+  "author": {
+    "name": "BuildTheProcess, LLC",
+    "url": "https://buildtheprocess.io"
+  },
+  "homepage": "https://buildtheprocess.io"
+}
