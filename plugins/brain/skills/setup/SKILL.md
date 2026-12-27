@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # AI Brain setup
@@ -156,7 +156,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.0", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.1", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -459,9 +459,12 @@ step 1 of `Today.md`.
 | Today | Workdays at the time they picked | Follow Today.md. |
 | Optimize | Fridays at 2 pm | Follow Optimize.md. |
 
-- **Never make a second copy.** First look for these names, and for the old ones:
-  "Brain daily sweep," "Morning brief," and "Brain weekly checkup." Change an old
-  one instead of adding a new one.
+- **Never make a second copy, and never touch a task that isn't ours.** A task is
+  ours only if it uses this AI Brain folder and all it says is to follow one of
+  our files: `Learn.md`, `Today.md`, `Optimize.md`, or the old ones, `Evening
+  sweep.md`, `Morning brief.md`, `Weekly checkup.md`. Change ours instead of
+  adding another. Leave every other task alone, even one with the same name, such
+  as a "Morning brief" they set up themselves. If you can't tell, ask.
 - They may need to click **Schedule** to approve each one. Tell them when.
 - If you can't create scheduled tasks here, walk them through one at a time:
   the name, the time, this folder, and its one line to paste.
@@ -612,7 +615,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.0"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.1"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
@@ -630,7 +633,7 @@ skill's version.
    they already have alone; Learn understands the old heading.
 5. **Missing folders and files:** run the build command in step 3 again with
    their saved answers. It adds only what isn't there.
-6. **Scheduled tasks:** rename any old ones and point each at its new file, as in
+6. **Scheduled tasks:** rename our old ones only (step 7 says how to tell) and point each at its new file, as in
    step 7.
 7. **Step numbers,** only when coming from a version before 0.4.0. If it was older
    than 0.3.0, first: old 1 becomes 2, old 2 becomes 1, old 6 and 7 become 6

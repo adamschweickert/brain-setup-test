@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.1 (December 27, 2026)
+
+Test version. Not for clients yet.
+
+- **Your other scheduled tasks are left alone.** Setup only changes the ones it made, even if another has the same name.
+
 ## 0.4.0 (December 27, 2026)
 
 Test version. Not for clients yet.
