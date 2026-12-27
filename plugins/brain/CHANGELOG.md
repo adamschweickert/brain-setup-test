@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.3 (December 27, 2026)
+
+Test version. Not for clients yet.
+
+- **Claude remembers how you like it to work.** Tell it a rule once, such as "always keep it short," and it's saved for every chat. If you make the same small comment on two different days, Learn makes it a rule. Today tells you when it does.
+
 ## 0.4.2 (December 27, 2026)
 
 Test version. Not for clients yet.

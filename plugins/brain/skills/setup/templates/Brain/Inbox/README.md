@@ -9,5 +9,6 @@ Short handoff notes from chats. Learn files them every night, so nothing said in
   - Next: what's still open, and for whom
 - Name the project, people, and companies, linked with [[Note name]].
 - Also write down any to-do that was added or checked off, and anything [Name] corrected.
+- Feedback on how you work goes on its own line: Feedback: "too long"
 - Same chat, more news: update the same note. If it's already in Filed, start a new one.
 - After Learn files a note, it moves the note to Brain/Inbox/Filed. Never delete one.

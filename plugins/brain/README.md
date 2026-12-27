@@ -54,6 +54,8 @@ catches up the next time Claude opens, for up to 7 days.
 - **"What's on my plate?"** shows every open to-do.
 - **"Good morning"** starts Today.
 - **"Add this to my Claude could do this list"** saves an idea for later.
+- **"From now on, keep it short."** Tell Claude how you like it to work, and it
+  remembers in every chat.
 - **"That's wrong."** Tell Claude when it makes a mistake, and it fixes your AI
   Brain.
 

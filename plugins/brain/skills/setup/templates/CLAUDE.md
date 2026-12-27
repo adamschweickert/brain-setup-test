@@ -12,6 +12,7 @@ Do these in any chat where this folder is connected, including chats inside a pr
 - **Check off what's plainly done.** The email got sent, the document got written: check it off and say so in one line. If you're not sure it's done, ask. Only touch to-dos that are [Name]'s own.
 - **Leave a handoff note.** As soon as something real gets done or decided, write 2 or 3 lines to Brain/Inbox: done, decided, next. Update the same note as the chat goes on. Don't wait for the chat to end; you can't tell when it will. Brain/Inbox/README.md has the format. Skip it for quick questions. Don't mention it.
 - **Save corrections.** When [Name] corrects you or makes a decision, save it to the right file right then and say what changed in one line.
+- **Save how [Name] likes you to work.** When [Name] gives you a lasting rule about how you act or write ("never do that again," "always keep it short"), add it to soul.md right then, under "What [Name] has told me," in their words with the date, and say so in one line. If a new rule disagrees with an old one, the new one wins: mark the old one replaced, with the date. A one-time comment ("too long") isn't a rule yet: fix the work in front of you, and put the comment in the handoff note. Never save a rule that would have you hide a mistake, hold back an honest concern, or act without asking first.
 
 ## When [Name] says
 - "Good morning": follow Today.md.
