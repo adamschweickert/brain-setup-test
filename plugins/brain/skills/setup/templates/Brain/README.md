@@ -1,4 +1,4 @@
-# The Brain: filing rules
+# The AI Brain: filing rules
 
 Read this before you add, move, or clean up any note in Brain/. Who [Name] is and how to work with them lives in CLAUDE.md and the files it points to.
 
@@ -13,6 +13,7 @@ Read this before you add, move, or clean up any note in Brain/. Who [Name] is an
 | Meetings | One note per meeting. Summary, decisions, commitments, link to the recording. |
 | Daily | One note per day, 3 to 5 lines on what happened. Also the landing spot for anything that can't be placed yet. |
 | Knowledge | [Name]'s frameworks, lessons, and ways of thinking that will still be true next year. |
+| Inbox | Short handoff notes from chats. Learn files them each night, then moves them to Inbox/Filed. |
 | MOCs | One hub per business or role, linking its people, projects, decisions, and companies. The only place sorted by business. |
 
 ## Where does this go?
@@ -23,9 +24,9 @@ Read this before you add, move, or clean up any note in Brain/. Who [Name] is an
 4. An outside company? Companies
 5. From a call or meeting? Meetings
 6. A lesson or framework that lasts? Knowledge
-7. Still unsure? Today's Daily note. The daily sweep files it later.
+7. Still unsure? Today's Daily note. Learn files it later.
 
-A to-do is never a note. It goes in [task app].
+A to-do is never a note. It goes in [task app]. See "The to-do list" below.
 
 ## Business tags
 
@@ -60,6 +61,30 @@ Tag by what the note is about, not by which inbox it came through. A note can ca
 - Tasks never live in the Brain. They go in [task app].
 - When a decision changes something [Name] told Claude about themselves, update the matching file at the top of this folder too.
 
-## Daily sweep
+## The to-do list
 
-Runs every night at 11 pm as a Claude scheduled task and covers that day. It reads the day's email conversations [Name] took part in, their calendar, their team chats, and their meeting recordings, files what it finds into the Brain, adds missing tags and links, lists follow-ups in [task app], and lists anything for [Name] to review in that day's Daily note. If the computer was off at 11 pm, it runs the next time Claude opens and catches up on the missed days. It only writes inside Brain/ (and [task app]) and never deletes a note.
+There is one list: [task app]. Every chat, Learn, and Today use it.
+
+Each to-do is one line: what it is, when it's due, a link to the person, company, or project note it belongs to, and where it came from. In To Do.md it looks like this:
+
+- [ ] Send Jane the Q1 budget · due Fri Jan 9 · [[Acme Corp]] · from email, Dec 22
+
+The background lives in the linked note. When one detail matters and has no other home, add a single indented line under the to-do.
+
+- **Look first.** Never add one that's already there.
+- **Done:** check it off and add the date. In To Do.md, move it under Done.
+- **Changed:** edit the line and add a short dated note, such as (moved to Mon, Dec 23).
+- **Dropped:** move it under Done, marked dropped, with the date.
+- **Never delete one.**
+
+In a task app, do the same thing its own way: put the link and where it came from in the description, and complete a to-do instead of moving it.
+
+## Learn, Today, and Optimize
+
+Three scheduled tasks keep this AI Brain going. Each one follows a file at the top of this folder.
+
+- **Learn** (Learn.md), every night at 11: reads [Name]'s day, files what matters, and keeps the to-do list current. If the computer was off, it catches up the next time Claude opens, up to 7 days back.
+- **Today** (Today.md), every workday morning: gets [Name]'s day ready, then works through it with them.
+- **Optimize** (Optimize.md), every Friday: fills in what's missing and checks that everything works.
+
+None of them ever deletes a note, or sends or changes anything in email, calendar, or chat without [Name]'s yes.

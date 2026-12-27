@@ -2,6 +2,21 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.0 (December 27, 2026)
+
+Test version. Not for clients yet.
+
+- **Learn, Today, and Optimize.** New names for the evening sweep, the morning brief, and the weekly checkup, and each one does more.
+- **Learn** now picks up what happened in your Claude chats, including chats inside projects, saves your corrections, and checks off to-dos you finished.
+- **Today** shows your top three and offers the rest, then works through them with you one at a time.
+- **Optimize** fills in what's missing from your notes, such as job titles and phone numbers, and looks up companies on the web. It never looks up people.
+- **One to-do list that stays current.** Claude adds what you promise and checks off what's done, in any chat. Say "What's on my plate?" to see it all.
+- **Works inside projects.** Claude finds your AI Brain by name, and setup adds it to the projects you use.
+- **Simpler setup.** One idea per message, five clicks at most, buttons instead of typing, and help from a screenshot when you're stuck.
+- **Apps connect live.** Setup shows only the apps that matter, with proof each one works, and connects what's missing.
+- **People Interview** covers the 15 people you deal with most. Claude drafts each one, and you say what's right. It's now part of your second session.
+- **Updates reach your files.** When a new version comes out, Claude offers to update the files in your folder and keeps a copy of the old ones.
+
 ## 0.3.0 (December 18, 2026)
 
 Test version. Not for clients yet. Built from the first client setup.

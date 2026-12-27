@@ -6,9 +6,6 @@ date: "{{date}}"
 
 ## What happened
 
-## Follow-ups
-
-## Brain sweep
-The daily sweep logs what it filed here.
+## Learn
 
 ## For [Name] to review

@@ -2,7 +2,7 @@
 
 Help me connect my apps through Composio.
 
-1. Check what's already connected: every connector I have in Claude today and every account Composio already has, with which account each one uses.
+1. Check what's already connected: the email, calendar, team chat, meeting recorder, and to-do connectors I have in Claude today, and every account of those kinds Composio already has, with which account each one uses. Say nothing about my other connectors.
 2. Ask me one question: which accounts should go through Composio? I'll give you the list. Don't ask me about my other apps.
 3. Show me that list back next to what's already connected, and wait for my OK.
 4. For each account on the list, start the connection and open the sign-in page in the browser. Stop at every login screen and let me type my own password and approve access. Never type a password yourself.

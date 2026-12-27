@@ -4,18 +4,22 @@ By [BuildTheProcess](https://buildtheprocess.io)
 
 Your AI Brain is a folder of plain notes on your own computer. Claude reads it
 before it helps you, so it knows who you are, who you work with, and what you've
-already decided. This plugin builds it with you and keeps an eye on it.
+already decided. This plugin builds it with you and keeps it growing.
 
 ## Install it
 
 1. Open Claude on your computer. You need a paid plan.
-2. Open **Customize**, then **Plugins**.
-3. Click **Add**, then **Upload plugin**, and choose the file you were sent.
-   Don't unzip it first.
+2. Click **Plugins** in the left sidebar.
+3. Click **Add**, then **Add marketplace**, and paste the address you were given.
+4. Click **brain** in the list, click **Add**, and make sure its switch is on.
+5. Open the marketplace's menu (the three dots) and turn on **Sync
+   automatically**, so you get new versions. If it won't turn on, use **Check for
+   updates** in the same menu when we tell you there's a new one.
 
-No upload option? Your company's Claude admin may have turned it off. Ask them
-to open **Organization settings**, **Plugins & skills**, **Policy**, and turn on
-**User-created skills**.
+If a message offers **Grant access**, close it. You don't need it.
+
+Can't add it? Your company's Claude admin may have turned that off. Ask them to
+allow it, or to add the plugin for you.
 
 ## Use it
 
@@ -23,46 +27,54 @@ Start a new chat on your **AI Brain** folder and type one of these:
 
 | Type this | What happens |
 |---|---|
-| `/brain:setup` | Builds your Brain with you in 10 steps, about an hour. Stop any time; it picks up where you left off. Say "I'm lost" any time to get back on track. |
-| `/brain:context-interview` | A 10 to 15 minute interview that fills the gaps in what Claude knows about you. Use a new chat. |
-| `/brain:people-interview` | Claude takes you through the people in your life, one at a time, and writes a note for each one. Use a new chat and pin it. |
+| `/brain:setup` | Builds your AI Brain with you in 10 steps. Stop any time; it picks up where you left off. |
+| `/brain:context-interview` | Claude shows you what it already knows about you, and you fill the gaps. |
+| `/brain:people-interview` | Claude drafts a note on the 15 people you deal with most, and you say what's right. |
 | `/brain:checkup` | Checks that everything is working and fixes what it can. |
-| `/brain:add-app` | Adds an app you start using later, such as a meeting recorder, and makes sure your evening sweep reads it. |
+| `/brain:add-app` | Adds an app you start using later, such as a meeting recorder. |
 
-## What you end up with
+Stuck? Send Claude a screenshot right in the chat, and it will walk you through
+it.
 
-- **Your Brain:** eight folders for people, projects, decisions, companies,
-  meetings, daily notes, knowledge, and a hub for each business.
-- **An evening sweep:** every night at 11, Claude files what happened that day.
-- **A morning brief:** every workday, your meetings, the emails that need you,
-  and the three things to start on. Then Claude works through them with you.
-  If something stopped working, the brief opens with one line saying so.
-- **A weekly checkup:** every Friday afternoon, Claude checks that your Brain is
-  healthy and notes anything that needs you. Monday's brief asks about it.
+## What runs on its own
 
-Your computer has to be awake with Claude open for the sweep, the brief, and the
-checkup. If
-the sweep misses a night, it catches up the next time Claude opens, for up to 7
-days.
+- **Learn, every night.** Your AI Brain learns while you sleep. Claude reads your
+  day, files what matters, and keeps your to-do list current.
+- **Today, every workday morning.** Your day, ready when you are. Claude shows
+  your meetings, the emails that need you, and the top three things to start on.
+  Then it works through them with you.
+- **Optimize, every Friday.** Claude fills in what's missing, such as a phone
+  number or a job title, and checks that everything works.
+
+Your computer has to be awake with Claude open. If Learn misses a night, it
+catches up the next time Claude opens, for up to 7 days.
+
+## What you can say any time
+
+- **"What's on my plate?"** shows every open to-do.
+- **"Good morning"** starts Today.
+- **"Add this to my Claude could do this list"** saves an idea for later.
+- **"That's wrong."** Tell Claude when it makes a mistake, and it fixes your AI
+  Brain.
 
 ## Your information
 
-- The weekly checkup reads your last 30 days of work email and meetings to find
-  people your Brain doesn't know yet. It skips private matters and asks before
-  adding anyone.
 - Your notes are ordinary files in a folder on your computer. You own them, and
   you can open them without Claude.
 - This plugin sends nothing to BuildTheProcess. It has no tracking.
 - Claude reads your notes and your connected apps to do its work, so Anthropic
   handles that information under your Claude plan's terms.
+- Claude keeps your to-do list for you. It adds what you promise to do and checks
+  off what's done, and tells you when it does. It never deletes a to-do.
+- Claude never sends an email or changes your calendar without showing you first
+  and getting your yes.
+- Optimize may look up a company on the public web, using only its name. It never
+  looks up people. What it adds about people comes from your own email, calendar,
+  chats, and meetings.
 - If you have more than one account on the same app, we connect them through
   Composio, a separate company with its own terms. You're asked first.
-- The setup never sends, deletes, or changes anything in your email, calendar,
-  or chat. Your Brain's rules tell Claude to ask you first every time.
-- The evening sweep adds follow-ups to your task app only if you say yes to that
-  during setup.
 - Claude is told never to save passwords, account numbers, or sign-in codes.
-  Please don't put them in your Brain yourself.
+  Please don't put them in your AI Brain yourself.
 
 ## If something seems off
 

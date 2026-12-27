@@ -14,11 +14,15 @@ import unicodedata
 import urllib.parse
 from pathlib import Path
 
-FOLDERS = ["People", "Projects", "Decisions", "Companies", "Meetings", "Daily", "Knowledge", "MOCs"]
+FOLDERS = ["People", "Projects", "Decisions", "Companies", "Meetings", "Daily", "Knowledge", "MOCs", "Inbox"]
 TAGGED = ["People", "Projects", "Decisions", "Companies", "Meetings", "Knowledge"]
 HUBBED = ["People", "Projects", "Decisions", "Companies"]
 IDENTITY = ["user.md", "soul.md", "identity.md"]
-TEMPLATE_LINE = "The daily sweep logs what it filed here."
+TEMPLATE_LINES = ("Learn writes what it filed here.", "The daily sweep logs what it filed here.")
+# Before 0.4.0, Learn was the evening sweep, Today the morning brief, and Optimize the weekly checkup.
+LEARN = r"(?:Learn|Brain sweep)"
+OPTIMIZE = r"(?:Optimize|Brain checkup)"
+OLD_NAMES = {"Learn.md": "Evening sweep.md", "Today.md": "Morning brief.md", "Optimize.md": "Weekly checkup.md"}
 NOT_NOTES = {"README.md", "People to talk about.md", "My connected apps.md"}
 SYNCED = ["onedrive", "dropbox", "google drive", "googledrive", "mobile documents", "icloud", "cloudstorage"]
 
@@ -99,8 +103,8 @@ def inspect(root, today):
     if missing:
         problem("missing", "Files or folders are missing.", missing)
 
-    unfilled = [f for f in ["CLAUDE.md", "Brain/README.md"]
-                if (root / f).is_file() and re.search(r"(?<!\[)\[(?:Name\](?!\])|task app\]|List each tag)", read(root / f))]
+    unfilled = [f for f in ["CLAUDE.md", "Brain/README.md", *OLD_NAMES]
+                if (root / f).is_file() and re.search(r"(?<!\[)\[(?:Name\](?!\])|my name\]|task app\]|List each tag)", read(root / f))]
     if unfilled:
         problem("unfilled", "Files still have blanks that were never filled in.", unfilled)
 
@@ -112,15 +116,29 @@ def inspect(root, today):
     if (root / "CLAUDE.md").is_file():
         rules = read(root / "CLAUDE.md")
         if "Brain/README.md" not in rules:
-            problem("claude-md", "CLAUDE.md doesn't point Claude to the Brain.")
-        if "To Do.md" in rules and not (root / "To Do.md").is_file():
+            problem("claude-md", "CLAUDE.md doesn't point Claude to the AI Brain.")
+        listed_here = (root / "To Do.md").is_file()
+        if "To Do.md" in rules and not listed_here:
             problem("to-do", "The To Do list is missing.")
-    if not (root / "Morning brief.md").is_file():
-        problem("brief", "There are no morning brief instructions.")
-    if not (root / "Evening sweep.md").is_file():
-        problem("sweep-file", "There are no evening sweep instructions in the folder.")
-    if not (root / "Weekly checkup.md").is_file():
-        problem("weekly", "The weekly checkup isn't set up.")
+        elif listed_here and "Brain/README.md" in rules and "To Do.md" not in rules \
+                and re.search(r"^[ \t]*[-*] \[ \] ", read(root / "To Do.md"), re.M):
+            problem("two-lists", "To Do.md still has open items, but the to-do list lives in a task app.")
+    old = [o for new, o in OLD_NAMES.items() if (root / o).is_file() and not (root / new).is_file()]
+    if old:
+        problem("old-files", "These files are from an older version and need updating.", old)
+    for new, kind, text in (("Today.md", "today", "Today isn't set up."), ("Learn.md", "learn-file", "Learn isn't set up."),
+                            ("Optimize.md", "optimize", "Optimize isn't set up.")):
+        if not (root / new).is_file() and OLD_NAMES[new] not in old:
+            problem(kind, text)
+    stale = [str(p.relative_to(root)) for p in [brain / "_Templates/Daily.md", brain / "Daily/README.md"]
+             if p.is_file() and re.search(r"brain sweep|daily sweep", read(p), re.I)]
+    if stale and not old:
+        problem("old-files", "These files are from an older version and need updating.", stale)
+    if (root / "CLAUDE.md").is_file() and "To Do.md" not in read(root / "CLAUDE.md"):
+        left = [p for p in [root / "Learn.md", root / "Today.md", *sorted(brain.glob("*/README.md")), *sorted((brain / "_Templates").glob("*.md")), *notes(brain / "Projects")]
+                if p.is_file() and "To Do.md" in read(p)]
+        if left:
+            problem("to-do-leftovers", "These files still point to To Do.md, but the to-do list lives in a task app.", [str(p.relative_to(root)) for p in left])
     if not (brain / "Knowledge/My connected apps.md").is_file():
         problem("apps", "There's no list of connected apps.")
 
@@ -161,9 +179,11 @@ def inspect(root, today):
         except ValueError:
             continue
         text = read(p)
-        log = sections(text, "Brain sweep").replace(TEMPLATE_LINE, "").strip()
-        daily[day] = bool(log)
-        if sections(text, "Brain checkup"):
+        log = sections(text, LEARN)
+        for line in TEMPLATE_LINES:
+            log = log.replace(line, "")
+        daily[day] = bool(log.strip())
+        if sections(text, OPTIMIZE):
             checked.append(day)
         if waiting(text):
             review.append(p.stem)
@@ -171,23 +191,23 @@ def inspect(root, today):
     facts["last_sweep"] = swept[-1].isoformat() if swept else None
     facts["waiting_for_review"] = review[-7:]
     facts["last_checkup"] = max(checked).isoformat() if checked else None
-    # Only once the checkup has been set up for two weeks, so a new one isn't blamed.
-    weekly = root / "Weekly checkup.md"
-    if weekly.is_file() and (today - dt.date.fromtimestamp(weekly.stat().st_mtime)).days > 14 \
+    # Only once Optimize has been set up for two weeks, so a new one isn't blamed.
+    weekly = next((root / n for n in ("Optimize.md", "Weekly checkup.md") if (root / n).is_file()), None)
+    if weekly and (today - dt.date.fromtimestamp(weekly.stat().st_mtime)).days > 14 \
             and not any((today - d).days <= 14 for d in checked):
-        problem("checkup-missed", "The weekly checkup hasn't run in the last two weeks.")
+        problem("checkup-missed", "Optimize hasn't run in the last two weeks.")
     if not swept:
-        problem("sweep", "The evening sweep has never run.")
+        problem("sweep", "Learn has never run.")
     else:
-        # Today isn't swept until 11 pm, so it never counts as missed.
+        # Learn doesn't cover today until 11 pm, so it never counts as missed.
         days = [swept[0] + dt.timedelta(days=n) for n in range(1, max((today - swept[0]).days, 1))]
         gaps = [d for d in days if not daily.get(d)]
         recent = [d.isoformat() for d in gaps if (today - d).days <= 7]
         older = [d.isoformat() for d in gaps if 7 < (today - d).days <= 60]
         if recent:
-            problem("sweep", "The evening sweep missed days in the last week.", recent)
+            problem("sweep", "Learn missed days in the last week.", recent)
         if older:
-            problem("older-gap", "Older days were never swept. The sweep won't go back for them by itself.", older)
+            problem("older-gap", "Learn never covered some older days, and it won't go back for them by itself.", older)
     if unreadable:
         problem("unreadable", "Files couldn't be opened.", unreadable)
     facts["problems"] = problems
@@ -211,8 +231,8 @@ def main():
         print(json.dumps(facts, indent=2))
     else:
         print("Notes: " + ", ".join("%s %d" % kv for kv in facts["notes"].items()))
-        print("Last sweep: %s" % (facts["last_sweep"] or "never"))
-        print("Last weekly checkup: %s" % (facts["last_checkup"] or "never"))
+        print("Learn last ran: %s" % (facts["last_sweep"] or "never"))
+        print("Optimize last ran: %s" % (facts["last_checkup"] or "never"))
         if facts["waiting_for_review"]:
             print("Days with something to review: " + ", ".join(facts["waiting_for_review"]))
         print("Needs attention: %s" % (len(facts["problems"]) or "nothing"))
@@ -222,7 +242,7 @@ def main():
                 print("    " + item)
             if len(p["items"]) > 15:
                 print("    and %d more" % (len(p["items"]) - 15))
-        print("Not checked here: whether the sweep, brief, and weekly checkup are scheduled, and whether the apps still connect.")
+        print("Not checked here: whether Learn, Today, and Optimize are scheduled, and whether the apps still connect.")
     sys.exit(1 if facts["problems"] else 0)
 
 

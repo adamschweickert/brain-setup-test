@@ -2,6 +2,8 @@
 type: company
 business: 
 relationship: 
+website: 
+location: 
 created: "{{date}}"
 ---
 # {{title}}

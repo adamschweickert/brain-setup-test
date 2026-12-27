@@ -3,6 +3,8 @@ type: person
 business: 
 role: 
 company: 
+email: 
+phone: 
 created: "{{date}}"
 ---
 # {{title}}

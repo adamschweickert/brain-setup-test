@@ -9,7 +9,7 @@ description: >-
   Brain folder. Not for talking about the people in their life (people-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Context Interview
@@ -31,15 +31,20 @@ metadata:
   **Ctrl** and the **Windows** key), then let go." If not, or you can't tell:
   "Tip: click the microphone in the message box and just talk; it's faster than
   typing." Longer, rambling answers are welcome; you'll sort them out.
+- **"I'm stuck":** ask for a screenshot, and say how. On a Mac: press Command,
+  Shift, 4, drag a box around the screen, then drag the picture into this chat.
+  On Windows: press the Windows key, Shift, S, drag a box, then click in this
+  chat and press Control, V. Guide them from what it shows.
+- **Say "AI Brain,"** never just "Brain."
 - **"I'm lost":** say in one line that this is the Context Interview chat and
   how far along it is, then give the one next thing to do.
 
 ## First
 
 1. Check that this task's folder has `CLAUDE.md` and `Brain/README.md`. If it
-   doesn't, they're in the wrong folder or haven't built their Brain. Tell them
+   doesn't, they're in the wrong folder or haven't built their AI Brain. Tell them
    which, and give them the clicks to go back: in the left sidebar, click
-   **Brain Setup** and type **I'm lost**. Then stop.
+   **AI Brain Setup** and type **I'm lost**. Then stop.
 2. Have them rename this chat **Context Interview**: in the left sidebar, point
    to this chat, click the three dots next to it, click **Rename**, type
    Context Interview, and press Enter.
@@ -92,5 +97,5 @@ These go with it:
 Read back the files you wrote to make sure they saved. Then tell them, in a few
 lines, what Claude now knows. End with exactly where to go next:
 
-> **You're done here.** In the left sidebar, click **Brain Setup** and type
-> **done**.
+> **You're done here.** In the left sidebar, click **AI Brain Setup** and
+> type **done**.

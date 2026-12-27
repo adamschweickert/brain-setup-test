@@ -1,15 +1,15 @@
 ---
 name: people-interview
 description: >-
-  A guided conversation where the user tells Claude about the people in their
-  life and work, one person at a time from the top of a list, and each person
-  gets a note in their Brain. Can be paused and picked up any time. Use when the
+  Claude drafts a note on each of the 15 people the user deals with most, from
+  their own email and calendar, and the user confirms or fixes each one. Best a
+  week or so after setup. Can be paused and picked up any time. Use when the
   user runs /brain:people-interview or says "start my People Interview," "keep
   going," or "keep going with my people." Needs an AI Brain folder. Not for
   questions about the user themselves (context-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # People Interview
@@ -29,24 +29,24 @@ metadata:
   **Ctrl** and the **Windows** key), then let go." If not, or you can't tell:
   "Tip: click the microphone in the message box and just talk; it's faster than
   typing." Longer, rambling answers are welcome; you'll sort them out.
+- **"I'm stuck":** ask for a screenshot, and say how. On a Mac: press Command,
+  Shift, 4, drag a box around the screen, then drag the picture into this chat.
+  On Windows: press the Windows key, Shift, S, drag a box, then click in this
+  chat and press Control, V. Guide them from what it shows.
+- **Say "AI Brain,"** never just "Brain."
 - **"I'm lost":** say in one line that this is the People Interview chat, who's
   done and who's next, then ask if they're ready for the next person.
 
 ## First
 
 1. Check that this task's folder has `CLAUDE.md` and `Brain/People`. If it
-   doesn't, they're in the wrong folder or haven't built their Brain. Tell them
+   doesn't, they're in the wrong folder or haven't built their AI Brain. Tell them
    which, and give them the clicks to go back: in the left sidebar, click
-   **Brain Setup** and type **I'm lost**. Then stop.
+   **AI Brain Setup** and type **I'm lost**. Then stop.
 2. The first time only, have them rename and pin this chat so it's easy to come
    back to: in the left sidebar, point to this chat, click the three dots next
    to it, click **Rename**, type People Interview, and press Enter. Then click
    the three dots again and click **Pin**.
-   **On their setup call** (`.brain-setup.json` is version 0.3.0 or later
-   and doesn't list step 9 as done):
-   stop there. Add 9 to its "done" list, tell them this chat is ready for later
-   this week, and send them back: click **Brain Setup** in the left sidebar and
-   type **done**. Don't read or list anyone yet.
 3. If some people already have notes, this is a return visit. Say who's done,
    then go straight to the next person on the list.
 
@@ -57,6 +57,9 @@ here. It's written in their voice, so "me" is the person you're talking to.
 These go with it:
 
 - If `Brain/People/People to talk about.md` exists, put those names at the top.
+- After each draft, let them click: That's right / Fix something / Skip. Say once,
+  with the first person, that they can also just talk and add anything they want.
+- Never look a person up on the web. Use only their own apps and what they tell you.
 - When you show the list, ask: Start now / Later. On "Later," tell them how to
   come back: click **People Interview** in the left sidebar and type **keep
   going**.

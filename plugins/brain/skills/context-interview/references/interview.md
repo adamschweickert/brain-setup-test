@@ -1,6 +1,6 @@
 <!-- Copied from the prompt page by tools/build_brain_plugin.py. Edit it there, not here. -->
 
-Interview me, build my identity files, and seed my Brain. Read CLAUDE.md and Brain/README.md first and follow them. Keep the interview to about 10 to 15 minutes.
+Interview me, build my identity files, and seed my AI Brain. Read CLAUDE.md and Brain/README.md first and follow them. Keep the interview to about 10 to 15 minutes.
 
 1. Read, read-only, never sending or changing anything:
    - My past Claude chats, if you can search them
@@ -17,11 +17,11 @@ Interview me, build my identity files, and seed my Brain. Read CLAUDE.md and Bra
    e. How I like you to talk and write to me
    f. What I want you to take off my plate
    g. What you should never do
-3. Ask me if you got it right. Then ask me no more than five questions, one at a time, only about what's missing or unclear. Wait for each answer. Don't ask about the people in my life. They get their own interview later.
+3. Ask me if you got it right. Then ask me no more than five questions, one at a time, only about what's missing or unclear. Wait for each answer. Don't ask about the people in my life. They get their own interview next time.
 4. Write these at the top of this folder:
    - user.md: who I am, my roles, priorities, schedule, and preferences
    - soul.md: how you act with me (tone, how direct, how much detail, what to never do)
-   - identity.md: your role (my chief of staff, keeper of my Brain, what you own and what you don't)
+   - identity.md: your role (my chief of staff, keeper of my AI Brain, what you own and what you don't)
 5. Update CLAUDE.md: add who I am in three lines at the top, change the "Not written yet" line to say all three files exist and must be read every session, and add any rule I gave you in the interview. Keep everything else in it.
-6. Seed the Brain: a Companies note for each outside company that shows up often, and a Projects note for anything that passes the test in Brain/Projects/README.md. Link each one from its business hub in Brain/MOCs. Don't write People notes yet. If I told you something about a person, save it in Brain/People/People to talk about.md.
+6. Seed the AI Brain: a Companies note for each outside company that shows up often, and a Projects note for anything that passes the test in Brain/Projects/README.md. Link each one from its business hub in Brain/MOCs. Don't write People notes yet. If I told you something about a person, save it in Brain/People/People to talk about.md.
 7. Show me what you created, then ask me what you got wrong.

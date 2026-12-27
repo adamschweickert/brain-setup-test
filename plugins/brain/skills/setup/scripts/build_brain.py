@@ -6,6 +6,8 @@ Never overwrites or deletes a file that is already there. Standard library only.
   python3 build_brain.py --dest FOLDER --name Dana \
       --business "acme|Acme Co|My roofing company" --business "board|Library Board|Board seat" \
       [--task-app Todoist]
+  python3 build_brain.py --dest FOLDER --name Dana [--task-app Todoist] --runs
+      writes Learn.md, Today.md, and Optimize.md
   python3 build_brain.py --dest FOLDER --check
 """
 import argparse
@@ -15,7 +17,8 @@ import sys
 from pathlib import Path
 
 TEMPLATES = Path(__file__).resolve().parent.parent / "templates"
-FOLDERS = ["People", "Projects", "Decisions", "Companies", "Meetings", "Daily", "Knowledge", "MOCs", "_Templates"]
+REFERENCES = TEMPLATES.parent / "references"
+FOLDERS = ["People", "Projects", "Decisions", "Companies", "Meetings", "Daily", "Knowledge", "MOCs", "Inbox", "_Templates"]
 TAG_SLOT = "[List each tag from Step 1 with its one-line description, plus personal.]"
 PERSONAL = ("personal", "Personal", "family, friends, faith, health, home, and money")
 
@@ -82,6 +85,22 @@ def merge_json(target, ours):
     return done + ("; their choice kept: " + "; ".join(differ) if differ else "")
 
 
+def runs(dest, name, task_app):
+    """The three files the scheduled tasks follow, with the blanks filled in."""
+    both = (REFERENCES / "learn-and-today.md").read_text(encoding="utf-8")
+    texts = {n: re.search(r"^=== START OF %s ===\n(.*?)^=== END OF" % re.escape(n), both, re.S | re.M).group(1)
+             for n in ("Learn.md", "Today.md")}
+    texts["Optimize.md"] = (REFERENCES / "optimize.md").read_text(encoding="utf-8")
+    values = {"[my name]": name, "[task app]": task_app}
+    for n, text in texts.items():
+        if (dest / n).exists():
+            print("%s (already there, not replaced)" % n)
+            continue
+        text = re.sub(r"\[my\s+name\]|\[task app\]", lambda m: values[re.sub(r"\s+", " ", m.group(0))], text)
+        (dest / n).write_text(text.rstrip("\n") + "\n", encoding="utf-8")
+        print("Created " + n)
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -90,6 +109,7 @@ def main():
     ap.add_argument("--name")
     ap.add_argument("--task-app", default="")
     ap.add_argument("--business", action="append", default=[])
+    ap.add_argument("--runs", action="store_true")
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     dest = Path(a.dest).expanduser()
@@ -97,6 +117,11 @@ def main():
         sys.exit("That folder doesn't exist: %s" % dest)
     if a.check:
         sys.exit(check(dest))
+    if a.runs:
+        if not (a.name or "").strip():
+            sys.exit("Need --name.")
+        runs(dest, a.name.strip(), a.task_app.strip() or "To Do.md")
+        sys.exit(0)
     if not (a.name or "").strip() or not a.business:
         sys.exit("Need --name and at least one --business.")
 
