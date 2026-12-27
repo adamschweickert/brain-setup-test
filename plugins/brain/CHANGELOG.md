@@ -2,6 +2,15 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.2 (December 27, 2026)
+
+Test version. Not for clients yet.
+
+- **Your folder attaches to the chat you're in.** No more starting a second chat. Setup makes sure it can write in the folder before it goes on.
+- **Naming the chat comes first,** on its own.
+- **See your AI Brain Map.** Step 5 now shows you the map, and step 10 shows you how much it grew.
+- **Step 4 has a clearer name:** Connect your AI Brain to every task.
+
 ## 0.4.1 (December 27, 2026)
 
 Test version. Not for clients yet.

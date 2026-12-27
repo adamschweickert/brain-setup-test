@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # AI Brain setup
@@ -93,16 +93,15 @@ chat to click in the left sidebar and what to type there.
 
 Your first message is only this, the line under it, and one question: "What
 computer are you on?" Mac / Windows. If you can already tell which, ask "Ready?"
-with one button, **Let's go**. If they were just sent to a new chat from step 1,
-skip the map and go right to renaming the chat. Show it again, with what's done checked off and real numbers you counted
+with one button, **Let's go**. Show it again, with what's done checked off and real numbers you counted
 ("23 notes, 4 apps connected"), only after steps 3 and 7 and at the end.
 
 > **Here's the plan:**
-> 1. Make your AI Brain's folder
-> 2. Check your apps and settings
+> 1. Name this chat
+> 2. Check your folder, apps, and settings
 > 3. Build your AI Brain
-> 4. Use your AI Brain for every task
-> 5. See your AI Brain in Obsidian
+> 4. Connect your AI Brain to every task
+> 5. See your AI Brain Map
 > 6. Connect your apps
 > 7. Your AI Brain gets smarter every day
 > 8. Context Interview
@@ -119,6 +118,9 @@ Use these words. Don't make up others.
   chat** (in some versions, **New task**). Look at the folder shown with the
   message box. If it isn't **AI Brain**, click it and choose **AI Brain**. Then
   type what you're told and press Enter.
+- **Attach the folder to this chat:** Next to the message box, click the **+**.
+  Click **Add folder**. Choose **AI Brain** in your home folder and click
+  **Open**.
 - **Rename this chat:** In the left sidebar, point to this chat, click the three
   dots, click **Rename**, type the name, and press Enter.
 - **Go back to a chat:** In the left sidebar, click the chat's name.
@@ -134,7 +136,10 @@ The chats are always called **AI Brain Setup**, **Context Interview**, and
 Do this quietly. `SKILL_DIR` means the folder this SKILL.md is in. Use its full
 path.
 
-1. Find the folder they picked. If there isn't one, do step 1 first.
+1. Find out if a folder called AI Brain is **attached to this chat**: you can open
+   it and write in it. Seeing that a folder with that name exists on their
+   computer is not enough. If it isn't attached, do step 1, then attach it in
+   step 2, and come back to number 2 here.
 2. Look for `.brain-setup.json` at the top of the folder. It holds the steps
    already done. If it's there, run the check below, trust what's really in the
    folder over the notes, show the map with what's done, and go on with the
@@ -156,7 +161,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.1", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.2", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -176,35 +181,54 @@ and say nothing about it.
 
 ## The 10 steps
 
-### Step 1: Make your AI Brain's folder
+### Step 1: Name this chat
 
-Why: their AI Brain is a folder of notes that lives on their own computer.
+Why, in these words: "You'll come back to this chat, so let's make it easy to
+find."
 
-The folder is called **AI Brain** and sits in their home folder. The name has to
-match, because step 4 finds it by name. It must not be inside iCloud, OneDrive,
-Google Drive, Dropbox, Documents, or the Desktop, because those often sync and
-make duplicate files. Look at the folder's full location yourself (`pwd`). If
-what you see isn't a location on their computer, ask "Is your AI Brain folder in your
-home folder, next to Desktop and Downloads?" Yes / No / Not sure. Treat "Not
-sure" as no.
+1. In the left sidebar, point to this chat.
+2. Click the **three dots**, then **Rename**.
+3. Type **AI Brain Setup** and press Enter.
 
-If it's in the right place, go on. If not, give them the clicks for their
-computer to make a new one:
+Ask: Done / I'm stuck. Say nothing about the folder in this message.
 
-- **Mac:** open **Finder**. Press Command, Shift, H. Click **File**, then **New
-  Folder**. Name it **AI Brain** and press Enter.
-- **Windows:** open **File Explorer**. Click the address bar, type
-  `%USERPROFILE%`, and press Enter. Right-click an empty spot, click **New**,
-  then **Folder**. Name it **AI Brain** and press Enter.
+### Step 2: Check your folder, apps, and settings
 
-In the next message, have them open a new chat on it and type `/brain:setup`. It
-starts fresh there.
+Three short checks, each in its own message: the folder, the apps, the settings.
 
-Once they're in the right folder, have them rename this chat **AI Brain Setup**.
+**The folder.** It's called **AI Brain** and sits in their home folder. The name
+has to match, because step 4 finds it by name. It must not be inside iCloud,
+OneDrive, Google Drive, Dropbox, Documents, or the Desktop, because those often
+sync and make duplicate files. Look at its full location yourself. Everything
+here happens **in this chat. Never send them to a new chat for the folder.**
 
-### Step 2: Check your apps and settings
+- **Attached to this chat and in the right place:** say nothing and go on to the
+  apps.
+- **On their computer but not attached:** they attach it. Why, in these words:
+  "Your AI Brain is a folder of notes on your own computer. This lets Claude work
+  in it."
 
-Why: a quick check that everything from the pre-work is ready.
+  1. Next to the message box, click the **+**.
+  2. Click **Add folder**.
+  3. Choose **AI Brain** in your home folder and click **Open**.
+
+  Ask: Done / I'm stuck.
+- **Not there, or in the wrong place:** they make it first, then attach it with
+  the clicks above, given in full in the next message. If you can't tell where it
+  is, ask "Is your AI Brain folder in your home folder, next to Desktop and
+  Downloads?" Yes / No / Not sure. Treat "Not sure" as no.
+  - **Mac:** open **Finder**. Press Command, Shift, H. Click **File**, then **New
+    Folder**. Name it **AI Brain** and press Enter.
+  - **Windows:** open **File Explorer**. Click the address bar, type
+    `%USERPROFILE%`, and press Enter. Right-click an empty spot, click **New**,
+    then **Folder**. Name it **AI Brain** and press Enter.
+
+**Then check it for real.** Look for `.brain-setup.json` inside the folder. If
+it's there, this isn't their first time: go back to "Before step 1," number 2. If
+it isn't, save it now with step 1 done. If you could save it, the folder is
+attached. Never say the folder is ready until that worked. If it didn't, have
+them try the clicks once more. Only if it fails twice, have them open a new chat
+on the AI Brain and type `/brain:setup`.
 
 **Apps.** Ask which of these are on their computer, so they can click all that
 apply. Give a link only for the ones they don't have, with one line on what it
@@ -217,7 +241,8 @@ does:
 - **Claude in Chrome** (optional): lets Claude work in their browser.
   https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn
 
-They need Obsidian by step 5, so keep going while it installs. Never push the
+In this list, say what Obsidian is: "a free app that shows your AI Brain as a
+map." They need it by step 5, so keep going while it installs. Never push the
 other two. (The Wispr Flow link is BuildTheProcess's referral link; if asked,
 say so.)
 
@@ -285,7 +310,7 @@ there before, and the script left it alone:
 Then show the map with step 3 checked off and how many files you made, and tell
 them in two plain sentences what they now have.
 
-### Step 4: Use your AI Brain for every task
+### Step 4: Connect your AI Brain to every task
 
 Why, in these words: "Right now, every new chat with Claude starts from zero.
 This adds a standing note, so Claude always checks your AI Brain first."
@@ -305,13 +330,13 @@ fine and give them all the clicks again.
 If they have an older line in that box about reading CLAUDE.md "in the folder I
 picked," the two work together. Leave it.
 
-### Step 5: See your AI Brain in Obsidian
+### Step 5: See your AI Brain Map
 
-Why: Obsidian is where they can see and click through their AI Brain.
+Why, in these words: "Obsidian is a free app that shows your AI Brain as a map.
+Each dot is a note." They may never have heard of it, so always say what it is.
 
-If Obsidian isn't installed yet, give the link again and wait. Then:
-
-Tell them once that Obsidian calls a folder of notes a "vault."
+If Obsidian isn't installed yet, give the link again and wait. Tell them once that
+Obsidian calls a folder of notes a "vault." First message:
 
 1. Open **Obsidian**.
 2. If it opens to other notes, click the name in the bottom left corner, then
@@ -321,15 +346,19 @@ Tell them once that Obsidian calls a folder of notes a "vault."
    **Select Folder**).
 5. If it asks, click **Trust author and enable plugins**.
 
-Ask: Done / I'm stuck. Then, in the next message, say what they should see:
+Ask: Done / I'm stuck. Second message:
 
-> **You should see** a folder called **Brain** on the left, and a page titled
-> with today's date, with headings like **What happened** and **Learn**.
-> Claude fills that page in every night. Check the bottom left corner: it should
-> say **AI Brain**.
+1. Look at the bottom left corner. It should say **AI Brain**.
+2. In the thin strip of icons on the far left, click the one with connected dots
+   (**Open graph view**).
 
-Ask: I see it / I'm stuck. The name in the corner is the check; the dated page
-may not open every time. Never say "today's note." Nothing needs changing in Obsidian's settings.
+> **You should see** a few dots on the screen. That's your map. It's small because
+> your AI Brain is brand new. It grows every day.
+
+Ask: I see it / I'm stuck. The name in the corner is the real check. If a page
+titled with today's date opened, that's where Claude writes down what happened
+each day; explain it only if they ask. Nothing needs changing in Obsidian's
+settings.
 
 ### Step 6: Connect your apps
 
@@ -558,10 +587,11 @@ memory** should stay on.
 
 This is the payoff. Keep it moving and let it show off.
 
-1. **Their AI Brain.** In Obsidian, have them click the graph icon in the left
-   ribbon (**Open graph view**). In two sentences: each dot is a note about a
-   person, project, company, or day, each line is a link, and it grows every
-   night. Then they come back to this chat.
+1. **Their map, now that it's grown.** Have them open Obsidian and click the icon
+   with connected dots on the far left (**Open graph view**) again. In two
+   sentences: each dot is a person, project, company, or day, each line is a
+   connection, and it already grew since step 5. Then they come back to this
+   chat.
 2. **Today, live.** If their main work email or calendar isn't connected yet,
    say in one line which accounts this covers. Then read `Today.md` and follow it
    now, as if they had said "Good morning," but skip its review questions; the
@@ -615,7 +645,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.1"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.2"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
