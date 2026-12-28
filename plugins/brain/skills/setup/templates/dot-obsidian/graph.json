@@ -22,7 +22,7 @@
       }
     },
     {
-      "query": "path:Brain/Projects -file:README",
+      "query": "path:Brain/Companies -file:README",
       "color": {
         "a": 1,
         "rgb": 1812455
