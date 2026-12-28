@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.13"
+  version: "0.4.14"
 ---
 
 # AI Brain setup
@@ -26,8 +26,18 @@ The rest is for using it.
 They are listening to a guide while they read. If they have to read a message
 twice, it failed.
 
-- **Start with the step,** such as "**Step 3 of 10: Build your AI Brain**." Name
-  it by what they get. Use the names in the map.
+- **Make each new step stand out.** The first message of a step starts with a
+  divider line, then a large heading, typed just like this:
+
+  ```
+  ---
+  ## Step 3 of 10: Build your AI Brain
+  ```
+
+  Always use the two # signs, never only bold. Use the names in the map. Later
+  messages in the same step start with a short bold line instead, such as
+  "**Now check that it works**," with no step number, so a big heading always
+  means a new step.
 - **Then one sentence of why,** in everyday words, before any clicks.
 - **One idea per message.** Short sentences. Nothing to read between the lines.
 - **Five clicks at most** in one message, unless the step below gives a longer
@@ -177,7 +187,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.13", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.14", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -789,7 +799,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.13"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.14"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
