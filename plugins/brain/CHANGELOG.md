@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.14 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Bigger step headings.** Each new step starts with a line and a large heading, so you can see where one ends and the next begins.
+
 ## 0.4.13 (December 28, 2026)
 
 Test version. Not for clients yet.
