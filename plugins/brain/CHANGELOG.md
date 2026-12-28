@@ -2,6 +2,13 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.12 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Decisions you make in a project don't get lost quietly.** When your AI Brain is connected, Claude tells you in one line that it saved the decision.
+- **A warning when it isn't connected.** Claude tells you the decision won't be saved, and how to connect your AI Brain. This changes the text in Claude's Instructions box, so an update asks you to paste it again.
+
 ## 0.4.11 (December 28, 2026)
 
 Test version. Not for clients yet.

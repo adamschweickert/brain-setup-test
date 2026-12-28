@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.11"
+  version: "0.4.12"
 ---
 
 # AI Brain setup
@@ -177,7 +177,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.11", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.12", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -676,7 +676,11 @@ Brain." The step is done.
 
 > Your regular chats already have your AI Brain. **Projects are different.** Each
 > time you start a chat in a project, check that your AI Brain folder is
-> connected. If it isn't, Claude can't see your notes or save anything to them.
+> connected. If it isn't, Claude can't see your notes, and your decisions won't be
+> saved. Learn can't see project chats at night, so this is how they get in.
+>
+> When a decision is saved, Claude says so in one line, like "Saved to your AI
+> Brain: going with vendor B."
 >
 > Claude has two kinds of projects, and the clicks are different for each. The
 > [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#projects)
@@ -780,7 +784,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.11"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.12"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
@@ -793,7 +797,10 @@ skill's version.
 4. **`CLAUDE.md`, `Brain/README.md`, each folder's `README.md`, and the notes in
    `Brain/_Templates`:** never replace these. Compare each with the one in
    `SKILL_DIR/templates`, add what's missing, filled in for them, and change only
-   our old lines. Everything they or the interview wrote stays. In
+   our old lines. Everything they or the interview wrote stays. **If the text in
+   `SKILL_DIR/references/global-instructions.md` changed since their version,**
+   have them add it again with the clicks in step 4: they delete our old lines in
+   the Instructions box, then paste the new ones. In
    `_Templates/Daily.md`, "Brain sweep" becomes "Learn." Leave the Daily notes
    they already have alone; Learn understands the old heading.
 5. **Missing folders and files:** run the build command in step 3 again with
