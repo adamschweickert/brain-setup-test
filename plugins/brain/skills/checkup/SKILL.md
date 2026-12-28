@@ -8,7 +8,7 @@ description: >-
   didn't run," or "Today didn't show up." Not for first-time setup (setup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.19"
+  version: "0.4.20"
 ---
 
 # AI Brain checkup
@@ -38,7 +38,8 @@ things by hand.
 Then check what the script can't see:
 
 - **Scheduled tasks:** are "Learn," "Today," and "Optimize" all there, turned on, and set to the right times? Does each one have the AI Brain folder? If you can't see scheduled tasks, ask
-  them to click Scheduled in the left sidebar, then each name, and read you the
+  them to click **Your library** in the list on the left, then **Scheduled** near the
+  top, then each name (no **Your library**? they click **Scheduled** in that list), and read you the
   line under **Folders**.
 - **The folder's location:** if the path you see isn't a place on their computer,
   ask them where the folder is. The script can't tell if it's synced.

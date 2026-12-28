@@ -11,7 +11,7 @@ description: >-
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.19"
+  version: "0.4.20"
 ---
 
 # Add an app
@@ -121,8 +121,10 @@ each night.
 ### 7. Approve it now, not at 11 pm
 
 A scheduled run asks permission the first time it reads a new app, and at night
-nobody is there to click. Have them open Scheduled in the left sidebar and run
-**Learn** once now, then **Optimize**, which also reads every app on the list. If
+nobody is there to click. Have them click **Your library** in the list on the
+left, then **Scheduled** near the top, then **Learn**, then **Run now** at the top
+right. (No **Your library**? They click **Scheduled** in the list on the left.)
+Run **Learn** once now, then **Optimize**, which also reads every app on the list. If
 you changed `Today.md`, run **Today** too.
 
 - If it asks to **read** the new app, they choose **Allow for all scheduled
