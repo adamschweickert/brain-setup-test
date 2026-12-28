@@ -3,7 +3,7 @@ name: setup
 description: >-
   Sets up the user's AI Brain in Claude, start to finish, one step at a time:
   builds the folder, connects their apps, schedules Learn, Today, and Optimize,
-  runs the Context Interview, adds the AI Brain to their projects, and ends by
+  runs the Context Interview, shows how to use it in projects, and ends by
   showing it working. Picks up where it left off, and updates their files when
   a new version comes out. Use when the user runs /brain:setup, or says "set up
   my AI Brain," "continue my setup," "where were we on the setup," "update my
@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.9"
+  version: "0.4.10"
 ---
 
 # AI Brain setup
@@ -109,7 +109,7 @@ with one button, **Let's go**. Show it again, with what's done checked off and r
 > 6. Connect your apps
 > 7. Your AI Brain gets smarter every day
 > 8. Context Interview
-> 9. Add your AI Brain to your projects
+> 9. Use your AI Brain in projects
 > 10. See it work
 >
 > Stuck at any point? Send me a screenshot and I'll walk you through it.
@@ -123,7 +123,7 @@ Use these words. Don't make up others.
   the first button says **New task**. First say why, in these words: "A new chat
   can't see your AI Brain until you connect the folder to it."
 
-  1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+  1. Look at the top of the list on the left side of Claude. Click **New**. An
      empty chat opens.
   2. Look right under the box where you type. You'll see a small button. If it says
      **AI Brain**, your folder is already connected, so go to number 4.
@@ -177,7 +177,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.9", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.10", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -255,7 +255,7 @@ with their AI Brain connected (all the clicks) and type `/brain:setup`.
 AI Brain your default folder. Then every new chat starts with your AI Brain
 already connected."
 
-1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+1. Look at the top of the list on the left side of Claude. Click **New**. An
    empty chat opens.
 2. Look right under the box where you type. Click the small button there. It says
    **Project or folder**, or the name of a folder. A list opens.
@@ -640,7 +640,7 @@ go to step 9.
 This gets its own chat. Say: "Your interview gets its own chat. A new chat can't
 see your AI Brain until you connect the folder to it. Here's how."
 
-1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+1. Look at the top of the list on the left side of Claude. Click **New**. An
    empty chat opens.
 2. Look right under the box where you type. You'll see a small button. If it says
    **AI Brain**, your folder is already connected, so go to number 4.
@@ -659,37 +659,57 @@ the top of the folder and have real content. If they don't, the interview isn't
 finished. They can click **Context Interview** in the left sidebar and type
 **keep going**, now or later. Leave the step open.
 
-### Step 9: Add your AI Brain to your projects
+### Step 9: Use your AI Brain in projects
 
-Why: a project only sees its own folders, so Claude can't use the AI Brain in
-there until they add it. They do this once for each project.
+This step teaches. Don't set up their projects on the call.
 
-Ask: "Do you use Projects in Claude?" Yes / No. On a no, the step is done; tell
-them that if they ever start one, they add the AI Brain to it the same way, and
-put the clicks in `Start here.md`.
+Ask: "Do you use Projects in Claude?" Yes / No / What's a project?
 
-On a yes, do one project together, the one they use most:
+**"What's a project?"** Say: "It's a place in Claude that keeps chats and files
+for one topic together. You don't need one. Your regular chats already have your
+AI Brain." Then the step is done.
 
-1. In the left sidebar, click **Projects**, then click the project.
-2. Find where it lists the project's **folders** (it may be under the project's
-   settings).
-3. Click the **+** or **Add folder**.
-4. Choose **AI Brain** in your home folder and click **Open**.
+**No:** say: "You don't need them. Your regular chats already have your AI
+Brain." The step is done.
 
-Ask: Done / I don't see folders / I'm stuck. **"I don't see folders"** usually
-means it's an older kind of project that lives online and can't hold a folder
-from their computer. They can bring it over: **Projects**, the **+**, then
-**Import a project**, and add **AI Brain** to the new one.
+**Yes:** send this one message, in these words:
 
-**Check that it works.** Have them start a new chat in that project and ask:
-"What do you know about me from my AI Brain?" The answer should name something
-real. If it doesn't, the folder isn't attached or step 4 wasn't saved. Then they
-come back: click **AI Brain Setup** in the left sidebar.
+> Your regular chats already have your AI Brain. **Projects are different.** Each
+> time you start a chat in a project, check that your AI Brain folder is
+> connected. If it isn't, Claude can't see your notes or save anything to them.
+>
+> Claude has two kinds of projects, and the clicks are different for each. Your
+> guide shows you both:
+> https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#projects
+>
+> **One rule:** never upload your AI Brain to a project's files. That makes a copy
+> that goes out of date. If you share the project, your team could read it.
 
-Then ask how many other projects they use every week, and do the same for each,
-with the full clicks each time. If there are more than three, do three now and
-put the rest in `Start here.md`. In each project's **Memory**, **Use account
-memory** should stay on.
+Ask: Got it / Show me one now. On **Got it**, the step is done.
+
+**"Show me one now":** do one project only. Have them click **Projects** in the
+list on the left, then click the project, and ask: "Do you see the word
+**Threads** at the top right?" Yes / No.
+
+- **No (the older kind):**
+  1. Look right under the box where you type. Click the small button there. A
+     list opens.
+  2. Find **AI Brain**. A blue check next to it means it's connected. If there's
+     no check, click **AI Brain**.
+  3. If it isn't in the list, click **Add folder**. Find **AI Brain** in your home
+     folder, click it once, then click **Open**.
+- **Yes (the newer kind):**
+  1. Click the **+** in the box where you type. A small menu pops up.
+  2. Click **Work in a local folder**. If it asks which folder, pick **AI
+     Brain**. If AI Brain isn't one of the choices, send them to the guide.
+  3. If a card asks to work in the folder, click **Always allow** or **Allow
+     once**. Tell them what it means: "Always allow lets Claude change files in
+     your AI Brain folder from this project without asking first."
+
+Then have them type this in the project and press Enter: "What do you know about
+me from my AI Brain?" It should name something true about them. To come back, they
+click **AI Brain Setup** in the list on the left. If it doesn't work, don't fix it
+on the call. Send them to the guide and mark the step done.
 
 ### Step 10: See it work
 
@@ -737,7 +757,8 @@ folder, one page at most, in plain words, using what's true for them:
   says it can't see their AI Brain, the clicks to connect it
 - How to talk instead of type, with the one line that works for them
 - Which apps are connected, and which aren't yet
-- How to add the AI Brain to a project, and which projects still need it
+- **Your AI Brain Guide,** for projects and other questions:
+  https://claude.ai/artifact/25C2i88oLegsvbJ943fv56
 - `/brain:checkup` if something seems off, and `/brain:add-app` for a new app
 - What's left to do, including every step they skipped
 - **Next session:** the People Interview, and the best idea from their Claude
@@ -756,7 +777,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.9"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.10"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
@@ -780,7 +801,7 @@ skill's version.
    than 0.3.0, first: old 1 becomes 2, old 2 becomes 1, old 6 and 7 become 6
    (done only if both were done), old 9 becomes 7, and old 10 is dropped. Then,
    for all of them, take 9 out of "done," "open," and "skipped": it used to be
-   the People Interview, and now it's adding the AI Brain to their projects. Add
+   the People Interview, and now it's using the AI Brain in projects. Add
    "created" if it's missing: the date of their first Daily note.
 8. Run the check. Save the new version in `.brain-setup.json` only when nothing
    is missing. Tell them what's new in one or two lines.

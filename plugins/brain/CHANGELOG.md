@@ -2,6 +2,14 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.10 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **The projects step is now a quick lesson.** It explains that you connect your AI Brain in each project chat, and links to Your AI Brain Guide for the clicks.
+- **Your AI Brain Guide** is linked from setup and from your Start here page.
+- **"New chat" now says "New,"** to match the button in Claude.
+
 ## 0.4.9 (December 28, 2026)
 
 Test version. Not for clients yet.

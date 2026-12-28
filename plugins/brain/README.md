@@ -26,7 +26,7 @@ allow it, or to add the plugin for you.
 
 A new chat can't see your AI Brain until you connect the folder to it:
 
-1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+1. Look at the top of the list on the left side of Claude. Click **New**. An
    empty chat opens.
 2. Look right under the box where you type. You'll see a small button. If it says
    **AI Brain**, your folder is already connected, so go to number 4.
@@ -35,6 +35,9 @@ A new chat can't see your AI Brain until you connect the folder to it:
    in your home folder, click it once, then click **Open**. The button should now
    say **AI Brain**.
 4. Click in the box, type one of the commands below, and press Enter.
+
+Using projects in Claude, or have another question? See
+[Your AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56).
 
 | Type this | What happens |
 |---|---|

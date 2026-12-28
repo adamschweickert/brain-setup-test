@@ -11,7 +11,7 @@ description: >-
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.9"
+  version: "0.4.10"
 ---
 
 # Add an app
@@ -71,7 +71,7 @@ If the new connection doesn't show up here, they need a new chat. Say: "A
 new chat can't see your AI Brain until you connect the folder to it." Then give
 these clicks in full. You'll pick up at step 2.
 
-1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+1. Look at the top of the list on the left side of Claude. Click **New**. An
    empty chat opens.
 2. Look right under the box where you type. You'll see a small button. If it says
    **AI Brain**, your folder is already connected, so go to number 4.
