@@ -9,7 +9,7 @@ description: >-
   Brain folder. Not for talking about the people in their life (people-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.10"
+  version: "0.4.11"
 ---
 
 # Context Interview

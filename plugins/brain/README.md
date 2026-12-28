@@ -37,7 +37,7 @@ A new chat can't see your AI Brain until you connect the folder to it:
 4. Click in the box, type one of the commands below, and press Enter.
 
 Using projects in Claude, or have another question? See
-[Your AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56).
+the [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56).
 
 | Type this | What happens |
 |---|---|

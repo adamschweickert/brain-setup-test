@@ -2,6 +2,13 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.11 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Clearer choices in the projects step:** "I don't need to link a project now" or "Let's link a project now."
+- The guide is now called the **AI Brain Guide**.
+
 ## 0.4.10 (December 28, 2026)
 
 Test version. Not for clients yet.

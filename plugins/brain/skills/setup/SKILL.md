@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.10"
+  version: "0.4.11"
 ---
 
 # AI Brain setup
@@ -177,7 +177,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.10", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.11", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -678,16 +678,18 @@ Brain." The step is done.
 > time you start a chat in a project, check that your AI Brain folder is
 > connected. If it isn't, Claude can't see your notes or save anything to them.
 >
-> Claude has two kinds of projects, and the clicks are different for each. Your
-> guide shows you both:
-> https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#projects
+> Claude has two kinds of projects, and the clicks are different for each. The
+> [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#projects)
+> shows you both.
 >
 > **One rule:** never upload your AI Brain to a project's files. That makes a copy
 > that goes out of date. If you share the project, your team could read it.
 
-Ask: Got it / Show me one now. On **Got it**, the step is done.
+Ask: "Want to link your AI Brain to a project now?" **I don't need to link a
+project now** / **Let's link a project now**. On the first, say the AI Brain Guide
+has the clicks whenever they want them. The step is done.
 
-**"Show me one now":** do one project only. Have them click **Projects** in the
+**"Let's link a project now":** do one project only. Have them click **Projects** in the
 list on the left, then click the project, and ask: "Do you see the word
 **Threads** at the top right?" Yes / No.
 
@@ -701,7 +703,8 @@ list on the left, then click the project, and ask: "Do you see the word
 - **Yes (the newer kind):**
   1. Click the **+** in the box where you type. A small menu pops up.
   2. Click **Work in a local folder**. If it asks which folder, pick **AI
-     Brain**. If AI Brain isn't one of the choices, send them to the guide.
+     Brain**. If AI Brain isn't one of the choices, send them to the AI Brain
+     Guide.
   3. If a card asks to work in the folder, click **Always allow** or **Allow
      once**. Tell them what it means: "Always allow lets Claude change files in
      your AI Brain folder from this project without asking first."
@@ -709,7 +712,7 @@ list on the left, then click the project, and ask: "Do you see the word
 Then have them type this in the project and press Enter: "What do you know about
 me from my AI Brain?" It should name something true about them. To come back, they
 click **AI Brain Setup** in the list on the left. If it doesn't work, don't fix it
-on the call. Send them to the guide and mark the step done.
+on the call. Send them to the AI Brain Guide and mark the step done.
 
 ### Step 10: See it work
 
@@ -757,8 +760,8 @@ folder, one page at most, in plain words, using what's true for them:
   says it can't see their AI Brain, the clicks to connect it
 - How to talk instead of type, with the one line that works for them
 - Which apps are connected, and which aren't yet
-- **Your AI Brain Guide,** for projects and other questions:
-  https://claude.ai/artifact/25C2i88oLegsvbJ943fv56
+- The [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56), for
+  projects and other questions
 - `/brain:checkup` if something seems off, and `/brain:add-app` for a new app
 - What's left to do, including every step they skipped
 - **Next session:** the People Interview, and the best idea from their Claude
@@ -777,7 +780,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.10"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.11"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
