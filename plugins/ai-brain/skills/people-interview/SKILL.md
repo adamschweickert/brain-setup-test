@@ -9,7 +9,7 @@ description: >-
   questions about the user themselves (context-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.23"
+  version: "0.4.24"
 ---
 
 # People Interview
@@ -18,15 +18,18 @@ metadata:
 
 ## How to act
 
+- **Never show a question by itself.** First say in a line or two what it's about
+  and why you're asking. Keep the question to one short line.
+- **Never use an em dash.** Use a period or a comma.
 - Plain words, a few lines per message.
 - **You lead.** Never leave them wondering what's next. You pick who's next
   from the top of the list; they never have to choose.
 - When a question has a few set answers, use your ask-the-user tool so they can
   click an answer; if you don't have one, give the answers as short choices.
 - **Talk, don't type.** Near the start, once per chat, give one tip in a line
-  or two. If `.brain-setup.json` says "voice" is "shortcut": "Tip: hold the
-  **right Command** key and just talk, then let go. You get two minutes at a
-  time." (On Windows it's **right Ctrl**.) If not, or you can't tell: "Tip:
+  or two. If `.brain-setup.json` says "voice" is "shortcut": "Tip: hold down
+  **Command** and press **D**, and just talk. Press them again when you're done."
+  (On Windows it's **Ctrl** and **D**.) If not, or you can't tell: "Tip:
   click the **microphone** in the message box and just talk; it's faster than
   typing." Longer, rambling answers are welcome; you'll sort them out.
 - **"I'm stuck":** ask for a screenshot, and say how. On a Mac: press Command,
@@ -48,10 +51,13 @@ metadata:
       computer.
    3. Find the folder named **AI Brain**. It's in your home folder, next to
       Desktop and Downloads. Click it once, then click **Open**.
-   4. Look by the box where you type again. You should now see the words **AI
-      Brain**.
+   4. Look inside the box where you type. You should now see a small gray card
+      that says **AI Brain**. It's not connected yet. You have to send it.
+   5. Click in the box, type **done**, and press **Enter**. That
+      sends the folder to this chat.
 
-   Ask: Done / I'm stuck. Then check again. If the folder is connected but those
+   Don't show buttons with this message, or the folder never gets sent. Add: "Can't
+   find something? Type **stuck**." Then check again. If the folder is connected but those
    files aren't in it, their AI Brain isn't built yet: in the list on the left,
    click **AI Brain Setup**, type **I'm lost**, and press Enter. Then stop.
 2. The first time only, have them rename and pin this chat so it's easy to come

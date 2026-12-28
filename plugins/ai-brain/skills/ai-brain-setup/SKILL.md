@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.23"
+  version: "0.4.24"
 ---
 
 # AI Brain setup
@@ -39,6 +39,12 @@ twice, it failed.
   "**Now check that it works**," with no step number, so a big heading always
   means a new step.
 - **Then one sentence of why,** in everyday words, before any clicks.
+- **Never show a question by itself.** Every time you change topics, first write a
+  message: a short bold line that names the topic, then what it is and why it
+  matters. Then ask. Keep the question itself to one short line, with no
+  explanation in it. Someone who looks away and comes back should know what
+  they're being asked, and why.
+- **Never use an em dash,** in messages or in questions. Use a period or a comma.
 - **One idea per message.** Short sentences. Nothing to read between the lines.
 - **Five clicks at most** in one message, unless the step below gives a longer
   list; then give the whole list as written. One click per line, the button's
@@ -49,7 +55,10 @@ twice, it failed.
   easier one or say what it means.
 - **Answers are buttons.** Use your ask-the-user tool for every question with
   set answers, and end each step that has clicks with **Done** (or **I see it**)
-  and **I'm stuck**. Never ask them to type an answer a button could give. If
+  and **I'm stuck**. Never ask them to type an answer a button could give. **One
+  exception:** when they add a folder or a file to the box where they type, it
+  isn't sent until they send a message. Leave the buttons off and have them type
+  **done**. If
   you don't have that tool, give the answers as short choices.
 - **Repeat, never point back.** When a step comes up again, give all its clicks
   again. Never say "use the clicks above" or "see step 3."
@@ -145,7 +154,7 @@ Use these words. Don't make up others.
 
   Then add: "If you lose these steps, click **AI Brain Setup** in the list on the
   left to see them again."
-- **Connect the folder to this chat:** the four clicks under "The folder" in step
+- **Connect the folder to this chat:** all the clicks under "The folder" in step
   2, given in full.
 - **Rename this chat:** In the left sidebar, point to this chat, click the three
   dots, click **Rename**, type the name, and press Enter.
@@ -191,7 +200,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.23", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.24", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -225,8 +234,9 @@ Ask: Done / I'm stuck. Say nothing about the folder in this message.
 
 ### Step 2: Check your folder, apps, and settings
 
-Five short parts, each in its own message: the folder, the star, the apps, the
-settings, and talking instead of typing.
+Four short parts, each in its own message: the folder, the apps, the settings, and
+talking instead of typing. Start each one with its own bold line, as given below.
+Don't mention the star here; it comes in step 8.
 
 **The folder.** It's called **AI Brain** and sits in their home folder. The name
 has to match, because step 4 finds it by name. It must not be inside iCloud,
@@ -236,27 +246,40 @@ here happens **in this chat. Never send them to a new chat for the folder.**
 
 - **Attached to this chat and in the right place:** say nothing and go on to the
   apps.
-- **On their computer but not attached:** they attach it. Why, in these words:
-  "Your AI Brain is a folder of notes on your own computer. This lets Claude work
-  in it."
+- **Not attached, or attached from the wrong place:** never assume they already
+  have the folder, and don't ask if they do. The steps below work either way.
 
-  1. Look at the box where you type. Click the **+** by it. A small menu pops up.
-  2. Click **Add folder**. A window opens that shows the folders on your computer.
-  3. Find the folder named **AI Brain**. It's in your home folder, next to Desktop
-     and Downloads. Click it once, then click **Open**.
-  4. Look by the box where you type again. You should now see the words **AI
-     Brain**. That means this chat can use your AI Brain.
+Bold line: **First, your folder.** Why, in these words: "Your AI Brain is a folder of notes on your own computer.
+Let's make that folder and connect it to this chat, so Claude can work in it."
+Give only the clicks for their computer.
 
-  Ask: Done / I'm stuck.
-- **Not there, or in the wrong place:** they make it first, then attach it with
-  the clicks above, given in full in the next message. If you can't tell where it
-  is, ask "Is your AI Brain folder in your home folder, next to Desktop and
-  Downloads?" Yes / No / Not sure. Treat "Not sure" as no.
-  - **Mac:** open **Finder**. Press Command, Shift, H. Click **File**, then **New
-    Folder**. Name it **AI Brain** and press Enter.
-  - **Windows:** open **File Explorer**. Click the address bar, type
-    `%USERPROFILE%`, and press Enter. Right-click an empty spot, click **New**,
-    then **Folder**. Name it **AI Brain** and press Enter.
+**Mac:**
+
+1. Look at the box where you type. Click the **+** in it. A small menu pops up.
+2. Click **Add folder**. A window opens that shows the folders on your computer.
+3. Hold down **Command** and **Shift**, and press **H**. You're now in your home
+   folder. You should see Desktop and Downloads there.
+4. Look for a folder named **AI Brain**. If it's there, click it once and go to
+   number 6.
+5. If it isn't there, click **New Folder** at the bottom left. Type **AI Brain**
+   and click **Create**.
+6. Click **Open** at the bottom right.
+7. Look inside the box where you type. You should now see a small gray card that
+   says **AI Brain**. It's not connected yet. You have to send it.
+8. Click in the box, type **done**, and press **Enter**. That sends the folder to
+   this chat.
+
+**Windows:** the same, except for these:
+
+- Number 3: click the long bar at the top of the window, type `%USERPROFILE%`, and
+  press **Enter**.
+- Number 5: click **New folder** near the top of the window, type **AI Brain**, and
+  press **Enter**. Then click it once.
+- Number 6: click **Select Folder** at the bottom right.
+
+**Don't show buttons with this message.** If they click a button, the folder never
+gets sent. Put this under the steps instead: "Can't find something? Type
+**stuck**."
 
 **Then check it for real.** Look for `.brain-setup.json` inside the folder. If
 it's there, this isn't their first time: go back to "Before step 1," number 2. If
@@ -265,35 +288,29 @@ attached. Never say the folder is ready until that worked. If it didn't, have
 them try the clicks once more. Only if it fails twice, have them open a new chat
 with their AI Brain connected (all the clicks) and type `/ai-brain:ai-brain-setup`.
 
-**The star.** Do this once the folder checks out. Why, in these words: "Let's make
-AI Brain your default folder. Then every new chat starts with your AI Brain
-already connected."
+**Apps.** Two short messages, one at a time.
 
-1. Look at the top of the list on the left side of Claude. Click **New**. An
-   empty chat opens.
-2. Look right under the box where you type. Click the small button there. It says
-   **Project or folder**, or the name of a folder. A list opens.
-3. Find **AI Brain** in that list. Move your mouse over it, but don't click it. A
-   small star shows up on the right.
-4. If the star is already blue, leave it alone. If it isn't, click the **star**.
-   It turns blue.
-5. Now come back here: in the list on the left, click **AI Brain Setup**.
+First message:
 
-Ask: The star is blue / I don't see AI Brain / I'm stuck. **"I don't see AI
-Brain":** give the clicks again in full, but at number 3 have them click **Add
-folder** at the bottom of the list, find **AI Brain** in their home folder, click
-it once, and click **Open**. Then they click the small button again and do the
-star. If there's no star, their Claude may be an older version. Skip it and keep
-going; the new-chat clicks still work without it.
+> **Next, get Obsidian**
+>
+> Obsidian is a free app. It shows your AI Brain as a map you can click around in.
 
-**Apps.** They need two. Ask which are already on their computer: Obsidian /
-Claude in Chrome / Both / Neither. For each one they don't have, send its own
-message with the link:
+Ask: "Do you have Obsidian on this computer?" Yes / No / I'm not sure. On "No" or
+"I'm not sure," give the link: https://obsidian.md/download . They need it by step
+5, so keep going while it installs.
 
-- **Obsidian:** a free app that shows your AI Brain as a map.
-  https://obsidian.md/download
-  They need it by step 5, so keep going while it installs.
-- **Claude in Chrome:** lets Claude work on websites for you.
+Second message:
+
+> **Now, let Claude use websites**
+>
+> Claude can open websites and do work there for you, like filling out a form.
+
+Ask: "Do you use Google Chrome?" Yes / No / I'm not sure.
+
+- **Yes:** they add Claude in Chrome, so Claude can work in the browser they
+  already use. If you can already reach Chrome on this computer, skip the clicks and go on.
+  If you can reach it but can't tell which computer it's on, give the clicks.
 
   1. Open this in **Google Chrome**:
      https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn
@@ -302,20 +319,22 @@ message with the link:
   4. Click the **puzzle piece** at the top right of Chrome, then the
      **thumbtack** next to **Claude**.
 
-  Ask: Done / I don't have Chrome / I'm stuck. No Chrome: get it at
-  https://www.google.com/chrome first, then give all four clicks again.
-
-**Check Claude in Chrome yourself** before you call it done: see whether you can
-reach their browser. If you can't, have them make sure Chrome is open and the
-extension is signed in to the same account, then check again. It's required, so
-don't offer to skip it. If their company blocks it, tell them their Claude admin
-or IT person has to allow it, mark step 2 open with that reason, and keep going.
+  Ask: Done / Skip this / I'm stuck. After **Done**, check it yourself: see
+  whether you can reach their browser. If you can't, have them make sure Chrome is
+  open and the extension is signed in to the same account, then check once more.
+  If it still doesn't work, or their company blocks it, treat it as a no.
+- **No, not sure, or skipped:** say: "That's fine. Claude has its own browser built
+  in, so there's nothing to install." Then go on. Never tell them to get Chrome or
+  to change browsers, and never offer the extension for Edge, Brave, Safari, or
+  Firefox. This never holds up the step. Only if they ask how it works: Claude opens
+  it next to the chat, they sign in to a site there the first time, and it stays
+  signed in after that.
 
 **Settings.** Don't ask whether they did these in the pre-work. Walk everyone
 through them, since looking takes the same clicks as fixing. Two messages, each
 with every click written out as below. No question until the end of each one.
 
-First message. Why, in these words: "Let's help Claude remember you. There are
+First message. Bold line: **Now, two settings.** Why, in these words: "Let's help Claude remember you. There are
 two settings to check. Blue means on. Gray means off. We want both blue."
 
 1. Look at the bottom left corner of Claude. You'll see your name. Click it.
@@ -330,7 +349,7 @@ two settings to check. Blue means on. Gray means off. We want both blue."
 
 Ask: "Are both settings blue?" Both are blue / I'm stuck.
 
-Second message. Why, in these words: "Now let's keep your chats private. This
+Second message. Bold line: **Keep your chats private.** Why, in these words: "This
 setting stops your chats from being used to train Claude. We want this one gray."
 
 1. In the list on the left, click **Privacy**.
@@ -344,35 +363,31 @@ If they're stuck, ask for a screenshot and tell them the one next click. If a
 setting isn't there or won't change, their company's Claude admin probably
 controls it. Note it and keep going.
 
-**Talking instead of typing.** Last, on its own. Why, in these words: "You can
-talk to Claude instead of typing. It's faster." Ask: Set up the shortcut / I'll
-use the microphone button.
+**Talking instead of typing.** Last, on its own. Don't ask if they want it.
+Recommend it, then have them try it. There's nothing to set up. Send this, in these
+words, with the keys for their computer (Windows: **Ctrl** and **D**):
 
-For the shortcut:
-
-1. Look at the bottom left corner of Claude. You'll see your name. Click it.
-2. A small menu pops up. Click **Settings**.
-3. In the list of words on the left, click **Desktop app**. It's near the bottom.
-4. Find the words **Quick write**.
-5. Below that, find **Dictate anywhere**. Look to the right of it. If it's gray,
-   click it so it turns blue.
-6. If you see a **Got it** button, click it.
-7. If your computer asks to allow the microphone or accessibility, say yes. That
-   lets Claude hear you and type what you say.
-8. Click the **X** in the top right corner to close the window.
-
-Then have them try it here. Show only the line for their computer:
-
-> **Mac:** hold the **right Command** key, talk, and let go.
-> **Windows:** hold the **right Ctrl** key, talk, and let go.
+> **Last, talk instead of typing**
 >
-> You can talk for up to two minutes at a time.
+> We recommend talking to Claude instead of typing. It's faster, and you'll say
+> more than you'd type. The more Claude knows, the better it does the work.
+>
+> Let's try it now:
+> 1. Click in the box where you type.
+> 2. Hold down **Command** and press **D**. Then let go of both.
+> 3. If your computer asks to use the microphone, say yes. Then do number 2 again.
+> 4. Say: "Hello Claude, I'm talking instead of typing."
+> 5. Hold down **Command** and press **D** again to stop. Your words show up in the
+>    box.
+> 6. Press **Enter** to send it.
+>
+> Didn't work? Click the **microphone** in the box and talk. It does the same thing.
 
-Ask: It worked / I'm stuck. If **Quick write** isn't there (it isn't on Team and
-Enterprise plans yet), their keyboard doesn't have that key, or it doesn't work,
-don't fix it on the call. Say: "Click the **microphone** in the message box and
-talk." Save "voice" in "answers" as "shortcut" or "microphone." This never holds
-up the step.
+**Don't show buttons with this message.** What they say is the answer. When it
+arrives, say in one line that it worked and go on, even if a word came out wrong.
+Save "voice" in "answers" as "shortcut," or "microphone" if they say they used that.
+If neither works, don't fix it on the call. This never holds up the step. Never
+send them to Settings for this, and never set up **Quick write**.
 
 ### Step 3: Build your AI Brain
 
@@ -712,18 +727,25 @@ Ask: Do it now / Do it after the call. Either way, give them the clicks below in
 full. If later, also put them in `Start here.md` in full, mark the step open, and
 go to step 9.
 
-This gets its own chat. Say: "Your interview gets its own chat. A new chat can't
-see your AI Brain until you connect the folder to it. Here's how."
+This gets its own chat. Say: "Your interview gets its own chat. While we're there,
+we'll make AI Brain your default folder. Then every new chat starts with your AI
+Brain already connected. Here's how."
 
 1. Look at the top of the list on the left side of Claude. Click **New**. An
    empty chat opens.
-2. Look right under the box where you type. You'll see a small button. If it says
-   **AI Brain**, your folder is already connected, so go to number 4.
-3. If it says anything else, click it. A list opens. Click **AI Brain** in that
-   list. If it isn't there, click **Add folder** at the bottom, find **AI Brain**
-   in your home folder, click it once, then click **Open**. The button should now
-   say **AI Brain**.
-4. Click in the box, type `/ai-brain:context-interview`, and press Enter.
+2. Look right under the box where you type. Click the small button there. It says
+   **AI Brain**, **Project or folder**, or the name of another folder. A list opens.
+3. Find **AI Brain** in that list. If it isn't there, click **Add folder** at the
+   bottom, find **AI Brain** in your home folder, click it once, and click **Open**.
+   Then click the small button again.
+4. Move your mouse over **AI Brain**. A small star shows up on the right. Click the
+   **star**. It turns blue. If it's already blue, leave it alone.
+5. Look for a blue check next to **AI Brain**. If there isn't one, click **AI
+   Brain**. The small button should now say **AI Brain**.
+6. Click in the box, type `/ai-brain:context-interview`, and press Enter.
+
+If they don't see a star, their Claude may be an older version. They skip number 4;
+everything else still works.
 
 Then add: "If you lose these steps, click **AI Brain Setup** in the list on the
 left to see them again. When the interview is done, click **AI Brain Setup**, type
@@ -852,7 +874,7 @@ This is the payoff. Keep it moving and let it show off.
    Scheduled page instead, then **Today**. Ask: Show me mine / I have a question.
 
    On **Show me mine**, read `Today.md` and follow it now, as if they had said
-   "Good morning," but skip its review questions; the first real one asks them. If
+   "Good morning," but skip its review questions and its idea to build; the first real one asks them. If
    their main work email or calendar isn't connected yet, say in one line which
    accounts this covers. End with: "This is what you'll wake up to. Now let's work
    one of these together." Ask: Let's go / I have a question. Only then start the
@@ -868,8 +890,35 @@ This is the payoff. Keep it moving and let it show off.
    they'd ask an assistant: "Find the last thing Mike sent about the budget," or
    "Move my 3 pm to Friday." Anything that changes or sends something gets a yes
    first. Show them the habit: say what you want done, not how to do it.
+5. **What Claude could take over.** Only if there's at least one idea in `Claude
+   could do this.md`. Bold line: **Claude found some work it could take off your
+   plate.** Say: "While you did your interview, I looked for things you do over and
+   over." Show the ideas, two lines each: what you saw, and what you could do. Then
+   say: "I won't build any of these on my own. When you're ready, we'll build one
+   together, and you decide how it works." Ask: "Did I get these right?" Yes /
+   Some are off. Fix or remove what's off. **Don't build one now;** that's the next
+   session.
 
 ## Finish
+
+**First, the star,** unless it's done. If they did the Context Interview during
+setup, ask: "Did the star next to AI Brain turn blue?" Yes / No / I didn't see a
+star. On "Yes" or "I didn't see a star," go on. On "No," or if they saved the
+interview for later, say: "One last thing. Let's make AI Brain your default folder.
+Then every new chat starts with your AI Brain already connected." Then:
+
+1. Look at the top of the list on the left side of Claude. Click **New**. An
+   empty chat opens.
+2. Look right under the box where you type. Click the small button there. A list
+   opens.
+3. Find **AI Brain** in that list. If it isn't there, click **Add folder** at the
+   bottom, find **AI Brain** in your home folder, click it once, and click **Open**.
+   Then click the small button again.
+4. Move your mouse over **AI Brain**. A small star shows up on the right. Click the
+   **star**. It turns blue.
+5. Come back here: in the list on the left, click **AI Brain Setup**.
+
+Ask: The star is blue / I don't see a star / I'm stuck.
 
 Run the check one last time. Then write `Start here.md` at the top of their
 folder, one page at most, in plain words, using what's true for them:
@@ -882,11 +931,11 @@ folder, one page at most, in plain words, using what's true for them:
      "scheduled_section" is false, give the clicks for the Scheduled page.) If it isn't there, start a new chat, connect your
      AI Brain folder (give all the clicks), and say "Good morning."
   2. When Claude gets something wrong, say so in the chat. It fixes it for good.
-  3. When you catch yourself doing something over and over, say "Add this to my
-     Claude could do this list." We'll pick one next session and build it.
+  3. Once a week, Today suggests a job Claude could take over. When one sounds
+     right, say yes and build it together.
 - What they can say any time: "What's on my plate?" shows every open to-do, and
   "Good morning" starts Today
-- Their AI Brain folder is starred, so every new chat starts with it. If a chat
+- If their AI Brain folder is starred: every new chat starts with it. If a chat
   says it can't see their AI Brain, the clicks to connect it
 - How to talk instead of type, with the one line that works for them
 - Which apps are connected, and which aren't yet
@@ -894,8 +943,8 @@ folder, one page at most, in plain words, using what's true for them:
   projects and other questions
 - `/ai-brain:checkup` if something seems off, and `/ai-brain:add-app` for a new app
 - What's left to do, including every step they skipped
-- **Next session:** the People Interview, and the best idea from their Claude
-  could do this list
+- **Next session:** the People Interview, and building the first job from their
+  Claude could do this list
 
 If that file is already there, update it. End with the map, everything checked
 off that's done, with real numbers, then the three habits. Don't call the setup
@@ -915,7 +964,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.23"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.24"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete

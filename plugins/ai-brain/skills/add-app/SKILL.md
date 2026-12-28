@@ -11,7 +11,7 @@ description: >-
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.23"
+  version: "0.4.24"
 ---
 
 # Add an app
@@ -28,6 +28,9 @@ Windows key, Shift, S, drag a box, then press Control, V in this chat. Always sa
 
 ## How to act
 
+- **Never show a question by itself.** First say in a line or two what it's about
+  and why you're asking. Keep the question to one short line.
+- **Never use an em dash.** Use a period or a comma.
 - **One step at a time.** Do it or ask for it, then wait. Keep messages to a few
   lines, in plain words.
 - **Do the work yourself.** Only ask them to do what you can't: click something

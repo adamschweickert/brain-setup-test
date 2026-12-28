@@ -8,7 +8,7 @@ description: >-
   didn't run," or "Today didn't show up." Not for first-time setup (ai-brain-setup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.23"
+  version: "0.4.24"
 ---
 
 # AI Brain checkup

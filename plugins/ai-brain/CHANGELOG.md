@@ -2,6 +2,18 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.24 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Claude finds work it could take off your plate.** It notices jobs you do over and over and keeps a list. Once a week, Today suggests one. You build it together, and you decide how it works.
+- **Making your folder is part of setup.** You make it and connect it in one step.
+- **Talk with two keys.** Hold down Command and press D to talk, and press them again to stop. On Windows, it's Ctrl and D. There's nothing to set up.
+- **Chrome is optional.** If you don't use it, Claude uses its own browser.
+- **Every question says what it's about first.**
+- **AI Brain becomes your default folder** when you start your Context Interview.
+- **Titles show once** in Obsidian.
+
 ## 0.4.23 (December 28, 2026)
 
 Test version. Not for clients yet.
