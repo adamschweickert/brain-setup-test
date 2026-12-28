@@ -2,6 +2,15 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.15 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Your map starts with real people on it.** While you do your Context Interview, Claude drafts notes on the 15 people you deal with most, plus companies and projects, from your last 30 days. Each one says Draft until you check it.
+- **Color on your map.** People are orange. Your businesses and projects are blue.
+- **What comes next is clear.** Setup explains what fills your map: your apps, your two interviews, and Learn.
+- **Doctors, lawyers, and advisers are included,** with only who they are and how to reach them. No private details.
+
 ## 0.4.14 (December 28, 2026)
 
 Test version. Not for clients yet.
