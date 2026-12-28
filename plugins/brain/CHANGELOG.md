@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.18 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Today is easy to find.** Setup shows you how to give Learn, Today, and Optimize their own spot in the list on the left.
+
 ## 0.4.17 (December 28, 2026)
 
 Test version. Not for clients yet.
