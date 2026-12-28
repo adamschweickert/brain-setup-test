@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.7 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Connecting your folder to a new chat is spelled out, click by click,** everywhere you're asked to open one. If you miss it, both interviews help you connect it right there.
+
 ## 0.4.6 (December 27, 2026)
 
 Test version. Not for clients yet.

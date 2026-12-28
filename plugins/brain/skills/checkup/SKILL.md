@@ -8,7 +8,7 @@ description: >-
   didn't run," or "Today didn't show up." Not for first-time setup (setup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.6"
+  version: "0.4.7"
 ---
 
 # AI Brain checkup
@@ -74,8 +74,20 @@ Only report what you checked. If you couldn't check something, say so.
 ## 3. Fix
 
 Ask which ones to fix, then do them. When a fix needs another command, give the
-clicks in full: at the top of the left sidebar, click **New chat**, make sure the
-folder says **AI Brain**, type the command, and press Enter.
+clicks in full, every time. First say: "A new chat can't see your AI Brain until
+you connect the folder to it."
+
+1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+   empty chat opens.
+2. Look at the box where you type. If you see the words **AI Brain** by it, your
+   folder is already connected, so go to number 6. If you don't, click the **+**
+   by the box. A small menu pops up.
+3. Click **Add folder**. A window opens that shows the folders on your computer.
+4. Find the folder named **AI Brain**. It's in your home folder, next to Desktop
+   and Downloads. Click it once, then click **Open**.
+5. Look by the box where you type again. You should now see the words **AI
+   Brain**. That means this chat can use your AI Brain.
+6. Click in the box, type **the command**, and press Enter.
 
 | Problem | Fix |
 |---|---|

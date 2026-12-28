@@ -9,7 +9,7 @@ description: >-
   questions about the user themselves (context-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.6"
+  version: "0.4.7"
 ---
 
 # People Interview
@@ -39,10 +39,21 @@ metadata:
 
 ## First
 
-1. Check that this task's folder has `CLAUDE.md` and `Brain/People`. If it
-   doesn't, they're in the wrong folder or haven't built their AI Brain. Tell them
-   which, and give them the clicks to go back: in the left sidebar, click
-   **AI Brain Setup** and type **I'm lost**. Then stop.
+1. Check that a folder connected to this chat has `CLAUDE.md` and `Brain/People`.
+   If not, the folder probably isn't connected yet. Fix it **in this chat**. Say:
+   "This chat can't see your AI Brain yet. Let's connect it." Then:
+
+   1. Look at the box where you type. Click the **+** by it. A small menu pops up.
+   2. Click **Add folder**. A window opens that shows the folders on your
+      computer.
+   3. Find the folder named **AI Brain**. It's in your home folder, next to
+      Desktop and Downloads. Click it once, then click **Open**.
+   4. Look by the box where you type again. You should now see the words **AI
+      Brain**.
+
+   Ask: Done / I'm stuck. Then check again. If the folder is connected but those
+   files aren't in it, their AI Brain isn't built yet: in the list on the left,
+   click **AI Brain Setup**, type **I'm lost**, and press Enter. Then stop.
 2. The first time only, have them rename and pin this chat so it's easy to come
    back to: in the left sidebar, point to this chat, click the three dots next
    to it, click **Rename**, type People Interview, and press Enter. Then click

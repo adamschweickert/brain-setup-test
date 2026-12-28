@@ -11,7 +11,7 @@ description: >-
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.6"
+  version: "0.4.7"
 ---
 
 # Add an app
@@ -67,8 +67,21 @@ it in `My connected apps.md` as not connected and stop.
 separate company that holds the sign-ins. Tell them that and get a yes. Then
 follow `SKILL_DIR/../setup/references/composio.md`.
 
-If the new connection doesn't show up here, have them start a new chat on their
-AI Brain folder and type `/brain:add-app` again. You'll pick up at step 2.
+If the new connection doesn't show up here, they need a new chat. Say: "A
+new chat can't see your AI Brain until you connect the folder to it." Then give
+these clicks in full. You'll pick up at step 2.
+
+1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+   empty chat opens.
+2. Look at the box where you type. If you see the words **AI Brain** by it, your
+   folder is already connected, so go to number 6. If you don't, click the **+**
+   by the box. A small menu pops up.
+3. Click **Add folder**. A window opens that shows the folders on your computer.
+4. Find the folder named **AI Brain**. It's in your home folder, next to Desktop
+   and Downloads. Click it once, then click **Open**.
+5. Look by the box where you type again. You should now see the words **AI
+   Brain**. That means this chat can use your AI Brain.
+6. Click in the box, type `/brain:add-app`, and press Enter.
 
 ### 4. Test it
 
@@ -103,7 +116,8 @@ each night.
   deals in HubSpot," and add it after a yes. Keep the words "read-only" in that
   step.
 - If there's no `Learn.md`, their files are from an older version. Have them open
-  a new chat on their AI Brain, type `/brain:setup`, and say "update my AI Brain
+  a new chat with their AI Brain connected (the same six clicks as in step 3,
+  given in full), type `/brain:setup`, and say "update my AI Brain
   files." Then come back to this step.
 
 ### 7. Approve it now, not at 11 pm

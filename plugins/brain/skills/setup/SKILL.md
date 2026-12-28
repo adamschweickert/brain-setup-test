@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.6"
+  version: "0.4.7"
 ---
 
 # AI Brain setup
@@ -118,13 +118,27 @@ with one button, **Let's go**. Show it again, with what's done checked off and r
 
 Use these words. Don't make up others.
 
-- **New chat on the AI Brain:** At the top of the left sidebar, click **New
-  chat** (in some versions, **New task**). Look at the folder shown with the
-  message box. If it isn't **AI Brain**, click it and choose **AI Brain**. Then
-  type what you're told and press Enter.
-- **Attach the folder to this chat:** Next to the message box, click the **+**.
-  Click **Add folder**. Choose **AI Brain** in your home folder and click
-  **Open**.
+- **New chat with their AI Brain connected:** Give all six clicks, every time.
+  Never shorten them to "make sure the folder says AI Brain." In some versions
+  the first button says **New task**. First say why, in these words: "A new chat
+  can't see your AI Brain until you connect the folder to it."
+
+  1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+     empty chat opens.
+  2. Look at the box where you type. If you see the words **AI Brain** by it, your
+     folder is already connected, so go to number 6. If you don't, click the **+**
+     by the box. A small menu pops up.
+  3. Click **Add folder**. A window opens that shows the folders on your computer.
+  4. Find the folder named **AI Brain**. It's in your home folder, next to Desktop
+     and Downloads. Click it once, then click **Open**.
+  5. Look by the box where you type again. You should now see the words **AI
+     Brain**. That means this chat can use your AI Brain.
+  6. Click in the box, type **what they need to type**, and press Enter.
+
+  Then add: "If you lose these steps, click **AI Brain Setup** in the list on the
+  left to see them again."
+- **Connect the folder to this chat:** the four clicks under "The folder" in step
+  2, given in full.
 - **Rename this chat:** In the left sidebar, point to this chat, click the three
   dots, click **Rename**, type the name, and press Enter.
 - **Go back to a chat:** In the left sidebar, click the chat's name.
@@ -165,7 +179,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.6", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.7", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -214,9 +228,12 @@ here happens **in this chat. Never send them to a new chat for the folder.**
   "Your AI Brain is a folder of notes on your own computer. This lets Claude work
   in it."
 
-  1. Next to the message box, click the **+**.
-  2. Click **Add folder**.
-  3. Choose **AI Brain** in your home folder and click **Open**.
+  1. Look at the box where you type. Click the **+** by it. A small menu pops up.
+  2. Click **Add folder**. A window opens that shows the folders on your computer.
+  3. Find the folder named **AI Brain**. It's in your home folder, next to Desktop
+     and Downloads. Click it once, then click **Open**.
+  4. Look by the box where you type again. You should now see the words **AI
+     Brain**. That means this chat can use your AI Brain.
 
   Ask: Done / I'm stuck.
 - **Not there, or in the wrong place:** they make it first, then attach it with
@@ -234,7 +251,7 @@ it's there, this isn't their first time: go back to "Before step 1," number 2. I
 it isn't, save it now with step 1 done. If you could save it, the folder is
 attached. Never say the folder is ready until that worked. If it didn't, have
 them try the clicks once more. Only if it fails twice, have them open a new chat
-on the AI Brain and type `/brain:setup`.
+with their AI Brain connected (all six clicks) and type `/brain:setup`.
 
 **Apps.** They need two. Ask which are already on their computer: Obsidian /
 Claude in Chrome / Both / Neither. For each one they don't have, send its own
@@ -492,8 +509,8 @@ Say these only if they come up:
 - No meeting recorder is fine.
 - A program that only lives on their computer may not connect.
 
-If a new connection doesn't show up here, have them open a new chat on the AI
-Brain and type `/brain:setup`; you'll pick up here. Have them rename the new chat
+If a new connection doesn't show up here, have them open a new chat with
+their AI Brain connected (all six clicks) and type `/brain:setup`; you'll pick up here. Have them rename the new chat
 **AI Brain Setup** and the old one **AI Brain Setup (old)**.
 
 An app you couldn't test is "not tested," never "working," and the step stays
@@ -597,16 +614,28 @@ checked off.
 Why: Claude shows them what it already knows about them, and they fix what's
 wrong.
 
-Ask: Do it now / Do it after the call. If later, tell them how to start it, mark
-the step open, and go to step 9.
+Ask: Do it now / Do it after the call. Either way, give them the clicks below in
+full. If later, also put them in `Start here.md` in full, mark the step open, and
+go to step 9.
 
-This gets its own chat:
+This gets its own chat. Say: "Your interview gets its own chat. A new chat can't
+see your AI Brain until you connect the folder to it. Here's how."
 
-1. At the top of the left sidebar, click **New chat**.
-2. Make sure the folder with the message box says **AI Brain**.
-3. Type `/brain:context-interview` and press Enter.
-4. When it's done, click **AI Brain Setup** in the left sidebar and type
-   **done**.
+1. Look at the top of the list on the left side of Claude. Click **New chat**. An
+   empty chat opens.
+2. Look at the box where you type. If you see the words **AI Brain** by it, your
+   folder is already connected, so go to number 6. If you don't, click the **+**
+   by the box. A small menu pops up.
+3. Click **Add folder**. A window opens that shows the folders on your computer.
+4. Find the folder named **AI Brain**. It's in your home folder, next to Desktop
+   and Downloads. Click it once, then click **Open**.
+5. Look by the box where you type again. You should now see the words **AI
+   Brain**. That means this chat can use your AI Brain.
+6. Click in the box, type `/brain:context-interview`, and press Enter.
+
+Then add: "If you lose these steps, click **AI Brain Setup** in the list on the
+left to see them again. When the interview is done, click **AI Brain Setup**, type
+**done**, and press Enter."
 
 When they're back, check that `user.md`, `soul.md`, and `identity.md` exist at
 the top of the folder and have real content. If they don't, the interview isn't
@@ -680,8 +709,8 @@ folder, one page at most, in plain words, using what's true for them:
 - **This week, three habits:**
   1. Every workday, open Today and work through at least one thing with Claude.
      (Say where it is: in the left sidebar, or under **Scheduled**, wherever
-     Learn's run showed up.) If it isn't there, start a new chat on your AI Brain
-     and say "Good morning."
+     Learn's run showed up.) If it isn't there, start a new chat, connect your
+     AI Brain folder (give all the clicks), and say "Good morning."
   2. When Claude gets something wrong, say so in the chat. It fixes it for good.
   3. When you catch yourself doing something over and over, say "Add this to my
      Claude could do this list." We'll pick one next session and build it.
@@ -708,7 +737,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.6"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.7"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
