@@ -44,7 +44,8 @@ account number, or sign-in code.
    `.brain-setup.json` (leave out the ones they chose to skip), and whether the
    plugin is newer than the "version" in that file. If it is newer and
    "declined_update" doesn't already name that version, that's a question for
-   step 7.
+   step 7. If the checkup found a new version out that isn't on this computer yet,
+   that's a question for step 7 too. Ask about each new version once.
 6. **Write the report** in today's Daily note, under an "Optimize" heading. If
    the note isn't there, make it from the Daily template. Add to what's there;
    never overwrite it.
@@ -61,3 +62,5 @@ account number, or sign-in code.
      Cruz, Cee Dee. Want me to add them?"
    - "Nothing new on Office Move since November 20. Is it still active?"
    - "There's a newer version of your AI Brain. Want me to update your files?"
+   - "A new version of your AI Brain is out. Want to get it now? It takes a few
+     clicks: https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update"

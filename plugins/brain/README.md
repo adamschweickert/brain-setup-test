@@ -13,9 +13,12 @@ already decided. This plugin builds it with you and keeps it growing.
 2. Click **Plugins** in the left sidebar.
 3. Click **Add**, then **Add marketplace**, and paste the address you were given.
 4. Click **brain** in the list, click **Add**, and make sure it's turned on. Blue means on.
-5. Open the marketplace's menu (the three dots) and turn on **Sync
-   automatically**, so you get new versions. If it won't turn on, use **Check for
-   updates** in the same menu when we tell you there's a new one.
+
+**Getting new versions:** you update the plugin yourself, in a few clicks. Claude
+tells you in Today when there's a new one. The
+[AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update) shows you
+where to click, and you can
+[sign up for update emails](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#updates) there.
 
 If a message offers **Grant access**, close it. You don't need it.
 
@@ -77,7 +80,8 @@ catches up the next time Claude opens, for up to 7 days.
 
 - Your notes are ordinary files in a folder on your computer. You own them, and
   you can open them without Claude.
-- This plugin sends nothing to BuildTheProcess. It has no tracking.
+- This plugin sends nothing to BuildTheProcess. It has no tracking. Once a week,
+  Claude looks at a public page on GitHub to see if there's a new version.
 - Claude reads your notes and your connected apps to do its work, so Anthropic
   handles that information under your Claude plan's terms.
 - Claude keeps your to-do list for you. It adds what you promise to do and checks
