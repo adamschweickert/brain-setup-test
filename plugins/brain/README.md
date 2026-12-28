@@ -85,7 +85,8 @@ catches up the next time Claude opens, for up to 7 days.
 - Claude reads your notes and your connected apps to do its work, so Anthropic
   handles that information under your Claude plan's terms.
 - Claude keeps your to-do list for you. It adds what you promise to do and checks
-  off what's done, and tells you when it does. It never deletes a to-do.
+  off what's done, and tells you when it does. It never deletes a to-do. If you
+  share a list, it asks before it closes someone else's.
 - Claude never sends an email or changes your calendar without showing you first
   and getting your yes.
 - Optimize may look up a company on the public web, using only its name. It never

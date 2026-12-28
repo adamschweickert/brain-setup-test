@@ -11,7 +11,7 @@ description: >-
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.18"
+  version: "0.4.19"
 ---
 
 # Add an app
@@ -144,21 +144,30 @@ lists their apps, add this one.
 There is only ever one to-do list. When their task app connects and To Do.md has
 been the list, move everything over in one go:
 
-1. Test that you can read the app. Then tell them what's about to happen: "I'll
-   move your 6 open to-dos into Todoist, and that's your one list from now on."
-   Get a yes.
-2. Add each open item from `To Do.md` to the app, following "The to-do list" in
-   `Brain/README.md`. Skip any that are already there.
-3. Read them back from the app. For each one that's there, change its line in
+1. Test that you can read the app. Then ask: "Do you want your to-dos to live in
+   Todoist from now on? I'll move your 6 open ones there, and that's your one
+   list." Yes, move it / No, keep the built-in one. On a no, stop here and leave
+   `To Do.md` as the list.
+2. Ask: "Does anyone else use this list with you?" Just me / Other people use it
+   too. Under "Whose is it?" in "The to-do list" part of `Brain/README.md`, add
+   one line: "Only [their name] uses this list," or "Other people use this list
+   too, so only to-dos assigned to [their name] are theirs. New ones go in
+   [their own spot in the app, such as My Tasks or Inbox], assigned to them."
+   Use their real name and the real spot. Never add their to-dos to a team
+   project unless they tell you to.
+3. Add each open item from `To Do.md` to the app, following "The to-do list" in
+   `Brain/README.md`, with any notes under it. Skip any that are already there.
+4. Read them back from the app. For each one that's there, change its line in
    `To Do.md` from `- [ ]` to `- [x]`, add "(moved to Todoist, Dec 23)," and put
    it under Done. Leave the file; never delete it.
-4. Search every file in their folder for "To Do.md" and change it to the app's
+5. Search every file in their folder for "To Do.md" and change it to the app's
    name everywhere it means the to-do list: `CLAUDE.md`, `Learn.md`, `Today.md`,
    `Brain/README.md`, each folder's `README.md`, `_Templates`, and project notes.
    In "The to-do list" part of `Brain/README.md`, leave the lines that describe
    what `To Do.md` looks like. Skip `Old versions` and Daily notes.
-5. In `.brain-setup.json`, change the to-do list in "answers" and take out
-   "task_app_wanted."
-6. Go on with "Approve it now," so Learn may add and check off to-dos at night.
+6. In `.brain-setup.json`, change the to-do list in "answers" and take out
+   "task_app_wanted." Then prove it works: add one to-do called "Test from
+   Claude," have them open the app and tell you they see it, and check it off.
+7. Go on with "Approve it now," so Learn may add and check off to-dos at night.
    If some items didn't make it into the app, say which, and leave those open in
    `To Do.md` until they do.

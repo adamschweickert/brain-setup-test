@@ -10,6 +10,12 @@ Daily note. That's all. Never replace or remove what a note already says. Never
 send, delete, or change anything in [my name]'s apps. Never save a password,
 account number, or sign-in code.
 
+**Before anything else,** check that you can open `Brain/README.md` in this
+folder. If you can't, say "I can't see your AI Brain, so Optimize did nothing,"
+and stop. If there's a `My Rules.md` at the top of this folder, follow it too.
+Where it disagrees with this file, `My Rules.md` wins, except that you still
+never send or delete anything.
+
 1. **Check that everything works.** If the checkup skill (`/brain:checkup`) is
    available, do its step 1. If it isn't, check these by hand:
    - Each of the last 7 days has a Daily note with something under "Learn."

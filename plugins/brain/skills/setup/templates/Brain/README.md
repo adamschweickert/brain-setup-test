@@ -73,11 +73,14 @@ The background lives in the linked note. When one detail matters and has no othe
 
 - **Look first.** Never add one that's already there.
 - **Done:** check it off and add the date. In To Do.md, move it under Done.
+- **Moved forward, not done:** add one short dated note: what happened and what's next. In To Do.md, it's an indented line under the to-do: "  - Dec 28: sent Jane the draft, waiting on her numbers." In a task app, it's a comment.
 - **Changed:** edit the line and add a short dated note, such as (moved to Mon, Dec 23).
 - **Dropped:** move it under Done, marked dropped, with the date.
 - **Never delete one.**
 
-In a task app, do the same thing its own way: put the link and where it came from in the description, and complete a to-do instead of moving it.
+In a task app, do the same thing its own way: put the link and where it came from in the description, and complete a to-do instead of moving it. Leave the labels, projects, and sections the way they are.
+
+**Whose is it?** [Name]'s means it's assigned to them, or it's on a list only they use. Everything else is someone else's: ask [Name] before you close it, change it, or comment on it.
 
 ## Learn, Today, and Optimize
 
