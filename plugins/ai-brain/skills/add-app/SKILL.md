@@ -7,11 +7,11 @@ description: >-
   list into a task app. Use when the
   user runs /ai-brain:add-app, or says "I got a new app," "connect Fathom," "add my
   meeting recorder," "add my second email," or "my AI Brain should read X." Not
-  for first-time setup (setup) or for a connection that stopped working
+  for first-time setup (brain-setup) or for a connection that stopped working
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.21"
+  version: "0.4.22"
 ---
 
 # Add an app
@@ -39,7 +39,7 @@ Windows key, Shift, S, drag a box, then press Control, V in this chat. Always sa
   tested," never "working."
 
 `SKILL_DIR` means the folder this SKILL.md is in. Their folder is the one this
-task started in. If it has no `Brain` folder, they need `/ai-brain:setup` first;
+task started in. If it has no `Brain` folder, they need `/ai-brain:brain-setup` first;
 say so and stop.
 
 ## Steps
@@ -65,7 +65,7 @@ it in `My connected apps.md` as not connected and stop.
 
 **More than one account on the same app:** this goes through Composio, a
 separate company that holds the sign-ins. Tell them that and get a yes. Then
-follow `SKILL_DIR/../setup/references/composio.md`.
+follow `SKILL_DIR/../brain-setup/references/composio.md`.
 
 If the new connection doesn't show up here, they need a new chat. Say: "A
 new chat can't see your AI Brain until you connect the folder to it." Then give
@@ -115,7 +115,7 @@ each night.
   step.
 - If there's no `Learn.md`, their files are from an older version. Have them open
   a new chat with their AI Brain connected (the same clicks as in step 3,
-  given in full), type `/ai-brain:setup`, and say "update my AI Brain
+  given in full), type `/ai-brain:brain-setup`, and say "update my AI Brain
   files." Then come back to this step.
 
 ### 7. Approve it now, not at 11 pm

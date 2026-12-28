@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.22 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Setup is easier to find.** Type `/brain` and it comes right up. The full command is `/ai-brain:brain-setup`.
+
 ## 0.4.21 (December 28, 2026)
 
 Test version. Not for clients yet.
