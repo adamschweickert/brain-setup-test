@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.3"
+  version: "0.4.4"
 ---
 
 # AI Brain setup
@@ -161,7 +161,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.3", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.4", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -172,7 +172,8 @@ Once a step is finished and checked, save `.brain-setup.json`:
 After step 3, also save an "answers" entry with their first name, each business
 exactly as you gave it to the script, their to-do list right now (the task app's
 name, or To Do.md), the task app they named if it isn't connected yet (as
-"task_app_wanted"), and which of Obsidian, Wispr Flow, and Claude in Chrome they have.
+"task_app_wanted"), which of Obsidian and Claude in Chrome they have, and how they talk to
+Claude ("voice": "shortcut" or "microphone").
 Put nothing else in the file.
 
 If Python isn't available (on Windows try `python` and `py -3`), do the same
@@ -194,7 +195,8 @@ Ask: Done / I'm stuck. Say nothing about the folder in this message.
 
 ### Step 2: Check your folder, apps, and settings
 
-Three short checks, each in its own message: the folder, the apps, the settings.
+Four short parts, each in its own message: the folder, the apps, the settings, and
+talking instead of typing.
 
 **The folder.** It's called **AI Brain** and sits in their home folder. The name
 has to match, because step 4 finds it by name. It must not be inside iCloud,
@@ -230,21 +232,30 @@ attached. Never say the folder is ready until that worked. If it didn't, have
 them try the clicks once more. Only if it fails twice, have them open a new chat
 on the AI Brain and type `/brain:setup`.
 
-**Apps.** Ask which of these are on their computer, so they can click all that
-apply. Give a link only for the ones they don't have, with one line on what it
-does:
+**Apps.** They need two. Ask which are already on their computer: Obsidian /
+Claude in Chrome / Both / Neither. For each one they don't have, send its own
+message with the link:
 
-- **Obsidian** (needed): lets them see their AI Brain.
+- **Obsidian:** a free app that shows your AI Brain as a map.
   https://obsidian.md/download
-- **Wispr Flow** (optional): talk instead of type.
-  https://wisprflow.ai/r?ADAM29776
-- **Claude in Chrome** (optional): lets Claude work in their browser.
-  https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn
+  They need it by step 5, so keep going while it installs.
+- **Claude in Chrome:** lets Claude work on websites for you.
 
-In this list, say what Obsidian is: "a free app that shows your AI Brain as a
-map." They need it by step 5, so keep going while it installs. Never push the
-other two. (The Wispr Flow link is BuildTheProcess's referral link; if asked,
-say so.)
+  1. Open this in **Google Chrome**:
+     https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn
+  2. Click **Add to Chrome**.
+  3. Sign in with the same Claude account you use here.
+  4. Click the **puzzle piece** at the top right of Chrome, then the
+     **thumbtack** next to **Claude**.
+
+  Ask: Done / I don't have Chrome / I'm stuck. No Chrome: get it at
+  https://www.google.com/chrome first, then give all four clicks again.
+
+**Check Claude in Chrome yourself** before you call it done: see whether you can
+reach their browser. If you can't, have them make sure Chrome is open and the
+extension is signed in to the same account, then check again. It's required, so
+don't offer to skip it. If their company blocks it, tell them their Claude admin
+or IT person has to allow it, mark step 2 open with that reason, and keep going.
 
 **Settings.** Ask if the three settings from the pre-work are done: Yes / Not
 sure. On "Not sure," give the first message, then the second:
@@ -261,6 +272,30 @@ Then:
 
 A missing switch usually means their company's Claude admin controls it. Note it
 and keep going.
+
+**Talking instead of typing.** Last, on its own. Why, in these words: "You can
+talk to Claude instead of typing. It's faster." Ask: Set up the shortcut / I'll
+use the microphone button.
+
+For the shortcut:
+
+1. Click your name in the bottom left, then **Settings**.
+2. Click **Desktop app** on the left.
+3. Under **Quick write**, turn on **Dictate anywhere**, then click **Got it**.
+4. If your computer asks to allow **Microphone** or **Accessibility**, allow it.
+
+Then have them try it here. Show only the line for their computer:
+
+> **Mac:** hold the **right Command** key, talk, and let go.
+> **Windows:** hold the **right Ctrl** key, talk, and let go.
+>
+> You can talk for up to two minutes at a time.
+
+Ask: It worked / I'm stuck. If **Quick write** isn't there (it isn't on Team and
+Enterprise plans yet), their keyboard doesn't have that key, or it doesn't work,
+don't fix it on the call. Say: "Click the **microphone** in the message box and
+talk." Save "voice" in "answers" as "shortcut" or "microphone." This never holds
+up the step.
 
 ### Step 3: Build your AI Brain
 
@@ -625,6 +660,7 @@ folder, one page at most, in plain words, using what's true for them:
      Claude could do this list." We'll pick one next session and build it.
 - What they can say any time: "What's on my plate?" shows every open to-do, and
   "Good morning" starts Today
+- How to talk instead of type, with the one line that works for them
 - Which apps are connected, and which aren't yet
 - How to add the AI Brain to a project, and which projects still need it
 - `/brain:checkup` if something seems off, and `/brain:add-app` for a new app
@@ -645,7 +681,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.3"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.4"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete

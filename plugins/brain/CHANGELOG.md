@@ -2,6 +2,13 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.4 (December 27, 2026)
+
+Test version. Not for clients yet.
+
+- **Claude in Chrome is now required,** and setup makes sure it works, so Claude can do jobs on websites for you.
+- **Talk instead of type, with nothing extra to install.** Setup turns on Claude's own shortcut: hold the right Command key on a Mac, or right Ctrl on Windows, and talk. Wispr Flow is no longer part of setup.
+
 ## 0.4.3 (December 27, 2026)
 
 Test version. Not for clients yet.

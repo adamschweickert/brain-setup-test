@@ -8,7 +8,8 @@ already decided. This plugin builds it with you and keeps it growing.
 
 ## Install it
 
-1. Open Claude on your computer. You need a paid plan.
+1. Open Claude on your computer. You need a paid plan. You'll also need two free
+   apps, and setup helps you get them: Obsidian, and Claude in Chrome.
 2. Click **Plugins** in the left sidebar.
 3. Click **Add**, then **Add marketplace**, and paste the address you were given.
 4. Click **brain** in the list, click **Add**, and make sure its switch is on.

@@ -9,7 +9,7 @@ description: >-
   Brain folder. Not for talking about the people in their life (people-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.3"
+  version: "0.4.4"
 ---
 
 # Context Interview
@@ -26,10 +26,10 @@ metadata:
   can't see their chats or apps. Lead with what you found. If you found little,
   just ask, and never mention what you couldn't find.
 - **Talk, don't type.** Near the start, once per chat, give one tip in a line
-  or two. If `.brain-setup.json` says they have Wispr Flow: "Tip: hold your
-  Wispr Flow key and just talk (on a Mac it's usually **fn**; on Windows,
-  **Ctrl** and the **Windows** key), then let go." If not, or you can't tell:
-  "Tip: click the microphone in the message box and just talk; it's faster than
+  or two. If `.brain-setup.json` says "voice" is "shortcut": "Tip: hold the
+  **right Command** key and just talk, then let go. You get two minutes at a
+  time." (On Windows it's **right Ctrl**.) If not, or you can't tell: "Tip:
+  click the **microphone** in the message box and just talk; it's faster than
   typing." Longer, rambling answers are welcome; you'll sort them out.
 - **"I'm stuck":** ask for a screenshot, and say how. On a Mac: press Command,
   Shift, 4, drag a box around the screen, then drag the picture into this chat.
