@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.14"
+  version: "0.4.15"
 ---
 
 # AI Brain setup
@@ -187,7 +187,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.14", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.15", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -460,8 +460,12 @@ Ask: Done / I'm stuck. Second message:
 2. In the thin strip of icons on the far left, click the one with connected dots
    (**Open graph view**).
 
-> **You should see** a few dots on the screen. That's your map. It's small because
-> your AI Brain is brand new. It grows every day.
+> **You should see** a few dots on the screen. That's your map. The blue dots are
+> your businesses. It's small because your AI Brain is brand new.
+>
+> **It fills up from here.** Next we connect your apps, so Claude can add your
+> people, companies, and projects. Your interviews add what only you know. Then
+> Learn adds more every night.
 
 Ask: I see it / I'm stuck. The name in the corner is the real check. If a page
 titled with today's date opened, that's where Claude writes down what happened
@@ -662,7 +666,13 @@ see your AI Brain until you connect the folder to it. Here's how."
 
 Then add: "If you lose these steps, click **AI Brain Setup** in the list on the
 left to see them again. When the interview is done, click **AI Brain Setup**, type
-**done**, and press Enter."
+**done**, and press Enter. While you're there, I'll start filling in your map with
+the people and projects I find in your apps."
+
+**Don't stop there.** In the same turn, right after you send that message, follow
+`SKILL_DIR/references/first-fill.md` from start to finish. If they chose to do the
+interview after the call, tell them in one line that you're filling in their map,
+do the first fill now, and then go to step 9.
 
 When they're back, check that `user.md`, `soul.md`, and `identity.md` exist at
 the top of the folder and have real content. If they don't, the interview isn't
@@ -732,11 +742,29 @@ on the call. Send them to the AI Brain Guide and mark the step done.
 
 This is the payoff. Keep it moving and let it show off.
 
-1. **Their map, now that it's grown.** Have them open Obsidian and click the icon
-   with connected dots on the far left (**Open graph view**) again. In two
-   sentences: each dot is a person, project, company, or day, each line is a
-   connection, and it already grew since step 5. Then they come back to this
-   chat.
+1. **Their map, now that it's grown.** First count the People, Companies, and
+   Projects notes, leaving out README files. If the first fill didn't run and
+   email or calendar is connected, do it now, before you show the map. Then have
+   them open Obsidian and click the icon with connected dots on the far left
+   (**Open graph view**) again, look, and come back to this chat. Use real
+   numbers, and never say it grew if it didn't:
+
+   > **Orange dots are people. Blue dots are your businesses and projects.** The
+   > bigger the dot, the more it's connected to. Claude just added 15 people, 6
+   > companies, and 4 projects.
+   >
+   > **This is your starting point.** Here's what fills it in:
+   > - **Your apps:** Claude drafted these from your last 30 days. Some may be
+   >   off. That's what the interview is for.
+   > - **Your Context Interview:** teaches Claude who you are, what matters to
+   >   you, and how you like to work.
+   > - **Your People Interview:** you fix the drafts and add what only you know.
+   >   We do this one together next time.
+   > - **Learn:** adds more every night.
+
+   If the Context Interview is done, say so on its line. If it isn't, say: "You
+   still have this one to do. It's the biggest thing you can do to make Claude
+   more useful to you," and give all its clicks from step 8.
 2. **Today, live.** If their main work email or calendar isn't connected yet,
    say in one line which accounts this covers. Then read `Today.md` and follow it
    now, as if they had said "Good morning," but skip its review questions; the
@@ -799,7 +827,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.14"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.15"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
@@ -818,7 +846,8 @@ skill's version.
    the Instructions box, then paste the new ones. In
    `_Templates/Daily.md`, "Brain sweep" becomes "Learn." Leave the Daily notes
    they already have alone; Learn understands the old heading.
-5. **Missing folders and files:** run the build command in step 3 again with
+5. **Missing folders and files:** have them quit Obsidian first, so it doesn't
+   write over the map's colors. Then run the build command in step 3 again with
    their saved answers. It adds only what isn't there.
 6. **Scheduled tasks:** rename our old ones only (step 7 says how to tell) and point each at its new file, as in
    step 7.

@@ -72,6 +72,8 @@ def merge_json(target, ours):
         return "left alone (could not read it)"
     if not isinstance(theirs, dict):
         return "left alone (older Obsidian format)"
+    if target.name == "graph.json" and not theirs.get("colorGroups"):
+        theirs.pop("colorGroups", None)  # an empty list just means they never picked colors
 
     differ = ["%s is %s, setup uses %s" % (k, json.dumps(theirs[k]), json.dumps(v))
               for k, v in ours.items() if k in theirs and theirs[k] != v]

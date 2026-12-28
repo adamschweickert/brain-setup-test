@@ -30,15 +30,16 @@ account number, or sign-in code.
      nothing else about [my name]'s business. If you can't tell which company
      it is, leave it.
    - **People: never look them up on the web.** Use only [my name]'s own apps.
-   - Skip doctors, lawyers, financial advisers, and other private matters, and
-     leave out health and money details about anyone.
+   - For doctors, lawyers, financial advisers, and anyone like them, fill in only
+     who they are and how to reach them. Leave out health, legal, and money
+     details about anyone.
    - Add only what you found, with where it came from and the date in the
      note's history. If it disagrees with the note, don't change the note; make
      it a question in step 7.
 4. **Find people the AI Brain doesn't know:** only once `Brain/People` has at
    least 5 notes. Anyone [my name] emailed or met with at least 3 times in the
    last 30 days, from a work account, who has no note. Skip newsletters,
-   automated mail, mass emails, and private matters. At most 5, the most
+   automated mail, and mass emails. At most 5, the most
    frequent first.
 5. **Look for unfinished setup and updates:** steps listed as open in
    `.brain-setup.json` (leave out the ones they chose to skip), and whether the

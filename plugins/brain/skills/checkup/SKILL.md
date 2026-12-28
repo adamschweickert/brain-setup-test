@@ -8,7 +8,7 @@ description: >-
   didn't run," or "Today didn't show up." Not for first-time setup (setup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.14"
+  version: "0.4.15"
 ---
 
 # AI Brain checkup
@@ -59,8 +59,7 @@ Then check what the script can't see:
 - **People the AI Brain doesn't know:** if email or calendar is connected and
   `Brain/People` has at least 5 notes, find anyone they emailed or met with at
   least 3 times in the last 30 days, from a work account, who has no note in
-  `Brain/People`. Skip newsletters, automated mail, mass emails, and anyone who
-  looks like a doctor, lawyer, financial adviser, or other private matter. Name
+  `Brain/People`. Skip newsletters, automated mail, and mass emails. Name
   at most 5, the most frequent first.
 - **Apps they use but haven't connected:** if their email or calendar shows a
   tool they clearly use every week (for example, Zoom meetings but no meeting
