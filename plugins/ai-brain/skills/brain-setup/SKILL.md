@@ -1,17 +1,17 @@
 ---
-name: setup
+name: brain-setup
 description: >-
   Sets up the user's AI Brain in Claude, start to finish, one step at a time:
   builds the folder, connects their apps, schedules Learn, Today, and Optimize,
   runs the Context Interview, shows how to use it in projects, and ends by
   showing it working. Picks up where it left off, and updates their files when
-  a new version comes out. Use when the user runs /ai-brain:setup, or says "set up
+  a new version comes out. Use when the user runs /ai-brain:brain-setup, or says "set up
   my AI Brain," "continue my setup," "where were we on the setup," "update my
   AI Brain files," or "I'm lost" during setup. Not for checking a finished AI
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.21"
+  version: "0.4.22"
 ---
 
 # AI Brain setup
@@ -191,7 +191,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.21", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.22", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -263,7 +263,7 @@ it's there, this isn't their first time: go back to "Before step 1," number 2. I
 it isn't, save it now with step 1 done. If you could save it, the folder is
 attached. Never say the folder is ready until that worked. If it didn't, have
 them try the clicks once more. Only if it fails twice, have them open a new chat
-with their AI Brain connected (all the clicks) and type `/ai-brain:setup`.
+with their AI Brain connected (all the clicks) and type `/ai-brain:brain-setup`.
 
 **The star.** Do this once the folder checks out. Why, in these words: "Let's make
 AI Brain your default folder. Then every new chat starts with your AI Brain
@@ -544,7 +544,7 @@ Say these only if they come up:
 - A program that only lives on their computer may not connect.
 
 If a new connection doesn't show up here, have them open a new chat with
-their AI Brain connected (all the clicks) and type `/ai-brain:setup`; you'll pick up here. Have them rename the new chat
+their AI Brain connected (all the clicks) and type `/ai-brain:brain-setup`; you'll pick up here. Have them rename the new chat
 **AI Brain Setup** and the old one **AI Brain Setup (old)**.
 
 An app you couldn't test is "not tested," never "working," and the step stays
@@ -915,7 +915,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.21"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.22"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
