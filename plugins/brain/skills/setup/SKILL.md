@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.5"
+  version: "0.4.6"
 ---
 
 # AI Brain setup
@@ -30,9 +30,13 @@ twice, it failed.
   it by what they get. Use the names in the map.
 - **Then one sentence of why,** in everyday words, before any clicks.
 - **One idea per message.** Short sentences. Nothing to read between the lines.
-- **Five clicks at most** in one message. One click per line, the button's exact
-  words in bold, anything to paste in a box they can copy. If it takes more,
-  split it into two messages.
+- **Five clicks at most** in one message, unless the step below gives a longer
+  list; then give the whole list as written. One click per line, the button's
+  exact words in bold, anything to paste in a box they can copy.
+- **Assume they know nothing about computers or Claude.** Say where to look, then
+  what to click, then what they'll see. Say "setting," never "switch" or
+  "toggle," in messages and in questions. If a word might be new to them, use an
+  easier one or say what it means.
 - **Answers are buttons.** Use your ask-the-user tool for every question with
   set answers, and end each step that has clicks with **Done** (or **I see it**)
   and **I'm stuck**. Never ask them to type an answer a button could give. If
@@ -161,7 +165,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.5", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.6", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -258,38 +262,37 @@ don't offer to skip it. If their company blocks it, tell them their Claude admin
 or IT person has to allow it, mark step 2 open with that reason, and keep going.
 
 **Settings.** Don't ask whether they did these in the pre-work. Walk everyone
-through them, since looking takes the same clicks as fixing. Two messages, one at
-a time, with every click written out. Never shorten them to a list of names.
+through them, since looking takes the same clicks as fixing. Two messages, each
+with every click written out as below. No question until the end of each one.
 
-First message. Why, in these words: "Two switches let Claude remember you. Blue
-means on. Gray means off. If one is already right, leave it alone."
+First message. Why, in these words: "Let's help Claude remember you. There are
+two settings to check. Blue means on. Gray means off. We want both blue."
 
-1. Look at the bottom left corner of Claude. Click **your name**.
-2. A small menu opens. Click **Settings**.
-3. A Settings window opens with a list down the left side. Click **Your Claude**.
-4. Scroll down until you see the heading **Memory**.
-5. Find **Search and reference chats**. If its switch is gray, click it so it
-   turns blue.
-6. Right below it, find **Generate memory from chats and sessions**. If its switch
-   is gray, click it so it turns blue.
-7. Leave the Settings window open.
+1. Look at the bottom left corner of Claude. You'll see your name. Click it.
+2. A small menu pops up. Click **Settings**.
+3. A new window opens with a list of words down the left side. Click **Your
+   Claude**.
+4. Scroll down until you see the word **Memory**.
+5. Find **Search and reference chats**. Look to the right of it. If it's gray,
+   click it. If it's blue, leave it alone.
+6. Find **Generate memory from chats and sessions**. Look to the right of it. If
+   it's gray, click it. If it's blue, leave it alone.
 
-Ask: Both are blue / I don't see one / I'm stuck.
+Ask: "Are both settings blue?" Both are blue / I'm stuck.
 
-Second message. Why, in these words: "One switch keeps your chats from being used
-to train Claude."
+Second message. Why, in these words: "Now let's keep your chats private. This
+setting stops your chats from being used to train Claude. We want this one gray."
 
-1. In that same Settings window, click **Privacy** in the list on the left.
-2. Scroll down until you see the heading **Preferences**.
-3. Find **Help improve our AI models**. If its switch is blue, click it so it
-   turns gray.
-4. Click the **X** in the top right corner to close Settings.
+1. In the list on the left, click **Privacy**.
+2. Scroll down until you see **Help improve our AI models**.
+3. Look to the right of it. If it's blue, click it. If it's gray, leave it alone.
+4. Click the **X** in the top right corner to close the window.
 
-Ask: It's gray / I don't see it / I'm stuck.
+Ask: "Is that setting gray?" It's gray / I'm stuck.
 
-If they're stuck, ask for a screenshot and tell them the one next click.
-A missing switch usually means their company's Claude admin controls it. Note it
-and keep going.
+If they're stuck, ask for a screenshot and tell them the one next click. If a
+setting isn't there or won't change, their company's Claude admin probably
+controls it. Note it and keep going.
 
 **Talking instead of typing.** Last, on its own. Why, in these words: "You can
 talk to Claude instead of typing. It's faster." Ask: Set up the shortcut / I'll
@@ -297,14 +300,16 @@ use the microphone button.
 
 For the shortcut:
 
-1. Look at the bottom left corner of Claude. Click **your name**.
-2. Click **Settings**.
-3. In the list on the left, click **Desktop app**. It's near the bottom.
-4. Find the heading **Quick write**.
-5. Next to **Dictate anywhere**, click the switch to turn it on.
-6. Click **Got it**.
-7. If your computer asks to allow **Microphone** or **Accessibility**, allow it.
-8. Click the **X** in the top right corner to close Settings.
+1. Look at the bottom left corner of Claude. You'll see your name. Click it.
+2. A small menu pops up. Click **Settings**.
+3. In the list of words on the left, click **Desktop app**. It's near the bottom.
+4. Find the words **Quick write**.
+5. Below that, find **Dictate anywhere**. Look to the right of it. If it's gray,
+   click it so it turns blue.
+6. If you see a **Got it** button, click it.
+7. If your computer asks to allow the microphone or accessibility, say yes. That
+   lets Claude hear you and type what you say.
+8. Click the **X** in the top right corner to close the window.
 
 Then have them try it here. Show only the line for their computer:
 
@@ -703,7 +708,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.5"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.6"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete

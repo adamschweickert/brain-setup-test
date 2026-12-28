@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.6 (December 27, 2026)
+
+Test version. Not for clients yet.
+
+- **Simpler settings steps.** Two short messages: one for the two memory settings, one for privacy. Setup says "setting," tells you where to look, and tells you which color you want.
+
 ## 0.4.5 (December 27, 2026)
 
 Test version. Not for clients yet.

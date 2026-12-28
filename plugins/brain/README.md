@@ -12,7 +12,7 @@ already decided. This plugin builds it with you and keeps it growing.
    apps, and setup helps you get them: Obsidian, and Claude in Chrome.
 2. Click **Plugins** in the left sidebar.
 3. Click **Add**, then **Add marketplace**, and paste the address you were given.
-4. Click **brain** in the list, click **Add**, and make sure its switch is on.
+4. Click **brain** in the list, click **Add**, and make sure it's turned on. Blue means on.
 5. Open the marketplace's menu (the three dots) and turn on **Sync
    automatically**, so you get new versions. If it won't turn on, use **Check for
    updates** in the same menu when we tell you there's a new one.
