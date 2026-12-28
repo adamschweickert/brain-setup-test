@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.17"
+  version: "0.4.18"
 ---
 
 # AI Brain setup
@@ -187,7 +187,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.17", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.18", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -634,6 +634,28 @@ Then the same for Optimize, with all its clicks:
 Tell them Today may ask the same thing the first time it runs, and to give the
 same answer.
 
+**Put Today where they'll see it.** Once Learn has run, send this on its own. Why,
+in these words: "Let's put Today in the list on the left, so it's easy to find
+every morning."
+
+1. Look at the list on the left side of Claude. Scroll down until you see the
+   word **Recents**.
+2. Move your mouse over **Recents**. A small icon with three lines shows up on the
+   right. Click it. A menu opens.
+3. Click **Scheduled**, then click **Grouped**.
+4. If the menu closed, click the three lines again. Click **Group by**, then click
+   **None**.
+5. Look at the list on the left. You should now see the word **Scheduled**, with
+   **Learn** under it. Today will show up there too.
+
+Ask: I see it / I don't see that menu / I'm stuck. There's a picture here:
+https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#find-today
+
+**"I don't see that menu":** company plans and older versions may not have it. Say:
+"No problem. You'll find Today by clicking **Scheduled** in the list on the left."
+Save "scheduled_section" in "answers" as true or false, and use the right place
+every time you tell them where Today is. This never holds up the step.
+
 **Check before you move on.** Have them open **Scheduled** and confirm Learn,
 Today, and Optimize are there with the right times. The step is done when all
 three are listed, Learn has run once, and Optimize has been approved.
@@ -778,7 +800,8 @@ This is the payoff. Keep it moving and let it show off.
    > - Three things to start on
    >
    > **Here's how you'll work with it:**
-   > 1. Open **Today** when you sit down. It's in the list on the left.
+   > 1. Open **Today** when you sit down. It's in the list on the left, under
+   >    **Scheduled**.
    > 2. Tell Claude where to start, like "Let's do number 1."
    > 3. Claude does as much as it can. It writes the email or gets you ready for
    >    the meeting. Nothing goes out until you say yes.
@@ -786,8 +809,8 @@ This is the payoff. Keep it moving and let it show off.
    >
    > Something wrong or not important? Just say "Take that off."
 
-   If Learn's run showed up under **Scheduled** instead of in the list on the
-   left, say that in number 1. Ask: Show me mine / I have a question.
+   If "scheduled_section" is false, number 1 says: "Click **Scheduled** in the list
+   on the left, then **Today**." Ask: Show me mine / I have a question.
 
    On **Show me mine**, read `Today.md` and follow it now, as if they had said
    "Good morning," but skip its review questions; the first real one asks them. If
@@ -816,8 +839,7 @@ folder, one page at most, in plain words, using what's true for them:
 - Learn, Today, and Optimize: what each one does, and when
 - **This week, three habits:**
   1. Every workday, open Today and work through at least one thing with Claude.
-     (Say where it is: in the left sidebar, or under **Scheduled**, wherever
-     Learn's run showed up.) If it isn't there, start a new chat, connect your
+     (Say where it is: in the list on the left, under **Scheduled**.) If it isn't there, start a new chat, connect your
      AI Brain folder (give all the clicks), and say "Good morning."
   2. When Claude gets something wrong, say so in the chat. It fixes it for good.
   3. When you catch yourself doing something over and over, say "Add this to my
@@ -853,7 +875,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.17"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.18"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
