@@ -1,10 +1,11 @@
 {
   "name": "brain",
-  "version": "0.4.12",
+  "version": "0.4.13",
   "description": "Sets up your AI Brain in Claude: the folder of notes Claude reads before it helps you. Walks you through it one step at a time, then keeps it going: Learn updates it every night, Today works through your day with you, and Optimize fills in what's missing every week.",
   "author": {
     "name": "BuildTheProcess, LLC",
     "url": "https://buildtheprocess.io"
   },
-  "homepage": "https://buildtheprocess.io"
+  "homepage": "https://buildtheprocess.io",
+  "repository": "https://github.com/adamschweickert/brain-setup-test"
 }

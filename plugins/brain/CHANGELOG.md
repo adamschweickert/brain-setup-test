@@ -2,6 +2,13 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.13 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Claude tells you when there's a new version.** Optimize checks once a week, and Today gives you the clicks.
+- **Straight talk about updates.** The plugin doesn't update by itself, so our instructions no longer say it does.
+
 ## 0.4.12 (December 28, 2026)
 
 Test version. Not for clients yet.
