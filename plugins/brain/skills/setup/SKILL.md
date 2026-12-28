@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.19"
+  version: "0.4.20"
 ---
 
 # AI Brain setup
@@ -151,8 +151,12 @@ Use these words. Don't make up others.
   dots, click **Rename**, type the name, and press Enter.
 - **Go back to a chat:** In the left sidebar, click the chat's name.
 - **Settings:** Click your name in the bottom left, then **Settings**.
-- **Scheduled:** In the left sidebar, click **Scheduled** (in some versions it's
-  under **Explore**).
+- **The Scheduled page:** In the list on the left, click **Your library**. Then
+  click **Scheduled** near the top of the page. If they don't have **Your
+  library**, as on company plans and older versions, they click **Scheduled** in
+  the list on the left. The gray word **Scheduled** lower in that list is only a
+  heading; clicking it just opens or closes that part of the list. If they can't
+  find it either way, send them to https://claude.ai/scheduled-task
 
 The chats are always called **AI Brain Setup**, **Context Interview**, and
 **People Interview**.
@@ -187,7 +191,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.19", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.20", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -626,11 +630,14 @@ step 1 of `Today.md`.
 **Run Learn once now, then Optimize.** Both run when nobody is there, so they
 have to be approved now. Do Learn first. Start it, or give them the clicks:
 
-1. In the left sidebar, click **Scheduled**.
-2. Click **Learn**, and run it once.
-3. When it asks to read an app or update your to-do list, choose **Allow for all
+1. In the list on the left, click **Your library**.
+2. Near the top of the page, click **Scheduled**.
+3. Click **Learn**. Its page opens.
+4. At the top right, click **Run now**.
+5. Under the word **History**, click the newest line to watch it work.
+6. When it asks to read an app or update your to-do list, choose **Allow for all
    scheduled runs**.
-4. When it's done, click **AI Brain Setup** in the left sidebar.
+7. When it's done, click **AI Brain Setup** in the list on the left.
 
 If the button's words are a little different, they pick the one that allows it
 every time, not just once. If it asks to send, delete, or change anything else,
@@ -638,11 +645,15 @@ they say no, and you find out why it asked.
 
 Then the same for Optimize, with all its clicks:
 
-1. In the left sidebar, click **Scheduled**.
-2. Click **Optimize**, and run it once.
-3. When it asks to read an app, run its check, or search the web, choose **Allow
+1. In the list on the left, click **Your library**.
+2. Near the top of the page, click **Scheduled**.
+3. Click **Optimize**. Its page opens.
+4. At the top right, click **Run now**.
+5. Under the word **History**, click the newest line to watch it work.
+6. When it asks to read an app, run its check, or search the web, choose **Allow
    for all scheduled runs**.
-4. You don't have to wait for it. Click **AI Brain Setup** in the left sidebar.
+7. You don't have to wait for it to finish. Click **AI Brain Setup** in the list on
+   the left.
 
 Tell them Today may ask the same thing the first time it runs, and to give the
 same answer.
@@ -665,7 +676,8 @@ Ask: I see it / I don't see that menu / I'm stuck. There's a picture here:
 https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#find-today
 
 **"I don't see that menu":** company plans and older versions may not have it. Say:
-"No problem. You'll find Today by clicking **Scheduled** in the list on the left."
+"No problem. Here's where you'll find Today," and give the clicks for the Scheduled
+page that work on their screen.
 Save "scheduled_section" in "answers" as true or false, and use the right place
 every time you tell them where Today is. This never holds up the step.
 
@@ -673,9 +685,11 @@ every time you tell them where Today is. This never holds up the step.
 
 1. **All three are there,** turned on, with the right times.
 2. **Each one has the AI Brain folder.** Without it, Learn runs every night and
-   saves nothing. If you can't see it yourself, have them click **Scheduled** in
-   the list on the left, then **Learn**, and look for the word **Folders**. The
-   line under it should end in **AI Brain**. Then the same for **Today** and
+   saves nothing. If you can't see it yourself, have them click **Your
+   library** in the list on the left, then **Scheduled** near the top, then
+   **Learn**. On the right side of that page, find the word **Folders**. The line
+   under it should end in **AI Brain** (a long one may be cut off; ask for a
+   screenshot if you can't tell). Then the same for **Today** and
    **Optimize**. If one has no folder or a different one, fix it yourself if you
    can. If you can't, ask for a screenshot of that page and walk them through it.
 3. **Learn really saved something.** Open today's Daily note and look for a line
@@ -834,8 +848,8 @@ This is the payoff. Keep it moving and let it show off.
    >
    > Something wrong or not important? Just say "Take that off."
 
-   If "scheduled_section" is false, number 1 says: "Click **Scheduled** in the list
-   on the left, then **Today**." Ask: Show me mine / I have a question.
+   If "scheduled_section" is false, number 1 gives the clicks for the
+   Scheduled page instead, then **Today**. Ask: Show me mine / I have a question.
 
    On **Show me mine**, read `Today.md` and follow it now, as if they had said
    "Good morning," but skip its review questions; the first real one asks them. If
@@ -864,7 +878,8 @@ folder, one page at most, in plain words, using what's true for them:
 - Learn, Today, and Optimize: what each one does, and when
 - **This week, three habits:**
   1. Every workday, open Today and work through at least one thing with Claude.
-     (Say where it is: in the list on the left, under **Scheduled**.) If it isn't there, start a new chat, connect your
+     (Say where it is: in the list on the left, under **Scheduled**. If
+     "scheduled_section" is false, give the clicks for the Scheduled page.) If it isn't there, start a new chat, connect your
      AI Brain folder (give all the clicks), and say "Good morning."
   2. When Claude gets something wrong, say so in the chat. It fixes it for good.
   3. When you catch yourself doing something over and over, say "Add this to my
@@ -900,7 +915,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.19"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.20"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete

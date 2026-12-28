@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.20 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **The right clicks to Learn, Today, and Optimize.** They're in Your library, under Scheduled. Setup now walks you there one click at a time.
+
 ## 0.4.19 (December 28, 2026)
 
 Test version. Not for clients yet.
