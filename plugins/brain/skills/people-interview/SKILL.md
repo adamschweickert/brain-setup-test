@@ -9,7 +9,7 @@ description: >-
   questions about the user themselves (context-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.7"
+  version: "0.4.9"
 ---
 
 # People Interview

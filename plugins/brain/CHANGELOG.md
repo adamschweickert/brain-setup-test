@@ -2,6 +2,13 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.9 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Your AI Brain is your default folder.** Setup has you click the star next to it once. After that, every new chat starts with your AI Brain connected.
+- **Shorter steps for opening a new chat,** now that the folder is usually there already.
+
 ## 0.4.7 (December 28, 2026)
 
 Test version. Not for clients yet.

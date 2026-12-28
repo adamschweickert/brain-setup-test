@@ -28,15 +28,13 @@ A new chat can't see your AI Brain until you connect the folder to it:
 
 1. Look at the top of the list on the left side of Claude. Click **New chat**. An
    empty chat opens.
-2. Look at the box where you type. If you see the words **AI Brain** by it, your
-   folder is already connected, so go to number 6. If you don't, click the **+**
-   by the box. A small menu pops up.
-3. Click **Add folder**. A window opens that shows the folders on your computer.
-4. Find the folder named **AI Brain**. It's in your home folder, next to Desktop
-   and Downloads. Click it once, then click **Open**.
-5. Look by the box where you type again. You should now see the words **AI
-   Brain**. That means this chat can use your AI Brain.
-6. Click in the box, type one of the commands below, and press Enter.
+2. Look right under the box where you type. You'll see a small button. If it says
+   **AI Brain**, your folder is already connected, so go to number 4.
+3. If it says anything else, click it. A list opens. Click **AI Brain** in that
+   list. If it isn't there, click **Add folder** at the bottom, find **AI Brain**
+   in your home folder, click it once, then click **Open**. The button should now
+   say **AI Brain**.
+4. Click in the box, type one of the commands below, and press Enter.
 
 | Type this | What happens |
 |---|---|
