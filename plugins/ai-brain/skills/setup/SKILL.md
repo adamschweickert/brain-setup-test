@@ -5,13 +5,13 @@ description: >-
   builds the folder, connects their apps, schedules Learn, Today, and Optimize,
   runs the Context Interview, shows how to use it in projects, and ends by
   showing it working. Picks up where it left off, and updates their files when
-  a new version comes out. Use when the user runs /brain:setup, or says "set up
+  a new version comes out. Use when the user runs /ai-brain:setup, or says "set up
   my AI Brain," "continue my setup," "where were we on the setup," "update my
   AI Brain files," or "I'm lost" during setup. Not for checking a finished AI
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.20"
+  version: "0.4.21"
 ---
 
 # AI Brain setup
@@ -191,7 +191,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.20", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.21", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -263,7 +263,7 @@ it's there, this isn't their first time: go back to "Before step 1," number 2. I
 it isn't, save it now with step 1 done. If you could save it, the folder is
 attached. Never say the folder is ready until that worked. If it didn't, have
 them try the clicks once more. Only if it fails twice, have them open a new chat
-with their AI Brain connected (all the clicks) and type `/brain:setup`.
+with their AI Brain connected (all the clicks) and type `/ai-brain:setup`.
 
 **The star.** Do this once the folder checks out. Why, in these words: "Let's make
 AI Brain your default folder. Then every new chat starts with your AI Brain
@@ -534,7 +534,7 @@ Then follow `SKILL_DIR/references/composio.md`.
 **If Microsoft says "Need admin approval,"** their IT person has to approve it.
 Show them the note in `SKILL_DIR/references/it-note.md` in a box they can copy
 and email to IT, leaving out the words "before my setup call." Connect
-everything else and keep going. Once IT approves, `/brain:add-app` finishes it.
+everything else and keep going. Once IT approves, `/ai-brain:add-app` finishes it.
 
 Say these only if they come up:
 
@@ -544,7 +544,7 @@ Say these only if they come up:
 - A program that only lives on their computer may not connect.
 
 If a new connection doesn't show up here, have them open a new chat with
-their AI Brain connected (all the clicks) and type `/brain:setup`; you'll pick up here. Have them rename the new chat
+their AI Brain connected (all the clicks) and type `/ai-brain:setup`; you'll pick up here. Have them rename the new chat
 **AI Brain Setup** and the old one **AI Brain Setup (old)**.
 
 An app you couldn't test is "not tested," never "working," and the step stays
@@ -723,7 +723,7 @@ see your AI Brain until you connect the folder to it. Here's how."
    list. If it isn't there, click **Add folder** at the bottom, find **AI Brain**
    in your home folder, click it once, then click **Open**. The button should now
    say **AI Brain**.
-4. Click in the box, type `/brain:context-interview`, and press Enter.
+4. Click in the box, type `/ai-brain:context-interview`, and press Enter.
 
 Then add: "If you lose these steps, click **AI Brain Setup** in the list on the
 left to see them again. When the interview is done, click **AI Brain Setup**, type
@@ -892,7 +892,7 @@ folder, one page at most, in plain words, using what's true for them:
 - Which apps are connected, and which aren't yet
 - The [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56), for
   projects and other questions
-- `/brain:checkup` if something seems off, and `/brain:add-app` for a new app
+- `/ai-brain:checkup` if something seems off, and `/ai-brain:add-app` for a new app
 - What's left to do, including every step they skipped
 - **Next session:** the People Interview, and the best idea from their Claude
   could do this list
@@ -915,7 +915,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.20"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.21"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete

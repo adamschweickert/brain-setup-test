@@ -4,11 +4,11 @@ description: >-
   Checks the health of the user's AI Brain and fixes what it can: missing files,
   Learn, Today, or Optimize not running, notes with no tag or no link, files from
   an older version, and app connections that broke. Use when the user runs
-  /brain:checkup, or says "check my AI Brain," "is my AI Brain working," "Learn
+  /ai-brain:checkup, or says "check my AI Brain," "is my AI Brain working," "Learn
   didn't run," or "Today didn't show up." Not for first-time setup (setup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.20"
+  version: "0.4.21"
 ---
 
 # AI Brain checkup
@@ -65,7 +65,7 @@ Then check what the script can't see:
   at most 5, the most frequent first.
 - **Apps they use but haven't connected:** if their email or calendar shows a
   tool they clearly use every week (for example, Zoom meetings but no meeting
-  recorder), mention it once and point them to `/brain:add-app`.
+  recorder), mention it once and point them to `/ai-brain:add-app`.
 
 ## 2. Report
 
@@ -97,16 +97,16 @@ you connect the folder to it."
 
 | Problem | Fix |
 |---|---|
-| A file is missing | Run `/brain:setup`. It only adds what's missing. |
-| `user.md`, `soul.md`, or `identity.md` is missing | `/brain:context-interview` in a new chat |
-| A new version is out | They update the plugin first. Give them these clicks: **Plugins**, then **Brain**, then the **three dots**, then **Check for updates**, then **Update**. Pictures: https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update . Then `/brain:setup` and "update my AI Brain files" |
+| A file is missing | Run `/ai-brain:setup`. It only adds what's missing. |
+| `user.md`, `soul.md`, or `identity.md` is missing | `/ai-brain:context-interview` in a new chat |
+| A new version is out | They update the plugin first. Give them these clicks: **Plugins**, then **AI Brain**, then the **three dots**, then **Check for updates**, then **Update**. Pictures: https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update . Then `/ai-brain:setup` and "update my AI Brain files" |
 | Learn missed days | Follow `Learn.md` for those days now, oldest first, up to the last 7. Then find out why: computer asleep, Claude closed, or stuck waiting on a permission. |
 | A scheduled task has no folder, or the wrong one | Put the AI Brain folder on it, or walk them through it from a screenshot. Then run it once and check that it saved something. |
-| A scheduled task is gone | Run `/brain:setup` and say "schedule Learn, Today, and Optimize again" |
-| Files are from an older version, or `Learn.md`, `Today.md`, or `Optimize.md` is missing | Run `/brain:setup` and say "update my AI Brain files." It keeps a copy of the old ones |
-| To Do.md still has open items, but they use a task app | "Moving to a task app" in `/brain:add-app` |
+| A scheduled task is gone | Run `/ai-brain:setup` and say "schedule Learn, Today, and Optimize again" |
+| Files are from an older version, or `Learn.md`, `Today.md`, or `Optimize.md` is missing | Run `/ai-brain:setup` and say "update my AI Brain files." It keeps a copy of the old ones |
+| To Do.md still has open items, but they use a task app | "Moving to a task app" in `/ai-brain:add-app` |
 | People they deal with a lot have no note | Make a People note for each one they say yes to, from the template, tagged and linked from the hub |
-| Learn should read a new app | `/brain:add-app` |
+| Learn should read a new app | `/ai-brain:add-app` |
 | Learn never covered some older days | Ask if they want those done now, oldest first. Skipping them is fine. |
 | A business has no hub | Make the hub again from the tag in `Brain/README.md`. Don't change tags on notes. |
 | `CLAUDE.md` doesn't point to the AI Brain | Offer to add the lines from `SKILL_DIR/../setup/templates/CLAUDE.md` below theirs |

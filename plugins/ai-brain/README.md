@@ -44,11 +44,11 @@ the [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56).
 
 | Type this | What happens |
 |---|---|
-| `/brain:setup` | Builds your AI Brain with you in 10 steps. Stop any time; it picks up where you left off. |
-| `/brain:context-interview` | Claude shows you what it already knows about you, and you fill the gaps. |
-| `/brain:people-interview` | Claude drafts a note on the 15 people you deal with most, and you say what's right. |
-| `/brain:checkup` | Checks that everything is working and fixes what it can. |
-| `/brain:add-app` | Adds an app you start using later, such as a meeting recorder. |
+| `/ai-brain:setup` | Builds your AI Brain with you in 10 steps. Stop any time; it picks up where you left off. |
+| `/ai-brain:context-interview` | Claude shows you what it already knows about you, and you fill the gaps. |
+| `/ai-brain:people-interview` | Claude drafts a note on the 15 people you deal with most, and you say what's right. |
+| `/ai-brain:checkup` | Checks that everything is working and fixes what it can. |
+| `/ai-brain:add-app` | Adds an app you start using later, such as a meeting recorder. |
 
 Stuck? Send Claude a screenshot right in the chat, and it will walk you through
 it.
@@ -99,7 +99,7 @@ catches up the next time Claude opens, for up to 7 days.
 
 ## If something seems off
 
-Type `/brain:checkup` first. It finds most problems and tells you the fix. Still
+Type `/ai-brain:checkup` first. It finds most problems and tells you the fix. Still
 stuck? Email adam@buildtheprocess.io.
 
 ## The fine print

@@ -16,7 +16,7 @@ and stop. If there's a `My Rules.md` at the top of this folder, follow it too.
 Where it disagrees with this file, `My Rules.md` wins, except that you still
 never send or delete anything.
 
-1. **Check that everything works.** If the checkup skill (`/brain:checkup`) is
+1. **Check that everything works.** If the checkup skill (`/ai-brain:checkup`) is
    available, do its step 1. If it isn't, check these by hand:
    - Each of the last 7 days has a Daily note with something under "Learn."
    - Each app in `Brain/Knowledge/My connected apps.md` answers one small read.

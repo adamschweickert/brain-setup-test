@@ -5,13 +5,13 @@ description: >-
   it to their list of connected apps, makes sure Learn reads it every night, and
   has them approve it right away so Learn never stalls. Also moves their to-do
   list into a task app. Use when the
-  user runs /brain:add-app, or says "I got a new app," "connect Fathom," "add my
+  user runs /ai-brain:add-app, or says "I got a new app," "connect Fathom," "add my
   meeting recorder," "add my second email," or "my AI Brain should read X." Not
   for first-time setup (setup) or for a connection that stopped working
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.20"
+  version: "0.4.21"
 ---
 
 # Add an app
@@ -39,7 +39,7 @@ Windows key, Shift, S, drag a box, then press Control, V in this chat. Always sa
   tested," never "working."
 
 `SKILL_DIR` means the folder this SKILL.md is in. Their folder is the one this
-task started in. If it has no `Brain` folder, they need `/brain:setup` first;
+task started in. If it has no `Brain` folder, they need `/ai-brain:setup` first;
 say so and stop.
 
 ## Steps
@@ -79,7 +79,7 @@ these clicks in full. You'll pick up at step 2.
    list. If it isn't there, click **Add folder** at the bottom, find **AI Brain**
    in your home folder, click it once, then click **Open**. The button should now
    say **AI Brain**.
-4. Click in the box, type `/brain:add-app`, and press Enter.
+4. Click in the box, type `/ai-brain:add-app`, and press Enter.
 
 ### 4. Test it
 
@@ -115,7 +115,7 @@ each night.
   step.
 - If there's no `Learn.md`, their files are from an older version. Have them open
   a new chat with their AI Brain connected (the same clicks as in step 3,
-  given in full), type `/brain:setup`, and say "update my AI Brain
+  given in full), type `/ai-brain:setup`, and say "update my AI Brain
   files." Then come back to this step.
 
 ### 7. Approve it now, not at 11 pm
