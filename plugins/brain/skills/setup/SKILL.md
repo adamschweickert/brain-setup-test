@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.4"
+  version: "0.4.5"
 ---
 
 # AI Brain setup
@@ -161,7 +161,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.4", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.5", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -257,19 +257,37 @@ extension is signed in to the same account, then check again. It's required, so
 don't offer to skip it. If their company blocks it, tell them their Claude admin
 or IT person has to allow it, mark step 2 open with that reason, and keep going.
 
-**Settings.** Ask if the three settings from the pre-work are done: Yes / Not
-sure. On "Not sure," give the first message, then the second:
+**Settings.** Don't ask whether they did these in the pre-work. Walk everyone
+through them, since looking takes the same clicks as fixing. Two messages, one at
+a time, with every click written out. Never shorten them to a list of names.
 
-1. Click your name in the bottom left, then **Settings**.
-2. Click **Your Claude** on the left.
-3. Under Memory, turn on **Search and reference chats**.
-4. Turn on **Generate memory from chats**.
+First message. Why, in these words: "Two switches let Claude remember you. Blue
+means on. Gray means off. If one is already right, leave it alone."
 
-Then:
+1. Look at the bottom left corner of Claude. Click **your name**.
+2. A small menu opens. Click **Settings**.
+3. A Settings window opens with a list down the left side. Click **Your Claude**.
+4. Scroll down until you see the heading **Memory**.
+5. Find **Search and reference chats**. If its switch is gray, click it so it
+   turns blue.
+6. Right below it, find **Generate memory from chats and sessions**. If its switch
+   is gray, click it so it turns blue.
+7. Leave the Settings window open.
 
-1. In Settings, click **Privacy** on the left.
-2. Turn off **Help improve our AI models**.
+Ask: Both are blue / I don't see one / I'm stuck.
 
+Second message. Why, in these words: "One switch keeps your chats from being used
+to train Claude."
+
+1. In that same Settings window, click **Privacy** in the list on the left.
+2. Scroll down until you see the heading **Preferences**.
+3. Find **Help improve our AI models**. If its switch is blue, click it so it
+   turns gray.
+4. Click the **X** in the top right corner to close Settings.
+
+Ask: It's gray / I don't see it / I'm stuck.
+
+If they're stuck, ask for a screenshot and tell them the one next click.
 A missing switch usually means their company's Claude admin controls it. Note it
 and keep going.
 
@@ -279,10 +297,14 @@ use the microphone button.
 
 For the shortcut:
 
-1. Click your name in the bottom left, then **Settings**.
-2. Click **Desktop app** on the left.
-3. Under **Quick write**, turn on **Dictate anywhere**, then click **Got it**.
-4. If your computer asks to allow **Microphone** or **Accessibility**, allow it.
+1. Look at the bottom left corner of Claude. Click **your name**.
+2. Click **Settings**.
+3. In the list on the left, click **Desktop app**. It's near the bottom.
+4. Find the heading **Quick write**.
+5. Next to **Dictate anywhere**, click the switch to turn it on.
+6. Click **Got it**.
+7. If your computer asks to allow **Microphone** or **Accessibility**, allow it.
+8. Click the **X** in the top right corner to close Settings.
 
 Then have them try it here. Show only the line for their computer:
 
@@ -681,7 +703,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.4"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.5"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete

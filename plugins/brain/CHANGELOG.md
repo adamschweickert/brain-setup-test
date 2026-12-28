@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.5 (December 27, 2026)
+
+Test version. Not for clients yet.
+
+- **The settings part of step 2 now goes one click at a time.** It says where to look, what to click, and what color each switch should be.
+
 ## 0.4.4 (December 27, 2026)
 
 Test version. Not for clients yet.
