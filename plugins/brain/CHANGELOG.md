@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.16 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **Simpler map colors.** People are orange. Your businesses and the companies you work with are blue. Everything else is gray.
+
 ## 0.4.15 (December 28, 2026)
 
 Test version. Not for clients yet.

@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.15"
+  version: "0.4.16"
 ---
 
 # AI Brain setup
@@ -187,7 +187,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.15", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.16", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -749,8 +749,9 @@ This is the payoff. Keep it moving and let it show off.
    (**Open graph view**) again, look, and come back to this chat. Use real
    numbers, and never say it grew if it didn't:
 
-   > **Orange dots are people. Blue dots are your businesses and projects.** The
-   > bigger the dot, the more it's connected to. Claude just added 15 people, 6
+   > **Orange dots are people. Blue dots are companies.** The biggest blue ones are
+   > your own businesses, because the most is connected to them. The rest, like
+   > projects and daily notes, is gray. Claude just added 15 people, 6
    > companies, and 4 projects.
    >
    > **This is your starting point.** Here's what fills it in:
@@ -827,7 +828,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.15"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.16"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
