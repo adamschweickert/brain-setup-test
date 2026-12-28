@@ -2,6 +2,12 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.23 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **The setup command matches the plugin's name.** It's now `/ai-brain:ai-brain-setup`.
+
 ## 0.4.22 (December 28, 2026)
 
 Test version. Not for clients yet.
