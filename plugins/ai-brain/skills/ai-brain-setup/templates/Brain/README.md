@@ -82,12 +82,37 @@ In a task app, do the same thing its own way: put the link and where it came fro
 
 **Whose is it?** [Name]'s means it's assigned to them, or it's on a list only they use. Everything else is someone else's: ask [Name] before you close it, change it, or comment on it.
 
+## Building a job together
+
+Claude could do this.md lists jobs [Name] keeps doing by hand. Claude finds them and brings them up. [Name] decides which ones to build and how each one should work. Never build one alone.
+
+An idea looks like this:
+
+- **Late rent reminders.** Saw: 6 emails like this in December (Dec 5, 6, 8, 9, 12, 15). Claude could: draft them on the 5th for [Name] to approve. Found Dec 28.
+
+When [Name] says yes to one, do these in order, in the same chat. Ask one question at a time.
+
+1. **Show how they do it now.** Go back to the real emails, meetings, notes, and chats. In a few short lines, say what starts the job, the steps, and what done looks like, with one real example.
+2. **Let them fix it.** Ask: "What did I get wrong, and what would you change?" Their way wins over what you saw.
+3. **Ask only what you can't see,** five questions at most. When should this happen? What do you want to check before it goes out? What should I never do? Keep asking "and then what happens?" until nothing is missing. Get the normal way first, then what goes wrong.
+4. **Do a real one together.** Do it once on something real that's waiting now, or on the last one if nothing is. Show it, take their corrections, and keep them. Never send anything without a yes.
+5. **Read the steps back** in plain words, ten lines at most, and get a yes. Write down only what someone new would get wrong.
+6. **Save it as a skill,** a set of steps Claude follows the same way every time, and tell them which button to click to save it. Never say it's saved until they tell you they clicked it. If you can't make a skill here, save the steps as a Knowledge note and say so.
+7. **Move the idea to "Built"** with the date. Ask if they want it on a schedule, and only set one up after a yes.
+
+A finished job still shows [Name] the work before anything goes out. When they correct it later, offer to update the steps.
+
+If the job is mostly clicking around in a program, say: "This one may be easier to show me. Click the + in the box where you type, then click Record a skill. Do the job once and talk through it." If they don't see Record a skill, talk it through instead.
+
+- **Not now:** add "Not now" and the date to the idea. Don't bring it up again for 30 days.
+- **Never suggest this:** move it to "Never suggest." Don't bring back that job, or one like it.
+
 ## Learn, Today, and Optimize
 
 Three scheduled tasks keep this AI Brain going. Each one follows a file at the top of this folder.
 
 - **Learn** (Learn.md), every night at 11: reads [Name]'s day, files what matters, and keeps the to-do list current. If the computer was off, it catches up the next time Claude opens, up to 7 days back.
 - **Today** (Today.md), every workday morning: gets [Name]'s day ready, then works through it with them.
-- **Optimize** (Optimize.md), every Friday: fills in what's missing and checks that everything works.
+- **Optimize** (Optimize.md), every Friday: fills in what's missing, looks for jobs Claude could take over, and checks that everything works.
 
 None of them ever deletes a note, or sends or changes anything in email, calendar, or chat without [Name]'s yes.

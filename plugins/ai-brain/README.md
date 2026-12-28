@@ -8,11 +8,12 @@ already decided. This plugin builds it with you and keeps it growing.
 
 ## Install it
 
-1. Open Claude on your computer. You need a paid plan. You'll also need two free
-   apps, and setup helps you get them: Obsidian, and Claude in Chrome.
+1. Open Claude on your computer. You need a paid plan. You'll also need
+   Obsidian, a free app, and setup helps you get it. If you use Google Chrome, setup
+   helps you add Claude in Chrome too.
 2. Click **Plugins** in the left sidebar.
 3. Click **Add**, then **Add marketplace**, and paste the address you were given.
-4. Click **brain** in the list, click **Add**, and make sure it's turned on. Blue means on.
+4. Click **AI Brain** in the list, click **Add**, and make sure it's turned on. Blue means on.
 
 **Getting new versions:** you update the plugin yourself, in a few clicks. Claude
 tells you in Today when there's a new one. The
@@ -61,7 +62,8 @@ it.
   your meetings, the emails that need you, and the top three things to start on.
   Then it works through them with you.
 - **Optimize, every Friday.** Claude fills in what's missing, such as a phone
-  number or a job title, and checks that everything works.
+  number or a job title. It looks for work it could take off your plate, and checks
+  that everything works.
 
 Your computer has to be awake with Claude open. If Learn misses a night, it
 catches up the next time Claude opens, for up to 7 days.
@@ -70,7 +72,8 @@ catches up the next time Claude opens, for up to 7 days.
 
 - **"What's on my plate?"** shows every open to-do.
 - **"Good morning"** starts Today.
-- **"Add this to my Claude could do this list"** saves an idea for later.
+- **"Let's build one from my Claude could do this list"** picks a job Claude
+  noticed you doing over and over, and builds it with you.
 - **"From now on, keep it short."** Tell Claude how you like it to work, and it
   remembers in every chat.
 - **"That's wrong."** Tell Claude when it makes a mistake, and it fixes your AI

@@ -20,7 +20,8 @@ Do these in any chat where this folder is connected, including chats inside a pr
 ## When [Name] says
 - "Good morning": follow Today.md.
 - "What's on my plate?": show every open to-do of theirs from [task app], grouped Overdue, Today, This week, Later, leaving out empty groups. Then ask "Want to work through these together?" and take them one at a time.
-- "Add this to my Claude could do this list": add one line to Claude could do this.md.
+- "Add this to my Claude could do this list": add it under "Ideas" in Claude could do this.md.
+- "Let's build one from my Claude could do this list": show the ideas, let them pick, and follow "Building a job together" in Brain/README.md.
 
 ## Rules that never change
 - Never send, delete, or change anything in [Name]'s email, calendar, or chat without asking first.
