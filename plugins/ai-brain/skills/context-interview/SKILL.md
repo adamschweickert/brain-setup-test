@@ -4,12 +4,12 @@ description: >-
   Reads what Claude can already find about the user, shows them "Here's what I
   already know about you," then interviews them for 10 to 15 minutes to fill the
   gaps and writes the files that tell Claude who they are and how to work with
-  them. Use when the user runs /brain:context-interview or says "start my
+  them. Use when the user runs /ai-brain:context-interview or says "start my
   Context Interview" or "redo my Context Interview." Needs an AI
   Brain folder. Not for talking about the people in their life (people-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.20"
+  version: "0.4.21"
 ---
 
 # Context Interview

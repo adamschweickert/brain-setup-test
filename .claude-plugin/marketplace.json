@@ -6,10 +6,14 @@
   },
   "plugins": [
     {
-      "name": "brain",
-      "source": "./plugins/brain",
+      "name": "ai-brain",
+      "displayName": "AI Brain",
+      "source": "./plugins/ai-brain",
       "description": "Sets up your AI Brain in Claude: the folder of notes Claude reads before it helps you.",
-      "version": "0.4.20"
+      "version": "0.4.21"
     }
-  ]
+  ],
+  "renames": {
+    "brain": "ai-brain"
+  }
 }

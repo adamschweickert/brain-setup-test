@@ -4,12 +4,12 @@ description: >-
   Claude drafts a note on each of the 15 people the user deals with most, from
   their own email and calendar, and the user confirms or fixes each one. Best a
   week or so after setup. Can be paused and picked up any time. Use when the
-  user runs /brain:people-interview or says "start my People Interview," "keep
+  user runs /ai-brain:people-interview or says "start my People Interview," "keep
   going," or "keep going with my people." Needs an AI Brain folder. Not for
   questions about the user themselves (context-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.20"
+  version: "0.4.21"
 ---
 
 # People Interview
