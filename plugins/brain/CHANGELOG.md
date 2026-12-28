@@ -2,6 +2,15 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.19 (December 28, 2026)
+
+Test version. Not for clients yet.
+
+- **A built-in to-do list from the start.** If you'd rather use an app, such as Todoist or Asana, setup moves your list there. It's one or the other, never both.
+- **Learn keeps up with your to-dos.** When something moves forward but isn't done, it adds a short note. If you share a list, it asks before it closes someone else's to-do.
+- **Learn, Today, and Optimize tell you if they can't see your AI Brain.** Setup now checks that all three are connected to it, and that Learn saved something.
+- **Your own rules stay yours.** Learn, Today, and Optimize follow a file called My Rules.md if you have one, and updates never change it.
+
 ## 0.4.18 (December 28, 2026)
 
 Test version. Not for clients yet.

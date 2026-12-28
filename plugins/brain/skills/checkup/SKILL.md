@@ -8,7 +8,7 @@ description: >-
   didn't run," or "Today didn't show up." Not for first-time setup (setup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.18"
+  version: "0.4.19"
 ---
 
 # AI Brain checkup
@@ -37,8 +37,9 @@ things by hand.
 
 Then check what the script can't see:
 
-- **Scheduled tasks:** are "Learn," "Today," and "Optimize" all there, turned on, and set to the right times? If you can't see scheduled tasks, ask
-  them to look under Scheduled in the left sidebar.
+- **Scheduled tasks:** are "Learn," "Today," and "Optimize" all there, turned on, and set to the right times? Does each one have the AI Brain folder? If you can't see scheduled tasks, ask
+  them to click Scheduled in the left sidebar, then each name, and read you the
+  line under **Folders**.
 - **The folder's location:** if the path you see isn't a place on their computer,
   ask them where the folder is. The script can't tell if it's synced.
 - **Setup:** if `.brain-setup.json` lists open or skipped steps, those are things
@@ -99,6 +100,7 @@ you connect the folder to it."
 | `user.md`, `soul.md`, or `identity.md` is missing | `/brain:context-interview` in a new chat |
 | A new version is out | They update the plugin first. Give them these clicks: **Plugins**, then **Brain**, then the **three dots**, then **Check for updates**, then **Update**. Pictures: https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update . Then `/brain:setup` and "update my AI Brain files" |
 | Learn missed days | Follow `Learn.md` for those days now, oldest first, up to the last 7. Then find out why: computer asleep, Claude closed, or stuck waiting on a permission. |
+| A scheduled task has no folder, or the wrong one | Put the AI Brain folder on it, or walk them through it from a screenshot. Then run it once and check that it saved something. |
 | A scheduled task is gone | Run `/brain:setup` and say "schedule Learn, Today, and Optimize again" |
 | Files are from an older version, or `Learn.md`, `Today.md`, or `Optimize.md` is missing | Run `/brain:setup` and say "update my AI Brain files." It keeps a copy of the old ones |
 | To Do.md still has open items, but they use a task app | "Moving to a task app" in `/brain:add-app` |

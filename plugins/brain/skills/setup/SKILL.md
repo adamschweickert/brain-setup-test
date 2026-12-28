@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.18"
+  version: "0.4.19"
 ---
 
 # AI Brain setup
@@ -187,7 +187,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.18", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.19", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -385,10 +385,10 @@ If something is missing, ask only for that, one at a time:
 2. Which businesses or roles they want to keep separate, with a few words on
    each. Personal is always added, so they don't need to mention it.
 
-**Then their to-do list.** There is one list, and Claude keeps it current. Ask:
-"Where do you keep your to-dos?" Todoist / Asana / Another app / I don't use an
-app. If they name an app, that's the list. If they don't use one, their AI Brain
-comes with a list called To Do. Don't offer to leave Claude out of it.
+**Don't ask about to-dos here.** Everyone starts with the built-in to-do list,
+`To Do.md`. Step 6 asks if they'd rather use an app. If you're running this step
+again and "answers" already names a task app, keep it: add `--task-app` with its
+name.
 
 You pick each business's short lowercase tag (letters, numbers, and hyphens).
 Then run:
@@ -396,14 +396,11 @@ Then run:
 ```bash
 python3 "SKILL_DIR/scripts/build_brain.py" --dest "THEIR_FOLDER" --name "Dana" \
   --business "acme|Acme Co|Roofing company I own" \
-  --business "board|Library Board|Volunteer board seat" \
-  --task-app "Todoist"
+  --business "board|Library Board|Volunteer board seat"
 ```
 
 Put one `--business` for each business or role: tag, name, description, split by
-`|`. Leave out `--task-app` if they don't use one, **or if you can't reach their
-app yet** (no connector you can use right now). Then To Do.md is the list for
-now, and step 6 switches it once the app is connected. Quote their answers
+`|`. Quote their answers
 safely; an apostrophe or `$` in a name must reach the script unchanged.
 
 The last line must say `Missing: nothing`. Anything under "Not replaced" was
@@ -477,7 +474,8 @@ settings.
 Why: the more Claude can read, the less they have to explain.
 
 This works whether or not they sent an app list. Only five kinds of app matter
-here: **email, calendar, team chat, meeting recorder, and to-dos.**
+here: **email, calendar, team chat, meeting recorder, and to-dos.** To-dos come
+last, on their own, below.
 
 **First, look quietly.** See which of those five you can already use, and test
 each with one small read. **Never show the card that lists every connector on
@@ -501,7 +499,6 @@ missing, one kind at a time, with buttons:
 - Calendar: Google / Outlook / Something else
 - Team chat: Slack / Teams / I don't use one
 - Meeting recorder: Fathom / Zoom / Something else / I don't use one
-- To-dos: only if "answers" has a "task_app_wanted"
 
 After each answer, connect that one app, test it, and say what you found, before
 you ask about the next. For email and calendar, also ask: One account / More
@@ -549,9 +546,25 @@ their AI Brain connected (all the clicks) and type `/brain:setup`; you'll pick u
 An app you couldn't test is "not tested," never "working," and the step stays
 open.
 
-**If their task app connected just now,** and To Do.md is the list for now,
-switch it over with steps 1 to 5 of "Moving to a task app" in
-`SKILL_DIR/../add-app/SKILL.md`. Step 7 here handles the rest.
+**Then to-dos, in a message of their own.** Skip it if "answers" already names a
+task app. Say:
+
+> **Your AI Brain comes with a built-in to-do list.** Claude keeps it up to date
+> for you. It adds what you promise to do, and checks things off when they're
+> done.
+>
+> Some people already have a to-do app they like, such as Todoist or Asana.
+> Claude can use that one instead. It's one or the other, never both.
+
+Ask: Use the built-in one / I have an app I like. Recommend the built-in one if
+they don't have an app they open every day.
+
+If they have an app, connect it with the same clicks as above, then do steps 1 to
+6 of "Moving to a task app" in `SKILL_DIR/../add-app/SKILL.md`. Step 7 here
+handles the rest. This is only for the place they keep their own to-dos. The
+software they do their job in, such as AppFolio or a CRM, isn't a to-do list. If
+the app won't connect today, save it as "task_app_wanted" and use the built-in
+list for now. Never have them type in to-dos during setup.
 
 Write the result to `Brain/Knowledge/My connected apps.md`, using the Knowledge
 template: each app, which account, how it's connected, and whether the test
@@ -656,9 +669,21 @@ https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#find-today
 Save "scheduled_section" in "answers" as true or false, and use the right place
 every time you tell them where Today is. This never holds up the step.
 
-**Check before you move on.** Have them open **Scheduled** and confirm Learn,
-Today, and Optimize are there with the right times. The step is done when all
-three are listed, Learn has run once, and Optimize has been approved.
+**Check before you move on.** Three things, and look yourself wherever you can:
+
+1. **All three are there,** turned on, with the right times.
+2. **Each one has the AI Brain folder.** Without it, Learn runs every night and
+   saves nothing. If you can't see it yourself, have them click **Scheduled** in
+   the list on the left, then **Learn**, and look for the word **Folders**. The
+   line under it should end in **AI Brain**. Then the same for **Today** and
+   **Optimize**. If one has no folder or a different one, fix it yourself if you
+   can. If you can't, ask for a screenshot of that page and walk them through it.
+3. **Learn really saved something.** Open today's Daily note and look for a line
+   under "Learn." If it's empty, Learn didn't work, even if its run says it
+   finished. Find out why and run it again.
+
+The step is done only when all three pass and Optimize has been approved. If one
+doesn't, leave the step open and say so.
 
 Tell them the one limit: the computer has to be awake with Claude open. If it
 isn't, Learn catches up the next time Claude opens. Then show the map with step 7
@@ -875,12 +900,12 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.18"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.19"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
    the old ones.
-3. **Learn, Today, and Optimize:** compare each file with the new one. Note
+3. **Learn, Today, and Optimize:** never touch `My Rules.md`; it's theirs. Compare each of these three files with the new one. Note
    anything that's theirs, such as an extra app or account. Move the old file to
    the same `Old versions` folder, write the new ones with the `--runs` command
    in step 7, then add back what was theirs. Files from before 0.4.0 are called
