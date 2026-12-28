@@ -11,7 +11,7 @@ description: >-
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.16"
+  version: "0.4.17"
 ---
 
 # Add an app

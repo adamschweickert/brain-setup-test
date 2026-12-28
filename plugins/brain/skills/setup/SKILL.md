@@ -11,7 +11,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.16"
+  version: "0.4.17"
 ---
 
 # AI Brain setup
@@ -187,7 +187,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.16", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "0.4.17", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -766,10 +766,35 @@ This is the payoff. Keep it moving and let it show off.
    If the Context Interview is done, say so on its line. If it isn't, say: "You
    still have this one to do. It's the biggest thing you can do to make Claude
    more useful to you," and give all its clicks from step 8.
-2. **Today, live.** If their main work email or calendar isn't connected yet,
-   say in one line which accounts this covers. Then read `Today.md` and follow it
-   now, as if they had said "Good morning," but skip its review questions; the
-   first real one asks them.
+2. **Today, live.** Explain it before you run it. Send this on its own, with
+   their real time and to-do list, and change nothing else:
+
+   > **This is Today.** Every workday at 8:00, Claude reads your calendar, your
+   > email, and your to-do list, and gets your day ready for you.
+   >
+   > **You'll see:**
+   > - Your meetings
+   > - The emails that need you
+   > - Three things to start on
+   >
+   > **Here's how you'll work with it:**
+   > 1. Open **Today** when you sit down. It's in the list on the left.
+   > 2. Tell Claude where to start, like "Let's do number 1."
+   > 3. Claude does as much as it can. It writes the email or gets you ready for
+   >    the meeting. Nothing goes out until you say yes.
+   > 4. When that's done, say "What's next?"
+   >
+   > Something wrong or not important? Just say "Take that off."
+
+   If Learn's run showed up under **Scheduled** instead of in the list on the
+   left, say that in number 1. Ask: Show me mine / I have a question.
+
+   On **Show me mine**, read `Today.md` and follow it now, as if they had said
+   "Good morning," but skip its review questions; the first real one asks them. If
+   their main work email or calendar isn't connected yet, say in one line which
+   accounts this covers. End with: "This is what you'll wake up to. Now let's work
+   one of these together." Ask: Let's go / I have a question. Only then start the
+   email below, in a new message, so the two don't run together.
 3. **One email, start to finish.** Pick an easy one from the list that's waiting
    on their reply. Have them tell you what to say in their own words, such as
    "Tell her Thursday works." Write the reply, show them exactly what will go out
@@ -828,7 +853,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.16"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "0.4.17"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
