@@ -10,7 +10,7 @@ description: >-
   that broke (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Run OPTIMIZE now

@@ -1,7 +1,7 @@
 {
   "name": "ai-brain",
   "displayName": "AI Brain",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sets up your AI Brain in Claude: the folder of notes Claude reads before it helps you. Walks you through it one step at a time, then keeps it going: Learn updates it every night, Today works through your day with you, and Optimize fills in what's missing every week.",
   "author": {
     "name": "BuildTheProcess, LLC",
