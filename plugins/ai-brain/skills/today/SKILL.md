@@ -10,7 +10,7 @@ description: >-
   date or one meeting, or for fixing TODAY when it didn't show up (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.25"
+  version: "1.0.0"
 ---
 
 # Run TODAY now

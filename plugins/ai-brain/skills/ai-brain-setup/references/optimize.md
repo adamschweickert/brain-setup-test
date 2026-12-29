@@ -90,7 +90,7 @@ never send or delete anything.
    - "3 people you deal with a lot aren't in your AI Brain yet: Ann Lee, Bob
      Cruz, Cee Dee. Want me to add them?"
    - "Nothing new on Office Move since November 20. Is it still active?"
-   - "Your AI Brain has a new update ready: version 0.4.25. Claude now spots jobs it
+   - "Your AI Brain has a new update ready: version 1.1.0. Claude now spots jobs it
      could take over, and you can talk instead of type. Want me to install it?"
-   - "Your AI Brain has a new update ready: version 0.4.25. Claude now spots jobs it
+   - "Your AI Brain has a new update ready: version 1.1.0. Claude now spots jobs it
      could take over. Want to get it now? It takes a few clicks: https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update"

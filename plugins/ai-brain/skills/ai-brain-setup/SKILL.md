@@ -12,7 +12,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.25"
+  version: "1.0.0"
 ---
 
 # AI Brain setup
@@ -225,7 +225,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "0.4.25", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "1.0.0", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -1061,7 +1061,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them the new version number and what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "0.4.25"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "1.0.0"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete
@@ -1102,7 +1102,7 @@ skill's version.
    maintenance, so leave out file names and fixes they'd never
    notice:
 
-   > **Your AI Brain just got better: version 0.4.25**
+   > **Your AI Brain just got better: version 1.1.0**
    >
    > - **Talk instead of type.** Hold **Command** and press **D**, then say it.
    > - **Claude spots work it could take over** and brings you one idea a week.
@@ -1113,6 +1113,6 @@ skill's version.
    Use the real version number and what's really new for them, three things at most, each
    with what it does for them. End with one thing they can try right there in
    the chat. If nothing in it can be tried now, leave that line out. If the changelog
-   gives this version a nickname, add it after the number: "version 0.4.25,
+   gives this version a nickname, add it after the number: "version 1.1.0,
    Clearer Steps." Never make one up. Never
    oversell a small update; one line is fine.
