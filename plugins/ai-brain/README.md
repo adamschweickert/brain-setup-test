@@ -16,7 +16,7 @@ already decided. This plugin builds it with you and keeps it growing.
 4. Click **AI Brain** in the list, click **Add**, and make sure it's turned on. Blue means on.
 
 **Getting new versions:** you update the plugin yourself, in a few clicks. Claude
-tells you in Today when there's a new one. The
+tells you in TODAY when there's a new one. The
 [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update) shows you
 where to click, and you can
 [sign up for update emails](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#updates) there.
@@ -48,6 +48,9 @@ the [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56).
 | `/ai-brain:ai-brain-setup` | Builds your AI Brain with you in 10 steps. Stop any time; it picks up where you left off. |
 | `/ai-brain:context-interview` | Claude shows you what it already knows about you, and you fill the gaps. |
 | `/ai-brain:people-interview` | Claude drafts a note on the 15 people you deal with most, and you say what's right. |
+| `/ai-brain:today` | Runs TODAY right now, any time of day. |
+| `/ai-brain:learn` | Saves your day so far, without waiting for tonight. |
+| `/ai-brain:optimize` | Runs the Friday check right now. |
 | `/ai-brain:checkup` | Checks that everything is working and fixes what it can. |
 | `/ai-brain:add-app` | Adds an app you start using later, such as a meeting recorder. |
 
@@ -56,22 +59,23 @@ it.
 
 ## What runs on its own
 
-- **Learn, every night.** Your AI Brain learns while you sleep. Claude reads your
+- **LEARN, every night.** Your AI Brain learns while you sleep. Claude reads your
   day, files what matters, and keeps your to-do list current.
-- **Today, every workday morning.** Your day, ready when you are. Claude shows
+- **TODAY, every workday morning.** Your day, ready when you are. Claude shows
   your meetings, the emails that need you, and the top three things to start on.
   Then it works through them with you.
-- **Optimize, every Friday.** Claude fills in what's missing, such as a phone
+- **OPTIMIZE, every Friday.** Claude fills in what's missing, such as a phone
   number or a job title. It looks for work it could take off your plate, and checks
   that everything works.
 
-Your computer has to be awake with Claude open. If Learn misses a night, it
+Your computer has to be awake with Claude open. If LEARN misses a night, it
 catches up the next time Claude opens, for up to 7 days.
 
 ## What you can say any time
 
 - **"What's on my plate?"** shows every open to-do.
-- **"Good morning"** starts Today.
+- **"Good morning"** or **"Run TODAY"** starts TODAY, any time of day.
+- **"Run LEARN"** saves your day so far right now, without waiting for tonight.
 - **"Let's build one from my Claude could do this list"** picks a job Claude
   noticed you doing over and over, and builds it with you.
 - **"From now on, keep it short."** Tell Claude how you like it to work, and it
@@ -87,12 +91,13 @@ catches up the next time Claude opens, for up to 7 days.
   Claude looks at a public page on GitHub to see if there's a new version.
 - Claude reads your notes and your connected apps to do its work, so Anthropic
   handles that information under your Claude plan's terms.
-- Claude keeps your to-do list for you. It adds what you promise to do and checks
-  off what's done, and tells you when it does. It never deletes a to-do. If you
+- Claude keeps your to-do list for you. When you tell someone
+  you'll do something, it goes on the list. When it's done, Claude checks it off and
+  tells you. It never deletes a to-do. If you
   share a list, it asks before it closes someone else's.
 - Claude never sends an email or changes your calendar without showing you first
   and getting your yes.
-- Optimize may look up a company on the public web, using only its name. It never
+- OPTIMIZE may look up a company on the public web, using only its name. It never
   looks up people. What it adds about people comes from your own email, calendar,
   chats, and meetings.
 - If you have more than one account on the same app, we connect them through

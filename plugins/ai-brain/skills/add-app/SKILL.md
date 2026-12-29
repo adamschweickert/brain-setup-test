@@ -1,9 +1,10 @@
 ---
 name: add-app
 description: >-
+  Adds a new app to your AI Brain, such as a second email or a meeting recorder.
   Adds a new app to the user's AI Brain after setup: connects it, tests it, adds
-  it to their list of connected apps, makes sure Learn reads it every night, and
-  has them approve it right away so Learn never stalls. Also moves their to-do
+  it to their list of connected apps, makes sure LEARN reads it every night, and
+  has them approve it right away so LEARN never stalls. Also moves their to-do
   list into a task app. Use when the
   user runs /ai-brain:add-app, or says "I got a new app," "connect Fathom," "add my
   meeting recorder," "add my second email," or "my AI Brain should read X." Not
@@ -11,7 +12,7 @@ description: >-
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.24"
+  version: "0.4.25"
 ---
 
 # Add an app
@@ -102,9 +103,9 @@ Add a line to `Brain/Knowledge/My connected apps.md`: the app, which account,
 how it's connected, whether the test passed, and today's date. Never write a
 password or a key. The checkup tests every app on this list.
 
-### 6. Make sure Learn reads it
+### 6. Make sure LEARN reads it
 
-Open `Learn.md` at the top of their folder. Step 2 of it lists what Learn reads
+Open `Learn.md` at the top of their folder. Step 2 of it lists what LEARN reads
 each night.
 
 - If that list already covers this kind of app (email, calendar, team chat, or
@@ -125,10 +126,10 @@ each night.
 
 A scheduled run asks permission the first time it reads a new app, and at night
 nobody is there to click. Have them click **Your library** in the list on the
-left, then **Scheduled** near the top, then **Learn**, then **Run now** at the top
+left, then **Scheduled** near the top, then **LEARN**, then **Run now** at the top
 right. (No **Your library**? They click **Scheduled** in the list on the left.)
-Run **Learn** once now, then **Optimize**, which also reads every app on the list. If
-you changed `Today.md`, run **Today** too.
+Run **LEARN** once now, then **OPTIMIZE**, which also reads every app on the list. If
+you changed `Today.md`, run **TODAY** too.
 
 - If it asks to **read** the new app, they choose **Allow for all scheduled
   runs**.
@@ -136,12 +137,12 @@ you changed `Today.md`, run **Today** too.
   why it asked.
 
 Ask what it showed, or read today's Daily note yourself, and tell them what
-Learn picked up from the new app. Tonight, Learn only adds what's new.
+LEARN picked up from the new app. Tonight, LEARN only adds what's new.
 
 ### 8. Wrap up
 
 Tell them in two lines what changes for them, such as "Your meetings will be
-filed every night, and Today will include them tomorrow." If `Start here.md`
+filed every night, and TODAY will include them tomorrow." If `Start here.md`
 lists their apps, add this one.
 
 ## Moving to a task app
@@ -173,6 +174,6 @@ been the list, move everything over in one go:
 6. In `.brain-setup.json`, change the to-do list in "answers" and take out
    "task_app_wanted." Then prove it works: add one to-do called "Test from
    Claude," have them open the app and tell you they see it, and check it off.
-7. Go on with "Approve it now," so Learn may add and check off to-dos at night.
+7. Go on with "Approve it now," so LEARN may add and check off to-dos at night.
    If some items didn't make it into the app, say which, and leave those open in
    `To Do.md` until they do.

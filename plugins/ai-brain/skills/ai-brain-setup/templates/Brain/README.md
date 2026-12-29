@@ -13,7 +13,7 @@ Read this before you add, move, or clean up any note in Brain/. Who [Name] is an
 | Meetings | One note per meeting. Summary, decisions, commitments, link to the recording. |
 | Daily | One note per day, 3 to 5 lines on what happened. Also the landing spot for anything that can't be placed yet. |
 | Knowledge | [Name]'s frameworks, lessons, and ways of thinking that will still be true next year. |
-| Inbox | Short handoff notes from chats. Learn files them each night, then moves them to Inbox/Filed. |
+| Inbox | Short handoff notes from chats. LEARN files them each night, then moves them to Inbox/Filed. |
 | MOCs | One hub per business or role, linking its people, projects, decisions, and companies. The only place sorted by business. |
 
 ## Where does this go?
@@ -24,7 +24,7 @@ Read this before you add, move, or clean up any note in Brain/. Who [Name] is an
 4. An outside company? Companies
 5. From a call or meeting? Meetings
 6. A lesson or framework that lasts? Knowledge
-7. Still unsure? Today's Daily note. Learn files it later.
+7. Still unsure? Today's Daily note. LEARN files it later.
 
 A to-do is never a note. It goes in [task app]. See "The to-do list" below.
 
@@ -63,13 +63,16 @@ Tag by what the note is about, not by which inbox it came through. A note can ca
 
 ## The to-do list
 
-There is one list: [task app]. Every chat, Learn, and Today use it.
+There is one list: [task app]. Every chat, LEARN, and TODAY use it.
 
-Each to-do is one line: what it is, when it's due, a link to the person, company, or project note it belongs to, and where it came from. In To Do.md it looks like this:
+[Name] should be able to read a to-do weeks later and know what it's about without opening anything else. Each one has two lines. The first starts with a link to its business hub in Brain/MOCs, then what to do, when it's due, a link to the person, company, or project note, and where it came from. The second is the background, in one or two short sentences: why it matters, who's waiting, and what happens next. In To Do.md it looks like this:
 
-- [ ] Send Jane the Q1 budget · due Fri Jan 9 · [[Acme Corp]] · from email, Dec 22
+```
+- [ ] **[[Riverside Properties]]:** Send Jane the Q1 budget · due Fri Jan 9 · [[Acme Corp]] · from email, Dec 22
+  - Why: Jane presents it to her board on Monday. She has last year's numbers and needs ours.
+```
 
-The background lives in the linked note. When one detail matters and has no other home, add a single indented line under the to-do.
+Use the hub's exact file name, so the link works. If it isn't about a business, use `[[Personal]]`. Write only background you know. If you don't know why, leave out the second line; never guess.
 
 - **Look first.** Never add one that's already there.
 - **Done:** check it off and add the date. In To Do.md, move it under Done.
@@ -78,7 +81,7 @@ The background lives in the linked note. When one detail matters and has no othe
 - **Dropped:** move it under Done, marked dropped, with the date.
 - **Never delete one.**
 
-In a task app, do the same thing its own way: put the link and where it came from in the description, and complete a to-do instead of moving it. Leave the labels, projects, and sections the way they are.
+In a task app, do the same thing its own way: start the description with the business, then the background, the link, and where it came from, and complete a to-do instead of moving it. Leave the labels, projects, and sections the way they are.
 
 **Whose is it?** [Name]'s means it's assigned to them, or it's on a list only they use. Everything else is someone else's: ask [Name] before you close it, change it, or comment on it.
 
@@ -102,17 +105,19 @@ When [Name] says yes to one, do these in order, in the same chat. Ask one questi
 
 A finished job still shows [Name] the work before anything goes out. When they correct it later, offer to update the steps.
 
-If the job is mostly clicking around in a program, say: "This one may be easier to show me. Click the + in the box where you type, then click Record a skill. Do the job once and talk through it." If they don't see Record a skill, talk it through instead.
+If the job is mostly clicking around in a program, say: "This one may be easier to show me. Click the + in the box where you type, down below in Claude, then click Record a skill. Do the job once and talk through it." If they don't see Record a skill, talk it through instead.
 
 - **Not now:** add "Not now" and the date to the idea. Don't bring it up again for 30 days.
 - **Never suggest this:** move it to "Never suggest." Don't bring back that job, or one like it.
 
-## Learn, Today, and Optimize
+## LEARN, TODAY, and OPTIMIZE
+
+Always write these three names in capital letters when you talk to them.
 
 Three scheduled tasks keep this AI Brain going. Each one follows a file at the top of this folder.
 
-- **Learn** (Learn.md), every night at 11: reads [Name]'s day, files what matters, and keeps the to-do list current. If the computer was off, it catches up the next time Claude opens, up to 7 days back.
-- **Today** (Today.md), every workday morning: gets [Name]'s day ready, then works through it with them.
-- **Optimize** (Optimize.md), every Friday: fills in what's missing, looks for jobs Claude could take over, and checks that everything works.
+- **LEARN** (Learn.md), every night at 11: reads [Name]'s day, files what matters, and keeps the to-do list current. If the computer was off, it catches up the next time Claude opens, up to 7 days back.
+- **TODAY** (Today.md), every workday morning: gets [Name]'s day ready, then works through it with them.
+- **OPTIMIZE** (Optimize.md), every Friday: fills in what's missing, looks for jobs Claude could take over, and checks that everything works.
 
 None of them ever deletes a note, or sends or changes anything in email, calendar, or chat without [Name]'s yes.
