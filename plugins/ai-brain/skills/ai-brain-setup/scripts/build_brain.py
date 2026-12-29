@@ -103,6 +103,17 @@ def runs(dest, name, task_app):
         print("Created " + n)
 
 
+def first_fill(dest):
+    """Leave a one-time job for LEARN's first run. LEARN renames it when it's done."""
+    waiting, done = dest / ".first-fill.md", dest / ".first-fill-done.md"
+    if waiting.exists() or done.exists():
+        print("First fill was already set up")
+        return
+    src = TEMPLATES.parent / "references" / "first-fill.md"
+    waiting.write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+    print("Created .first-fill.md")
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -112,6 +123,7 @@ def main():
     ap.add_argument("--task-app", default="")
     ap.add_argument("--business", action="append", default=[])
     ap.add_argument("--runs", action="store_true")
+    ap.add_argument("--first-fill", action="store_true")
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     dest = Path(a.dest).expanduser()
@@ -123,6 +135,8 @@ def main():
         if not (a.name or "").strip():
             sys.exit("Need --name.")
         runs(dest, a.name.strip(), a.task_app.strip() or "To Do.md")
+        if a.first_fill:
+            first_fill(dest)
         sys.exit(0)
     if not (a.name or "").strip() or not a.business:
         sys.exit("Need --name and at least one --business.")

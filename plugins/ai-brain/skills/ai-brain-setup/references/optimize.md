@@ -12,7 +12,7 @@ send, delete, or change anything in [my name]'s apps. Never save a password,
 account number, or sign-in code.
 
 **Before anything else,** check that you can open `Brain/README.md` in this
-folder. If you can't, say "I can't see your AI Brain, so Optimize did nothing,"
+folder. If you can't, say "I can't see your AI Brain, so OPTIMIZE did nothing,"
 and stop. If there's a `My Rules.md` at the top of this folder, follow it too.
 Where it disagrees with this file, `My Rules.md` wins, except that you still
 never send or delete anything.
@@ -62,21 +62,27 @@ never send or delete anything.
    - Leave out anything that moves money, signs something, or deals with health or
      legal matters.
    - Only write the idea down. Never build it, and don't ask about it in step 8.
-     Today brings it up.
+     TODAY brings it up.
 6. **Look for unfinished setup and updates:** steps listed as open in
    `.brain-setup.json` (leave out the ones they chose to skip), and whether the
    plugin is newer than the "version" in that file. If it is newer and
    "declined_update" doesn't already name that version, that's a question for
    step 8. If the checkup found a new version out that isn't on this computer yet,
-   that's a question for step 8 too. Ask about each new version once.
+   that's a question for step 8 too. Ask about each new version once. Give
+   its version number, its nickname if the changelog has one, and up to three things it does for them, in plain words, from
+   everything added since the version in `.brain-setup.json`. For one on this
+   computer, that's in the plugin's `CHANGELOG.md`. For one that isn't, read
+   `plugins/ai-brain/CHANGELOG.md` from the same public repo the checkup used. If
+   you can't read it, ask without the details. Never guess what's new.
 7. **Write the report** in today's Daily note, under an "Optimize" heading. If
    the note isn't there, make it from the Daily template. Add to what's there;
    never overwrite it.
-   - One line on what you filled in, such as "Added phone numbers for 4 people
-     and details for 2 companies." Name them.
+   - What you changed, one line per kind, always with names, so TODAY can tell
+     them: "Added phone numbers for Dana Lee and Mike Cruz." "Added a note for Ann
+     Lee, who you've emailed 9 times." "New idea: write the Monday sales recap."
    - One line per problem, worst first, saying what it means and the fix. If
      everything works, write "Everything works."
-8. **Ask through Today.** Put what needs [my name]'s answer under "For [my name]
+8. **Ask through TODAY.** Put what needs [my name]'s answer under "For [my name]
    to review" in the same note, one line each, ending in a question, 5 at most.
    Read those lines from the last 5 weeks first. Leave out anything they said
    no to, and anything from the last 7 days that's still waiting for an
@@ -84,6 +90,7 @@ never send or delete anything.
    - "3 people you deal with a lot aren't in your AI Brain yet: Ann Lee, Bob
      Cruz, Cee Dee. Want me to add them?"
    - "Nothing new on Office Move since November 20. Is it still active?"
-   - "There's a newer version of your AI Brain. Want me to update your files?"
-   - "A new version of your AI Brain is out. Want to get it now? It takes a few
-     clicks: https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update"
+   - "Your AI Brain has a new update ready: version 0.4.25. Claude now spots jobs it
+     could take over, and you can talk instead of type. Want me to install it?"
+   - "Your AI Brain has a new update ready: version 0.4.25. Claude now spots jobs it
+     could take over. Want to get it now? It takes a few clicks: https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update"

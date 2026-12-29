@@ -1,6 +1,7 @@
 ---
 name: people-interview
 description: >-
+  Claude drafts a note on the people you deal with most, and you say what is right.
   Claude drafts a note on each of the 15 people the user deals with most, from
   their own email and calendar, and the user confirms or fixes each one. Best a
   week or so after setup. Can be paused and picked up any time. Use when the
@@ -9,7 +10,7 @@ description: >-
   questions about the user themselves (context-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "0.4.24"
+  version: "0.4.25"
 ---
 
 # People Interview
@@ -30,7 +31,7 @@ metadata:
   or two. If `.brain-setup.json` says "voice" is "shortcut": "Tip: hold down
   **Command** and press **D**, and just talk. Press them again when you're done."
   (On Windows it's **Ctrl** and **D**.) If not, or you can't tell: "Tip:
-  click the **microphone** in the message box and just talk; it's faster than
+  click the **microphone** in the box where you type, down below in Claude, and just talk; it's faster than
   typing." Longer, rambling answers are welcome; you'll sort them out.
 - **"I'm stuck":** ask for a screenshot, and say how. On a Mac: press Command,
   Shift, 4, drag a box around the screen, then drag the picture into this chat.
@@ -46,12 +47,12 @@ metadata:
    If not, the folder probably isn't connected yet. Fix it **in this chat**. Say:
    "This chat can't see your AI Brain yet. Let's connect it." Then:
 
-   1. Look at the box where you type. Click the **+** by it. A small menu pops up.
+   1. Look at the box where you type, down below in Claude. Click the **+** by it. A small menu pops up.
    2. Click **Add folder**. A window opens that shows the folders on your
       computer.
    3. Find the folder named **AI Brain**. It's in your home folder, next to
       Desktop and Downloads. Click it once, then click **Open**.
-   4. Look inside the box where you type. You should now see a small gray card
+   4. Look inside that box down below, where you type. You should now see a small gray card
       that says **AI Brain**. It's not connected yet. You have to send it.
    5. Click in the box, type **done**, and press **Enter**. That
       sends the folder to this chat.

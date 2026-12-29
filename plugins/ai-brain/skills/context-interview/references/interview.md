@@ -13,13 +13,13 @@ Interview me, build my identity files, and seed my AI Brain. Read CLAUDE.md and 
    a. My roles and businesses
    b. My priorities this year
    c. My normal week
-   d. How I make decisions, and which ones you should always bring to me
+   d. How I make decisions, which ones you should always bring to me, and what my team handles without me
    e. How I like you to talk and write to me
    f. What I want you to take off my plate
    g. What you should never do
 3. Ask me if you got it right. Then ask me no more than five questions, one at a time, only about what's missing or unclear. Wait for each answer. Don't ask about the people in my life. They get their own interview next time.
 4. Write these at the top of this folder:
-   - user.md: who I am, my roles, priorities, schedule, and preferences
+   - user.md: who I am, my roles, priorities, schedule, and preferences. Under a "Not mine" heading, list what my team handles without me and who handles it. Under an "Always tell me" heading, list what I want to hear about no matter who handles it. Carry in any lines like these from the Daily notes
    - soul.md: how you act with me (tone, how direct, how much detail, what to never do)
    - identity.md: your role (my chief of staff, keeper of my AI Brain, what you own and what you don't)
 5. Update CLAUDE.md: add who I am in three lines at the top, change the "Not written yet" line to say all three files exist and must be read every session, and add any rule I gave you in the interview. Keep everything else in it.

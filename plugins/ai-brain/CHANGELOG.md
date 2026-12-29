@@ -2,6 +2,20 @@
 
 What changed in each version of AI Brain Setup. Newest at the top.
 
+## 0.4.25 (December 29, 2026)
+
+Test version. Not for clients yet.
+
+- **TODAY is easier to work through.** It asks if you agree with your top three, then a few quick questions, one at a time, and then you work together. Your meetings show which account they're on and a link to join.
+- **It learns what's yours.** Say "that's not mine" and Claude takes it off your list and remembers. Being in a group chat no longer puts a to-do on it.
+- **It saves why you decided.** After a big decision, Claude asks what made you go that way, while you still remember.
+- **To-dos make sense on their own.** Each one starts with its business and says why it matters.
+- **Your map fills in before your interview.** LEARN reads your last 30 days in the background while setup keeps going.
+- **Run them any time.** Type `/ai-brain:today`, `/ai-brain:learn`, or `/ai-brain:optimize`.
+- **Your scheduled runs are easy to spot.** Each one has a brain next to its name.
+- **Shorter setup steps,** with progress after every one, and a check that LEARN, TODAY, and OPTIMIZE can open your AI Brain.
+- **Updates show their version and what's new.** The weekly check looks for the right plugin again.
+
 ## 0.4.24 (December 28, 2026)
 
 Test version. Not for clients yet.
