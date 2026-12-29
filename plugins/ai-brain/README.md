@@ -45,7 +45,7 @@ the [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56).
 
 | Type this | What happens |
 |---|---|
-| `/ai-brain:ai-brain-setup` | Builds your AI Brain with you in 10 steps. Stop any time; it picks up where you left off. |
+| `/ai-brain:ai-brain-setup` | Builds your AI Brain with you in 11 steps. Stop any time; it picks up where you left off. |
 | `/ai-brain:context-interview` | Claude shows you what it already knows about you, and you fill the gaps. |
 | `/ai-brain:people-interview` | Claude drafts a note on the 15 people you deal with most, and you say what's right. |
 | `/ai-brain:today` | Runs TODAY right now, any time of day. |

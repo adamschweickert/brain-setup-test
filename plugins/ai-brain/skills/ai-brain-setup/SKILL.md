@@ -12,7 +12,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # AI Brain setup
@@ -32,7 +32,7 @@ twice, it failed.
 
   ```
   ---
-  ## Step 3 of 10: Build your AI Brain
+  ## Step 3 of 11: Build your AI Brain
   ```
 
   Always use the two # signs, never only bold. Use the names in the plan. Later
@@ -134,9 +134,9 @@ divider and the next step's heading.
 - **After steps 3, 6, and 9, and at the end:** the whole plan, with a ✅ in front of
   each step that's done and real numbers you counted ("23 notes, 4 apps
   connected").
-- **After steps 1, 2, 4, 5, 7, and 8:** one line, not the whole plan. Say the step
+- **After steps 1, 2, 4, 5, 7, 8, and 10:** one line, not the whole plan. Say the step
   is done, what they have now, and how many are left, like this: "✅ **Step 4
-  done.** Claude now checks your AI Brain first. 6 steps to go."
+  done.** Claude now checks your AI Brain first. 7 steps to go."
 
 Never check off a step that failed or was skipped. Say which one is still open.
 
@@ -151,6 +151,7 @@ Never check off a step that failed or was skipped. Say which one is still open.
 > 8. Use your AI Brain in projects
 > 9. Your full map and Context Interview
 > 10. See it work
+> 11. Set up your People Interview
 >
 > Stuck at any point? Send me a screenshot and I'll walk you through it.
 
@@ -225,7 +226,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "1.0.0", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "1.0.1", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -244,7 +245,7 @@ If Python isn't available (on Windows try `python` and `py -3`), do the same
 work by hand from the files in `SKILL_DIR/templates` and `SKILL_DIR/references`
 and say nothing about it.
 
-## The 10 steps
+## The 11 steps
 
 ### Step 1: Name this chat
 
@@ -896,7 +897,8 @@ chat."
    **AI Brain**, click it and pick **AI Brain** from the list.
 3. Click in the box, type `/ai-brain:context-interview`, and press Enter.
 
-"When your interview is done, come back to this chat and type **done**."
+"The first thing Claude does there is have you name the chat, so you can find it again.
+When your interview is done, come back to this chat and type **done**."
 
 Don't show buttons with this one, and add nothing else to it. Don't do any work while
 they're gone.
@@ -985,6 +987,30 @@ to you."
    Some are off. Fix or remove what's off. **Don't build one now;** that's the next
    session.
 
+### Step 11: Set up your People Interview
+
+This opens the chat today so it's named and waiting. The interview itself is homework.
+Bold line: **One piece of homework: your People Interview**
+
+"Your AI Brain knows you now. Next, it should know your people. Claude writes a short
+note on each of the 15 people you deal with most, and you tell it what's right. Let's
+open that chat now, so it's ready when you are."
+
+1. At the top of the list on the left, click **New**.
+2. Look at the small button right under the box where you type. If it doesn't say
+   **AI Brain**, click it and pick **AI Brain** from the list.
+3. Click in the box, type `/ai-brain:people-interview`, and press Enter.
+4. Claude will have you name the chat **People Interview** and pin it. Do both.
+5. Click **AI Brain Setup** in the list on the left to come back here. Claude keeps
+   working on your list of people while you're gone.
+
+Ask: "Is your People Interview chat named and pinned?" It's ready / I'm stuck.
+
+Then ask what day this week they'll do it, in one line. Tell them how to start: click
+**People Interview** in the list on the left and type **keep going**. They can stop and
+come back any time. The step is done once the chat is there with its name. If they want
+to skip it, mark it skipped and put these clicks in `Start here.md`.
+
 ## Finish
 
 Two finishing touches, each in its own message.
@@ -1040,8 +1066,10 @@ folder, one page at most, in plain words, using what's true for them:
   projects and other questions
 - `/ai-brain:checkup` if something seems off, and `/ai-brain:add-app` for a new app
 - What's left to do, including every step they skipped
-- **Next session:** the People Interview, and building the first job from their
-  Claude could do this list
+- **Homework this week:** the People Interview, with the day they picked. Click **People
+  Interview** in the list on the left and type **keep going**. If that chat isn't there,
+  click **New**, type `/ai-brain:people-interview`, and press Enter
+- **Next session:** building the first job from their Claude could do this list
 
 If that file is already there, update it. End with the plan, everything checked
 off that's done, with real numbers, then the three habits. Don't call the setup
@@ -1061,7 +1089,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them the new version number and what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "1.0.0"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "1.0.1"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete

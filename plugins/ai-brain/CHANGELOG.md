@@ -2,6 +2,13 @@
 
 Newest at the top.
 
+## 1.0.1 (December 29, 2026)
+
+**Better**
+
+- **Your People Interview has its own step.** Setup opens the chat, has you name it, and leaves it ready for you to do that week.
+- **Naming your interview chats comes first,** so they're easy to find again.
+
 ## 1.0.0 (December 29, 2026)
 
 The first version of AI Brain.

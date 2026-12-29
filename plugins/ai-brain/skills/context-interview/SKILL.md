@@ -10,7 +10,7 @@ description: >-
   Brain folder. Not for talking about the people in their life (people-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Context Interview
@@ -63,9 +63,15 @@ metadata:
    find something? Type **stuck**." Then check again. If the folder is connected but those
    files aren't in it, their AI Brain isn't built yet: in the list on the left,
    click **AI Brain Setup**, type **I'm lost**, and press Enter. Then stop.
-2. Have them rename this chat **Context Interview**: in the left sidebar, point
-   to this chat, click the three dots next to it, click **Rename**, type
-   Context Interview, and press Enter.
+2. **Name the chat first, in its own message, before anything else.** Bold line:
+   **First, name this chat.** Say: "That way you can always find it again."
+
+   1. In the list on the left, point to this chat. It's the one at the top of your
+      chats. Click the **three dots**.
+   2. Click **Rename**.
+   3. Type **Context Interview** and press **Enter**.
+
+   Ask: Done / I'm stuck.
 3. If `user.md`, `soul.md`, or `identity.md` already exists, they've done this
    before. Ask: Update it / Leave it as it is. When updating, keep what's still
    true, show what will change, and get a yes before you save.

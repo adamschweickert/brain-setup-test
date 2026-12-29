@@ -3,14 +3,14 @@ name: people-interview
 description: >-
   Claude drafts a note on the people you deal with most, and you say what is right.
   Claude drafts a note on each of the 15 people the user deals with most, from
-  their own email and calendar, and the user confirms or fixes each one. Best a
-  week or so after setup. Can be paused and picked up any time. Use when the
+  their own email and calendar, and the user confirms or fixes each one. Setup
+  opens this chat, and the interview is homework for that week. Can be paused and picked up any time. Use when the
   user runs /ai-brain:people-interview or says "start my People Interview," "keep
   going," or "keep going with my people." Needs an AI Brain folder. Not for
   questions about the user themselves (context-interview).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # People Interview
@@ -61,10 +61,19 @@ metadata:
    find something? Type **stuck**." Then check again. If the folder is connected but those
    files aren't in it, their AI Brain isn't built yet: in the list on the left,
    click **AI Brain Setup**, type **I'm lost**, and press Enter. Then stop.
-2. The first time only, have them rename and pin this chat so it's easy to come
-   back to: in the left sidebar, point to this chat, click the three dots next
-   to it, click **Rename**, type People Interview, and press Enter. Then click
-   the three dots again and click **Pin**.
+2. **The first time only, name the chat first, in its own message, before anything
+   else.** Bold line: **First, name this chat.** Say: "That way you can always find it
+   again."
+
+   1. In the list on the left, point to this chat. It's the one at the top of your
+      chats. Click the **three dots**.
+   2. Click **Rename**, type **People Interview**, and press **Enter**.
+   3. Click the **three dots** again, then click **Pin**.
+
+   Don't show buttons with this one. Then, in the same message: "I'm putting together
+   your list of people now. If you're in the middle of your setup, click **AI Brain
+   Setup** in the list on the left to go back." Then go right on and make the list,
+   without waiting for an answer.
 3. If some people already have notes, this is a return visit. Say who's done,
    then go straight to the next person on the list.
 
