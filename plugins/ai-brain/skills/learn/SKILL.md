@@ -9,7 +9,7 @@ description: >-
   the user about a topic, or for fixing LEARN when it didn't run (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Run LEARN now
@@ -29,7 +29,8 @@ metadata:
    `/ai-brain:ai-brain-setup` and say "continue my setup."
 3. Cover today so far. Tonight's LEARN still runs and adds only what's new. When you're
    done, tell them in three lines at most what you saved and which to-dos you added or
-   checked off.
+   checked off. Don't ask them anything. TODAY does that. If you saved questions, say
+   only how many: "2 questions saved for TODAY."
 
 Always say "AI Brain," never just "Brain." Write LEARN, TODAY, and OPTIMIZE in capital
 letters. Never use an em dash. Never talk about files or tools; say what you did for
