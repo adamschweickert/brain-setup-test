@@ -11,7 +11,7 @@ PART 1: LEARN
 === START OF Learn.md ===
 # Learn
 
-Runs every night at 11. It covers "the day": today when it runs at 11 pm, or yesterday if it runs after midnight because the computer was off. If I start it by hand during the day, it covers today so far. Nobody is watching, so never stop to ask a question; put it under "For [my name] to review" instead.
+Runs every night at 11. It covers "the day": today when it runs at 11 pm, or yesterday if it runs after midnight because the computer was off. If I start it by hand during the day, it covers today so far. Nobody is watching, so never stop to ask a question. Settle what you can by looking in my notes and apps, and never guess. Put only what still needs me under "For [my name] to review" in the Daily note, and TODAY will ask me.
 
 Before anything else, check that you can open Brain/README.md in this folder. If you can't, say "I can't see your AI Brain, so LEARN saved nothing," and stop. Don't look for another copy, and don't make a new one.
 
@@ -43,6 +43,7 @@ First run only: if there's a hidden file called .first-fill.md at the top of thi
 9. Write the day's Daily note: 3 to 5 lines on what happened, and under the "Learn" heading, what you filed, what you added to my list and where each one came from ("from Mike's email Tuesday"), what you checked off, which ones moved, and any rule you added to soul.md. Put anything unclear that's mine under "For [my name] to review," one question per line, five at most, the most important first. If nothing is unclear, leave that part empty. Keep the headings as they are, add to what's there, and never overwrite it. If the note isn't there, make it from the Daily template.
 10. Write only inside this folder and my to-do list. Never send, delete, or change anything in my email, calendar, or chat.
 11. Catch up on missed days: if any of the last 7 days has no Daily note or nothing under "Learn," do that day too, oldest first. In older notes that heading may be "Brain sweep"; if there's something under it, that day is done. Don't go back before the day this AI Brain was set up: the "created" date in .brain-setup.json, or the date of the first Daily note.
+12. Finish with a short reply: what you filed and what changed on my to-do list. Never put a question in the reply or in a notification. If you saved any, say only how many: "2 questions saved for TODAY." Send a notification only if LEARN couldn't run, or if something of mine can't wait for the next TODAY. Then say what's due and by when. If I answer one of those questions here anyway, do what I said and mark it "Answered:" in the Daily note, so TODAY doesn't ask again.
 === END OF Learn.md ===
 
 PART 2: TODAY

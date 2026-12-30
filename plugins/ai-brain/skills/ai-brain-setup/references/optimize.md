@@ -94,3 +94,7 @@ never send or delete anything.
      could take over, and you can talk instead of type. Want me to install it?"
    - "Your AI Brain has a new update ready: version 1.1.0. Claude now spots jobs it
      could take over. Want to get it now? It takes a few clicks: https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#update"
+9. **Finish with a short reply:** what you filled in, and whether everything works.
+   When this ran on its own, never put a question in the reply or in a notification.
+   Say only how many are saved: "2 questions saved for TODAY." Send a notification
+   only if OPTIMIZE couldn't run.

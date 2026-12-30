@@ -2,6 +2,12 @@
 
 Newest at the top.
 
+## 1.0.2 (December 29, 2026)
+
+**Better**
+
+- **All your questions come in one place.** LEARN and OPTIMIZE look things up first, then save what they can't settle for TODAY. You never have to open them to answer anything.
+
 ## 1.0.1 (December 29, 2026)
 
 **Better**
