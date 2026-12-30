@@ -12,7 +12,7 @@ description: >-
   Brain (checkup) or for either interview.
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # AI Brain setup
@@ -226,7 +226,7 @@ path.
    missing. Otherwise start at step 1.
 
 Once a step is finished and checked, save `.brain-setup.json`:
-`{"version": "1.0.2", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
+`{"version": "1.0.3", "done": [1, 2], "open": {"6": "Outlook is waiting on IT"}, "skipped": [], "created": "YYYY-MM-DD", "updated": "YYYY-MM-DD"}`.
 
 - **created:** the day you built it in step 3. Never change it.
 - **version:** the version their files came from. Set it when you build in step
@@ -812,9 +812,8 @@ Brain." The step is done.
 > When a decision is saved, Claude says so in one line, like "Saved to your AI
 > Brain: going with vendor B."
 >
-> Claude has two kinds of projects, and the clicks are different for each. The
-> [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#projects)
-> shows you both.
+> The clicks are always in the
+> [AI Brain Guide](https://claude.ai/artifact/25C2i88oLegsvbJ943fv56#projects).
 >
 > **One rule:** never upload your AI Brain to a project's files. That makes a copy
 > that goes out of date. If you share the project, your team could read it.
@@ -823,25 +822,18 @@ Ask: "Want to link your AI Brain to a project now?" **I don't need to link a
 project now** / **Let's link a project now**. On the first, say the AI Brain Guide
 has the clicks whenever they want them. The step is done.
 
-**"Let's link a project now":** do one project only. Have them click **Projects** in the
-list on the left, then click the project, and ask: "Do you see the word
-**Threads** at the top right?" Yes / No.
+**"Let's link a project now":** do one project only. Never ask which kind of project
+they have. Give the same clicks to everyone:
 
-- **No (the older kind):**
-  1. Look right under the box where you type. Click the small button there. A
-     list opens.
-  2. Find **AI Brain**. A blue check next to it means it's connected. If there's
-     no check, click **AI Brain**.
-  3. If it isn't in the list, click **Add folder**. Find **AI Brain** in your home
-     folder, click it once, then click **Open**.
-- **Yes (the newer kind):**
-  1. Click the **+** in the box where you type. A small menu pops up.
-  2. Click **Work in a local folder**. If it asks which folder, pick **AI
-     Brain**. If AI Brain isn't one of the choices, send them to the AI Brain
-     Guide.
-  3. If a card asks to work in the folder, click **Always allow** or **Allow
-     once**. Tell them what it means: "Always allow lets Claude change files in
-     your AI Brain folder from this project without asking first."
+1. In the list on the left, click **Projects**, then click the project.
+2. Click the **+** in the box where you type. A small menu pops up.
+3. Click **Add folder**. In some projects it says **Work in a local folder**.
+4. Pick **AI Brain**. If a window with your folders opens, find **AI Brain** in your
+   home folder, click it once, then click **Open**.
+5. If a card asks to work in the folder, click **Always allow**.
+
+Tell them what it means: "Always allow lets Claude change files in your AI Brain
+folder from this project without asking first."
 
 Then have them type this in the project and press Enter: "What do you know about
 me from my AI Brain?" It should name something true about them. To come back, they
@@ -1089,7 +1081,7 @@ skill's version.
 
 1. Read what changed since their version in `SKILL_DIR/../../CHANGELOG.md`. Tell
    them the new version number and what they'd get, in three short lines at most, and ask: Update it / Not
-   now. On "Not now," add `"declined_update": "1.0.2"` (this skill's version) to
+   now. On "Not now," add `"declined_update": "1.0.3"` (this skill's version) to
    `.brain-setup.json` and stop.
 2. Copy the files you're about to change into a folder called `Old versions` at
    the top of their folder, inside a folder named with today's date. Never delete

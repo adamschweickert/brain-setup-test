@@ -12,7 +12,7 @@ description: >-
   (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Add an app
