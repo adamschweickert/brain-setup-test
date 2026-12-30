@@ -9,7 +9,7 @@ description: >-
   the user about a topic, or for fixing LEARN when it didn't run (checkup).
 license: Proprietary. See LICENSE in the plugin folder.
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
 ---
 
 # Run LEARN now
