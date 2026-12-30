@@ -2,11 +2,16 @@
 
 Newest at the top.
 
-## 1.0.3 (December 30, 2026)
+## 1.0.4 (December 30, 2026)
 
 **Better**
 
 - **Linking a project is simpler.** There's one set of clicks for every project, so you don't have to know which kind you have.
+
+## 1.0.3 (December 30, 2026)
+
+**Better**
+
 - **The license is final.** Each one covers one person. Using AI Brain across a company takes a company license.
 
 ## 1.0.2 (December 29, 2026)
